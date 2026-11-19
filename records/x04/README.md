@@ -47,3 +47,11 @@ WER/CER): P0 65.13 / 27.46, P6 32.31 / 14.04 (a pipeline check only).
 **Consequence for the plan.** 20 epochs ≈ 3.2 h per variant on a T4, ≈ 9.5 h for the three, past what one free
 session reliably lasts (the recipe trains a fixed 20 epochs, no resume). st_c1m took 45 min on an L4 in bf16.
 Outputs: `outputs/x04_colab_smoke/` (git-ignored; train.arrow and the 1-epoch weights left out on purpose).
+
+### 2026-11-19 — decision: Colab Pro L4, bf16-mixed (user approval for this job)
+
+The three variants run in one sequential job on a Pro L4 with `--precision bf16-mixed`, the GPU and precision of
+st_c1m (`tools/run_e20.sh` now takes `E20_PRECISION`, `E20_TRAIN_WORKERS`, `E20_THREADS`; the E20 default stays
+16-mixed / 2 / 2). With the GPU and precision of st_c1m, raw − st_c1m measures the retrain noise alone (same
+seed, lines and recipe); the treated variants are still compared with raw. Smoke again on the L4 first (1 epoch,
+page 6). Expected: ~45 min per variant (st_c1m on an L4) + tune.
