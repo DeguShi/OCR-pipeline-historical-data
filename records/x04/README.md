@@ -1,0 +1,36 @@
+# X04 — the same recognition-image treatment in training and reading
+
+Written before the run (2026-11-19).
+
+**Question.** Does a photometric treatment of the recognition image, applied both when the st_c1m lines are cut for
+training and when pages are read, improve the recognizer? So far treatments were tested only at reading time, on
+models trained on the raw image (E13; PT paper appendix): at most about 1 point with the published medium, and the
+v6 search chose the raw image for the adapted recognizer. That train/read mismatch favours the raw image almost by
+construction.
+
+**Decision it changes.** If a variant wins, v7 = st_c1m retrained on the treated image. If not, one ablation line in
+the paper closes the question.
+
+**Design.** `tools/run_x04.sh` (train / tune), `configs/x04/{raw,blue_illum,illum}.json` (each differs from
+`configs/final_v6.json` only in `rec.model` and `rec_ops`), `tools/rebuild_training_lines.py --override rec_ops=...`
+(photometric only, so the 2,425 lines, polygons and labels are unchanged and the rebuild check still applies).
+- **raw**, the control: the st_c1m recipe retrained on a T4. st_c1m itself was trained on an L4 in bf16; the T4 has
+  no bf16 (16-mixed, as R4/R5 in E20). The treated variants are compared with **this control, not with st_c1m**,
+  and raw − st_c1m is reported as the retrain noise (seed fixed, GPU and precision changed).
+- **blue_illum**: channel b + illumination (sigma 25), the best reading-time chain of E13 with the medium (greedy WER
+  54.29 vs 61.34 for no operation).
+- **illum**: illumination alone (E13: 55.25). This replaces "mild contrast" in the vault plan of 2026-11-19: in
+  E13, contrast 1.4 on top of illumination gave nothing (55.42), while illumination carried the gain.
+- Recipe for all: medium init, lr 1e-4, 20 epochs, augment, seed 42, batch 16, best checkpoint by kraken's
+  validation split (as st_c1m).
+- Selection on the 9 tuning pages only, against the official GT: P0, P6 (v6 post-correction) and the 16 P6
+  variants of `tools/p6_sweep.py`. Frozen before any held-out or test page is decoded.
+
+**Success criterion.** A variant becomes v7 only if its tuning WER (P6) is below the control's by more than
+|control − st_c1m| (19.64, E20 R1·P6 tuning), **and** held-out against the official GT does not get worse. Then
+test10 with the paired block bootstrap and the page test against R1·P6. Report whatever the outcome.
+
+**Cost estimate.** One T4 session per variant on the free account: st_c1m took 45 min on an L4; expect ~1.5–2 h
+on a T4 per variant, plus ~30 min CPU for the tuning sweep. Smoke first (1 epoch, tuning page 6, no sweep).
+
+**Where outputs go.** Weights to the HF model repo (`x04/`), not git; logs, select.json, scores here.

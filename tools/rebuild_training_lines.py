@@ -21,7 +21,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from ocr_pipeline.config import PipelineConfig, load_config  # noqa: E402  (path set above)
+from ocr_pipeline.config import PipelineConfig, load_config, with_overrides  # noqa: E402  (path set above)
 from ocr_pipeline.preprocessing import apply_chain  # noqa: E402
 from ocr_pipeline.tuning import pseudo_labels  # noqa: E402
 
@@ -44,9 +44,17 @@ def main() -> None:
     parser.add_argument('--expected', type=Path, default=RECORDS / 'select_gem_r1.json')
     parser.add_argument('--images', type=Path, default=Path('data/extra/treino_crop'))
     parser.add_argument('--out', type=Path, required=True)
+    parser.add_argument('--override', action='append', default=[], metavar='KEY=VALUE',
+                        help='X04: change the labelling config before the page images are written, e.g. '
+                             'rec_ops=channel,illumination (photometric only: polygons and labels are unchanged)')
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format='%(asctime)s %(message)s')
     config = load_config(args.labels / 'label_config.json')
+    overrides = dict(o.split('=', 1) for o in args.override)
+    if any(not (k == 'rec_ops' or k.startswith('params.')) for k in overrides):
+        raise SystemExit(f'only rec_ops and params.* may change (geometry must stay): {sorted(overrides)}')
+    config = with_overrides(config, overrides)
+    logger.info('rec_ops %s', config.rec_ops)
     args.out.mkdir(parents=True, exist_ok=True)
     shutil.copy2(args.labels / 'lines.jsonl', args.out / 'lines.jsonl')
     rows = [json.loads(line) for line in (args.out / 'lines.jsonl').read_text(encoding='utf-8').splitlines()]

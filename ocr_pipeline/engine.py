@@ -42,6 +42,10 @@ MODELS = {
     'st_c2m': Path('models/finetuned/st_c2m.safetensors'),  # same, realigned with the st_c1m pipeline, from medium
     'e20_r4_traprinq': Path('models/finetuned/e20/r4_traprinq_lr3e-4.safetensors'),  # E20 R4: TraPrInq fine-tuned on the st_c1m lines
     'e20_r5_mccatmus': Path('models/finetuned/e20/r5_mccatmus_lr3e-4.safetensors'),  # E20 R5: McCATMuS, same lines
+    # X04: medium on the st_c1m lines, cut from the treated recognition image (training and reading); T4 16-mixed
+    'x04_raw': Path('models/finetuned/x04/x04_raw.safetensors'),  # control: raw image, measures the retrain noise
+    'x04_blue_illum': Path('models/finetuned/x04/x04_blue_illum.safetensors'),  # rec_ops channel(b) + illumination
+    'x04_illum': Path('models/finetuned/x04/x04_illum.safetensors'),  # rec_ops illumination
 }
 
 
