@@ -34,3 +34,16 @@ test10 with the paired block bootstrap and the page test against R1·P6. Report 
 on a T4 per variant, plus ~30 min CPU for the tuning sweep. Smoke first (1 epoch, tuning page 6, no sweep).
 
 **Where outputs go.** Weights to the HF model repo (`x04/`), not git; logs, select.json, scores here.
+
+### 2026-11-19 — smoke test (no X04 result)
+
+Free Colab T4, code d1f0a8e (+ 85f502a, the tensorboard pin; the first smoke died at `ketos train`: "tensorboard
+logger needs the `tensorboard` package"). Variant raw, 1 epoch, tuning page 6, no sweep. The rebuild check passed
+(2,425 of 2,532 lines kept, 78 pages, 96,248 characters, as `select_gem_r1.json`). Batch 16 ran out of memory on the
+T4; the runner fell back to batch 8 with 2-step gradient accumulation (effective batch 16, as R4/R5 in E20).
+Wall time: rebuild + compile ~1.5 min, **one epoch ~9.5 min**, tune 68 s. One-epoch scores on page 6 (official GT,
+WER/CER): P0 65.13 / 27.46, P6 32.31 / 14.04 (a pipeline check only).
+
+**Consequence for the plan.** 20 epochs ≈ 3.2 h per variant on a T4, ≈ 9.5 h for the three, past what one free
+session reliably lasts (the recipe trains a fixed 20 epochs, no resume). st_c1m took 45 min on an L4 in bf16.
+Outputs: `outputs/x04_colab_smoke/` (git-ignored; train.arrow and the 1-epoch weights left out on purpose).
