@@ -24,6 +24,10 @@ if [ ! -f /content/setup_done ]; then
   env -u PYTHONPATH -u UV_SYSTEM_PYTHON bash -c '(command -v uv || pip install -q uv) >/dev/null && uv venv -q --python 3.12.12 --python-preference only-managed /content/venv && uv pip install -q --python /content/venv/bin/python -r requirements.txt'
   touch /content/setup_done
 fi
+if [ ! -f /content/train_setup_done ]; then  # the 2026-11-19 smoke died here: ketos' tensorboard logger needs it
+  env -u PYTHONPATH -u UV_SYSTEM_PYTHON uv pip install -q --python /content/venv/bin/python -r tools/requirements-train.txt
+  touch /content/train_setup_done
+fi
 echo "PART setup ${SECONDS}s"
 export PY=/content/venv/bin/python KETOS=/content/venv/bin/ketos
 if [ MODE_HERE = smoke ]; then

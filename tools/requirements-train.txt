@@ -1,0 +1,4 @@
+# Training-only extras on top of requirements.txt (ketos --logger tensorboard); versions of the E20 training env
+# (records/e20/train/env_train.txt).
+tensorboard==2.21.0
+tensorboard-data-server==0.7.2
