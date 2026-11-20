@@ -1,0 +1,10 @@
+{
+ "frozen_at": "2026-11-20, before any held-out or test page was decoded with an X04 model",
+ "rule": "records/x04/README.md success criterion: tuning P6 WER below the control by more than |control - st_c1m|",
+ "tuning_official_p6": {"st_c1m": 19.64, "raw": 20.82, "blue_illum": 19.70, "illum": 19.53},
+ "noise_threshold": 1.18,
+ "selected": "illum",
+ "config": "configs/x04/illum.json",
+ "p6_overrides": {},
+ "margin": "20.82 - 19.53 = 1.29 > 1.18 (0.11 above the threshold)"
+}

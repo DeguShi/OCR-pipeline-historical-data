@@ -45,5 +45,50 @@ for d in ('p0','p6'):
     c=json.load(open(f'{sys.argv[1]}/tune/score/{d}/result.json'))['corpus']
     print('TUNE', sys.argv[2], d, round(100*c['wer_norm'],2), round(100*c['cer_norm'],2))" "$O" "$V"
   ;;
+eval)  # once, only for the variant frozen in records/x04/frozen.json: held-out (7, 10, 12; both references) and
+  # test10 (Gemini), P0 and P6, scored as E20 (character map, then score_lines), then the E20 paired tests of
+  # this variant's P6 against R1·P6 (records/e20/eval/score)
+  sel=$($PY -c "import json; print(json.load(open('records/x04/frozen.json'))['selected'])")
+  [ "$sel" = "$V" ] || { echo "variant $V is not the frozen one ($sel)"; exit 1; }
+  $PY setup_pipeline.py --skip-install --config "$CFG"
+  E=$O/eval; mkdir -p "$E"
+  for s in heldout test10; do
+    if [ $s = heldout ]; then sa=(--pages 7,10,12); else sa=(--pages all --images data/extra/teste/imagens --references data/extra/teste/referencias); fi
+    $PY tools/export_posteriors.py --config "$CFG" "${sa[@]}" --device "$DEV" --out "$E/post/$s"
+    $PY tools/greedy_lines.py --posteriors "$E/post/$s" --pages all --out "$E/raw/$s/p0"
+    $PY tools/postcorr_from_posteriors.py --config "$CFG" --posteriors "$E/post/$s" --pages all --out "$E/raw/$s/p6"
+    for d in p0 p6; do
+      mkdir -p "$E/lines/$s"
+      $PY tools/charmap.py --input "$(ls "$E/raw/$s/$d"/lines.json "$E/raw/$s/$d"/*/lines.json 2>/dev/null | head -1)" --out "$E/lines/$s/$d.json"
+      rules=(); [ $d = p6 ] && rules=(--no-rules)
+      if [ $s = heldout ]; then
+        $PY tools/score_lines.py --lines "$E/lines/$s/$d.json" --config "$CFG" "${rules[@]}" --references data/ground_truth --out "$E/score/$s/x04_$V/$d/oficial"
+        $PY tools/score_lines.py --lines "$E/lines/$s/$d.json" --config "$CFG" "${rules[@]}" --references data/ground_truth_gemini --out "$E/score/$s/x04_$V/$d/gemini"
+      else
+        $PY tools/score_lines.py --lines "$E/lines/$s/$d.json" --config "$CFG" "${rules[@]}" --images data/extra/teste/imagens --references data/extra/teste/referencias --out "$E/score/$s/x04_$V/$d/gemini"
+      fi
+    done
+    mkdir -p "$E/score/$s/r1_st_c1m" && rm -rf "$E/score/$s/r1_st_c1m/p6" && cp -r "records/e20/eval/score/$s/r1_st_c1m/p6" "$E/score/$s/r1_st_c1m/"
+  done
+  $PY - "$E" "x04_$V" <<'EOF'
+import json, sys
+from pathlib import Path
+sys.path.insert(0, 'tools')
+import e20_page_test, e20_report
+ev, name = Path(sys.argv[1]), sys.argv[2]
+rows = e20_report.grid(ev)
+pairs = [((name, 'p6'), ('r1_st_c1m', 'p6'))]
+blocks = [e20_report.paired(ev, a, b, s, r) for a, b in pairs for s, sp in e20_report.SETS.items() for r in sp['refs']]
+pages = [e20_page_test.compare(ev, a, b, s, r) for a, b in pairs for s, rs in e20_page_test.SETS.items() for r in rs]
+(ev / 'grid.json').write_text(json.dumps(rows, indent=1))
+(ev / 'paired.json').write_text(json.dumps(blocks, indent=1))
+(ev / 'paired_pages.json').write_text(json.dumps(pages, indent=1))
+for k, v in rows.items():
+    print('EVAL', k, json.dumps(v))
+for b, p in zip(blocks, pages):
+    print('PAIR', b['a'], 'vs', b['b'], b['set'], b['ref'], 'dWER', b['dwer'], 'CI95', b['ci95'], 'p_block', b['p_signflip'],
+          '| pages', p['won_tied_lost'], 'p_page', p['p_signflip_pages'], 'CI95_page', p['ci95_page_bootstrap'])
+EOF
+  ;;
 *) echo "unknown part $PART"; exit 1 ;;
 esac
