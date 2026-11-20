@@ -55,3 +55,13 @@ st_c1m (`tools/run_e20.sh` now takes `E20_PRECISION`, `E20_TRAIN_WORKERS`, `E20_
 16-mixed / 2 / 2). With the GPU and precision of st_c1m, raw − st_c1m measures the retrain noise alone (same
 seed, lines and recipe); the treated variants are still compared with raw. Smoke again on the L4 first (1 epoch,
 page 6). Expected: ~45 min per variant (st_c1m on an L4) + tune.
+
+### 2026-11-20 — L4 smoke, then full launch
+
+Colab Pro L4 (12 vCPU), code a7c1768, bf16-mixed, loader workers 8 / threads 12 (as st_c1m), batch 16 fits (no
+fallback). One epoch: 5:12 for the first, the same warm-up as st_c1m's first epoch (5:24; its later epochs 1:55), so
+~45 min per variant is expected. One-epoch page-6 scores (pipeline check only): P0 64.10 / 26.77, P6 29.23 / 12.73.
+A first L4 session was lost before it ran: a Colab CLI command under the free account pruned the pro session from the
+shared local `sessions.json` (the CLI prunes local sessions it cannot see under the current account), after which the
+VM went unpolled and was released. Pro commands now run with a separate HOME (own token and session file).
+Full job launched 2026-11-20 ~00:40: raw, blue_illum, illum in sequence, each train + tune (with the P6 sweep).
