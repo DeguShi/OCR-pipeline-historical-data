@@ -75,10 +75,11 @@ exact page sign-flip p, 2^20 sign patterns, so p < 0.0001 is printed as 0.0 in t
 points less than R4·PA (book-1 test: 2.34) and 8.34 less than R4·P6 (book 1: 1.11, p 0.066 there); all page CIs
 exclude zero. Both parts contribute: with R4 fixed, P6 errs 3.77 points less than PA (book 1: 1.24); with PA fixed,
 R1 errs 8.53 less than R4. Read greedily the two adapted recognizers are not distinguishable here (−1.61, CI95 −3.85
-to 0.61), where on book 1 R4 read better (+2.21 on test), so R1's advantage on this book appears only once a
-lexicon-based decoder is applied. The published medium with P6 (25.96) errs less than R4·PA (34.61): fine-tuning
-TraPrInq on book-1 lines did not carry over to this clerk as well as starting from the general recognizer did.
-The larger PA search (181 configurations) does not help R4 here (36.24 vs 34.61).
+to 0.61), where on book 1 R4 read better (+2.21 on test), so R1's advantage on this book shows up only once a
+language-model decoder (PA) or P6 is applied. With the decoder fixed, R4 also errs more than the published medium
+(PA: 34.61 vs 30.34; P6: 30.84 vs 25.96; these two pairs were not tested), which is consistent with TraPrInq's
+fine-tuning on book-1 lines transferring less well to this clerk than the medium-based recognizers. The PA181
+configuration frozen on book 1 scores 36.24 for R4 here, against 34.61 with PA's 92 configurations.
 
 **Limits.** Gemini reference, not a human GT; all three adapted recognizers learned from Gemini labels of book 1, so
 absolute numbers are optimistic for each of them. Twenty consecutive folios by one clerk; one second book.
