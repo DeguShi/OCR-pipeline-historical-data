@@ -1,0 +1,278 @@
+INFO ok models/finetuned/x04/x04_illum.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-20 04:12:32,615 9 pages, 285 lines
+WER norm 31.32% | CER norm 8.65% -> outputs/x04/illum/tune/score/p0
+2026-11-20 04:12:44,258 page 5: 19 lines, 9.4 s
+2026-11-20 04:13:03,208 page 6: 33 lines, 18.9 s
+2026-11-20 04:13:29,963 page 8: 33 lines, 26.7 s
+2026-11-20 04:13:55,528 page 9: 33 lines, 25.5 s
+2026-11-20 04:14:23,080 page 11: 35 lines, 27.5 s
+2026-11-20 04:14:48,737 page 13: 32 lines, 25.6 s
+2026-11-20 04:15:11,799 page 14: 34 lines, 23.0 s
+2026-11-20 04:15:40,436 page 15: 33 lines, 28.6 s
+2026-11-20 04:16:07,035 page 16: 33 lines, 26.6 s
+2026-11-20 04:16:07,038 ALL DONE: load 0.6 s, decode 212.0 s wall / 246.1 s cpu, peak 668 MB
+WER norm 19.53% | CER norm 5.51% -> outputs/x04/illum/tune/score/p6
+2026-11-20 04:16:19,489 page 5: 19 lines, 9.7 s
+2026-11-20 04:16:19,496 page 5: 19 lines, 9.7 s
+2026-11-20 04:16:38,925 page 6: 33 lines, 19.4 s
+2026-11-20 04:16:39,192 page 6: 33 lines, 19.7 s
+2026-11-20 04:17:06,452 page 8: 33 lines, 27.5 s
+2026-11-20 04:17:06,970 page 8: 33 lines, 27.8 s
+2026-11-20 04:17:33,046 page 9: 33 lines, 26.6 s
+2026-11-20 04:17:33,716 page 9: 33 lines, 26.7 s
+2026-11-20 04:18:02,093 page 11: 35 lines, 29.0 s
+2026-11-20 04:18:02,798 page 11: 35 lines, 29.1 s
+2026-11-20 04:18:28,965 page 13: 32 lines, 26.9 s
+2026-11-20 04:18:29,923 page 13: 32 lines, 27.1 s
+2026-11-20 04:18:52,838 page 14: 34 lines, 23.9 s
+2026-11-20 04:18:54,063 page 14: 34 lines, 24.1 s
+2026-11-20 04:19:22,426 page 15: 33 lines, 29.6 s
+2026-11-20 04:19:23,891 page 15: 33 lines, 29.8 s
+2026-11-20 04:19:49,372 page 16: 33 lines, 26.9 s
+2026-11-20 04:19:49,375 ALL DONE: load 0.6 s, decode 219.5 s wall / 255.3 s cpu, peak 669 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/alpha8/lines_mapped.json
+WER norm 19.53% | CER norm 5.64% -> outputs/x04/illum/tune/p6_sweep/runs/alpha8/score_oficial
+WER norm 9.42% | CER norm 3.89% -> outputs/x04/illum/tune/p6_sweep/runs/alpha8/score_gemini
+2026-11-20 04:19:51,110 page 16: 33 lines, 27.2 s
+2026-11-20 04:19:51,112 ALL DONE: load 0.6 s, decode 221.2 s wall / 256.6 s cpu, peak 668 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/base/lines_mapped.json
+WER norm 19.53% | CER norm 5.51% -> outputs/x04/illum/tune/p6_sweep/runs/base/score_oficial
+WER norm 9.36% | CER norm 3.76% -> outputs/x04/illum/tune/p6_sweep/runs/base/score_gemini
+2026-11-20 04:19:51,834 base gemini 9.36 oficial 19.53
+2026-11-20 04:19:51,835 alpha8 gemini 9.42 oficial 19.53
+2026-11-20 04:20:01,731 page 5: 19 lines, 9.4 s
+2026-11-20 04:20:03,648 page 5: 19 lines, 9.6 s
+2026-11-20 04:20:20,853 page 6: 33 lines, 19.1 s
+2026-11-20 04:20:23,252 page 6: 33 lines, 19.6 s
+2026-11-20 04:20:47,806 page 8: 33 lines, 26.9 s
+2026-11-20 04:20:50,777 page 8: 33 lines, 27.5 s
+2026-11-20 04:21:13,526 page 9: 33 lines, 25.7 s
+2026-11-20 04:21:16,925 page 9: 33 lines, 26.1 s
+2026-11-20 04:21:41,154 page 11: 35 lines, 27.6 s
+2026-11-20 04:21:45,238 page 11: 35 lines, 28.3 s
+2026-11-20 04:22:06,953 page 13: 32 lines, 25.8 s
+2026-11-20 04:22:11,590 page 13: 32 lines, 26.3 s
+2026-11-20 04:22:30,193 page 14: 34 lines, 23.2 s
+2026-11-20 04:22:35,351 page 14: 34 lines, 23.7 s
+2026-11-20 04:22:58,834 page 15: 33 lines, 28.6 s
+2026-11-20 04:23:04,570 page 15: 33 lines, 29.2 s
+2026-11-20 04:23:25,325 page 16: 33 lines, 26.5 s
+2026-11-20 04:23:25,328 ALL DONE: load 0.6 s, decode 212.9 s wall / 248.5 s cpu, peak 668 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/alpha24/lines_mapped.json
+WER norm 19.53% | CER norm 5.55% -> outputs/x04/illum/tune/p6_sweep/runs/alpha24/score_oficial
+WER norm 9.36% | CER norm 3.79% -> outputs/x04/illum/tune/p6_sweep/runs/alpha24/score_gemini
+2026-11-20 04:23:26,052 alpha24 gemini 9.36 oficial 19.53
+2026-11-20 04:23:31,382 page 16: 33 lines, 26.8 s
+2026-11-20 04:23:31,385 ALL DONE: load 0.6 s, decode 217.2 s wall / 253.2 s cpu, peak 668 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/beta05/lines_mapped.json
+WER norm 20.60% | CER norm 6.00% -> outputs/x04/illum/tune/p6_sweep/runs/beta05/score_oficial
+WER norm 10.54% | CER norm 4.24% -> outputs/x04/illum/tune/p6_sweep/runs/beta05/score_gemini
+2026-11-20 04:23:32,127 beta05 gemini 10.54 oficial 20.60
+2026-11-20 04:23:37,994 page 5: 19 lines, 9.7 s
+2026-11-20 04:23:41,639 page 5: 19 lines, 7.4 s
+2026-11-20 04:23:57,420 page 6: 33 lines, 19.4 s
+2026-11-20 04:23:58,606 page 6: 33 lines, 16.9 s
+2026-11-20 04:24:23,068 page 8: 33 lines, 24.4 s
+2026-11-20 04:24:24,898 page 8: 33 lines, 27.5 s
+2026-11-20 04:24:45,846 page 9: 33 lines, 22.8 s
+2026-11-20 04:24:51,100 page 9: 33 lines, 26.2 s
+2026-11-20 04:25:08,829 page 11: 35 lines, 23.0 s
+2026-11-20 04:25:19,098 page 11: 35 lines, 28.0 s
+2026-11-20 04:25:30,251 page 13: 32 lines, 21.4 s
+2026-11-20 04:25:45,119 page 13: 32 lines, 26.0 s
+2026-11-20 04:25:50,676 page 14: 34 lines, 20.4 s
+2026-11-20 04:26:08,616 page 14: 34 lines, 23.5 s
+2026-11-20 04:26:14,365 page 15: 33 lines, 23.7 s
+2026-11-20 04:26:38,060 page 15: 33 lines, 29.4 s
+2026-11-20 04:26:38,192 page 16: 33 lines, 23.8 s
+2026-11-20 04:26:38,194 ALL DONE: load 0.6 s, decode 183.8 s wall / 219.0 s cpu, peak 666 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/ratio04/lines_mapped.json
+WER norm 19.98% | CER norm 5.71% -> outputs/x04/illum/tune/p6_sweep/runs/ratio04/score_oficial
+WER norm 9.79% | CER norm 3.94% -> outputs/x04/illum/tune/p6_sweep/runs/ratio04/score_gemini
+2026-11-20 04:26:50,728 page 5: 19 lines, 9.7 s
+2026-11-20 04:27:05,144 page 16: 33 lines, 27.1 s
+2026-11-20 04:27:05,146 ALL DONE: load 0.6 s, decode 216.7 s wall / 252.2 s cpu, peak 668 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/beta15/lines_mapped.json
+WER norm 19.64% | CER norm 5.61% -> outputs/x04/illum/tune/p6_sweep/runs/beta15/score_oficial
+WER norm 9.52% | CER norm 3.85% -> outputs/x04/illum/tune/p6_sweep/runs/beta15/score_gemini
+2026-11-20 04:27:05,868 beta15 gemini 9.52 oficial 19.64
+2026-11-20 04:27:05,869 ratio04 gemini 9.79 oficial 19.98
+2026-11-20 04:27:09,819 page 6: 33 lines, 19.1 s
+2026-11-20 04:27:17,555 page 5: 19 lines, 9.5 s
+2026-11-20 04:27:36,084 page 6: 33 lines, 18.5 s
+2026-11-20 04:27:37,244 page 8: 33 lines, 27.4 s
+2026-11-20 04:28:01,687 page 8: 33 lines, 25.6 s
+2026-11-20 04:28:03,534 page 9: 33 lines, 26.3 s
+2026-11-20 04:28:26,797 page 9: 33 lines, 25.1 s
+2026-11-20 04:28:31,901 page 11: 35 lines, 28.3 s
+2026-11-20 04:28:54,256 page 11: 35 lines, 27.4 s
+2026-11-20 04:28:58,349 page 13: 32 lines, 26.4 s
+2026-11-20 04:29:19,313 page 13: 32 lines, 25.0 s
+2026-11-20 04:29:22,228 page 14: 34 lines, 23.9 s
+2026-11-20 04:29:41,585 page 14: 34 lines, 22.2 s
+2026-11-20 04:29:51,421 page 15: 33 lines, 29.2 s
+2026-11-20 04:30:09,392 page 15: 33 lines, 27.8 s
+2026-11-20 04:30:17,901 page 16: 33 lines, 26.5 s
+2026-11-20 04:30:17,904 ALL DONE: load 0.6 s, decode 216.7 s wall / 252.8 s cpu, peak 668 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/ratio06/lines_mapped.json
+WER norm 19.53% | CER norm 5.51% -> outputs/x04/illum/tune/p6_sweep/runs/ratio06/score_oficial
+WER norm 9.36% | CER norm 3.76% -> outputs/x04/illum/tune/p6_sweep/runs/ratio06/score_gemini
+2026-11-20 04:30:18,628 ratio06 gemini 9.36 oficial 19.53
+2026-11-20 04:30:30,609 page 5: 19 lines, 9.8 s
+2026-11-20 04:30:35,224 page 16: 33 lines, 25.8 s
+2026-11-20 04:30:35,227 ALL DONE: load 0.5 s, decode 207.0 s wall / 242.6 s cpu, peak 668 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/short40/lines_mapped.json
+WER norm 19.58% | CER norm 5.51% -> outputs/x04/illum/tune/p6_sweep/runs/short40/score_oficial
+WER norm 9.42% | CER norm 3.77% -> outputs/x04/illum/tune/p6_sweep/runs/short40/score_gemini
+2026-11-20 04:30:35,944 short40 gemini 9.42 oficial 19.58
+2026-11-20 04:30:43,702 page 5: 19 lines, 5.6 s
+2026-11-20 04:30:50,398 page 6: 33 lines, 19.8 s
+2026-11-20 04:30:57,217 page 6: 33 lines, 13.5 s
+2026-11-20 04:31:15,626 page 8: 33 lines, 18.4 s
+2026-11-20 04:31:18,994 page 8: 33 lines, 28.6 s
+2026-11-20 04:31:32,351 page 9: 33 lines, 16.7 s
+2026-11-20 04:31:45,555 page 9: 33 lines, 26.5 s
+2026-11-20 04:31:49,818 page 11: 35 lines, 17.4 s
+2026-11-20 04:32:07,258 page 13: 32 lines, 17.4 s
+2026-11-20 04:32:14,346 page 11: 35 lines, 28.8 s
+2026-11-20 04:32:22,958 page 14: 34 lines, 15.7 s
+2026-11-20 04:32:41,665 page 13: 32 lines, 27.3 s
+2026-11-20 04:32:42,450 page 15: 33 lines, 19.5 s
+2026-11-20 04:32:59,755 page 16: 33 lines, 17.3 s
+2026-11-20 04:32:59,758 ALL DONE: load 0.6 s, decode 141.5 s wall / 176.2 s cpu, peak 662 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/cand20/lines_mapped.json
+WER norm 19.64% | CER norm 5.57% -> outputs/x04/illum/tune/p6_sweep/runs/cand20/score_oficial
+WER norm 9.47% | CER norm 3.82% -> outputs/x04/illum/tune/p6_sweep/runs/cand20/score_gemini
+2026-11-20 04:33:05,899 page 14: 34 lines, 24.2 s
+2026-11-20 04:33:31,282 page 5: 19 lines, 28.5 s
+2026-11-20 04:33:35,867 page 15: 33 lines, 29.9 s
+2026-11-20 04:34:03,404 page 16: 33 lines, 27.5 s
+2026-11-20 04:34:03,407 ALL DONE: load 0.6 s, decode 222.5 s wall / 258.4 s cpu, peak 668 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/short80/lines_mapped.json
+WER norm 19.53% | CER norm 5.51% -> outputs/x04/illum/tune/p6_sweep/runs/short80/score_oficial
+WER norm 9.36% | CER norm 3.76% -> outputs/x04/illum/tune/p6_sweep/runs/short80/score_gemini
+2026-11-20 04:34:04,179 short80 gemini 9.36 oficial 19.53
+2026-11-20 04:34:04,179 cand20 gemini 9.47 oficial 19.64
+2026-11-20 04:34:11,248 page 5: 19 lines, 4.9 s
+2026-11-20 04:34:14,272 page 6: 33 lines, 43.0 s
+2026-11-20 04:34:23,581 page 6: 33 lines, 12.3 s
+2026-11-20 04:34:40,136 page 8: 33 lines, 16.5 s
+2026-11-20 04:34:56,387 page 9: 33 lines, 16.2 s
+2026-11-20 04:35:14,208 page 11: 35 lines, 17.8 s
+2026-11-20 04:35:19,488 page 8: 33 lines, 65.2 s
+2026-11-20 04:35:30,023 page 13: 32 lines, 15.8 s
+2026-11-20 04:35:44,621 page 14: 34 lines, 14.6 s
+2026-11-20 04:36:03,192 page 15: 33 lines, 18.6 s
+2026-11-20 04:36:19,868 page 16: 33 lines, 16.6 s
+2026-11-20 04:36:19,871 ALL DONE: load 0.6 s, decode 133.3 s wall / 168.4 s cpu, peak 664 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/nbest3/lines_mapped.json
+WER norm 19.70% | CER norm 5.66% -> outputs/x04/illum/tune/p6_sweep/runs/nbest3/score_oficial
+WER norm 9.52% | CER norm 3.91% -> outputs/x04/illum/tune/p6_sweep/runs/nbest3/score_gemini
+2026-11-20 04:36:27,563 page 9: 33 lines, 68.0 s
+2026-11-20 04:36:40,967 page 5: 19 lines, 18.1 s
+2026-11-20 04:37:12,554 page 6: 33 lines, 31.6 s
+2026-11-20 04:37:44,068 page 11: 35 lines, 76.5 s
+2026-11-20 04:37:53,846 page 8: 33 lines, 41.3 s
+2026-11-20 04:38:35,004 page 9: 33 lines, 41.1 s
+2026-11-20 04:38:44,168 page 13: 32 lines, 60.1 s
+2026-11-20 04:39:19,194 page 11: 35 lines, 44.2 s
+2026-11-20 04:39:39,955 page 14: 34 lines, 55.8 s
+2026-11-20 04:40:01,521 page 13: 32 lines, 42.3 s
+2026-11-20 04:40:34,946 page 14: 34 lines, 33.4 s
+2026-11-20 04:40:53,462 page 15: 33 lines, 73.5 s
+2026-11-20 04:41:26,534 page 15: 33 lines, 51.6 s
+2026-11-20 04:42:01,535 page 16: 33 lines, 68.0 s
+2026-11-20 04:42:01,537 ALL DONE: load 0.6 s, decode 538.6 s wall / 575.7 s cpu, peak 684 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/cand50/lines_mapped.json
+WER norm 19.53% | CER norm 5.51% -> outputs/x04/illum/tune/p6_sweep/runs/cand50/score_oficial
+WER norm 9.36% | CER norm 3.76% -> outputs/x04/illum/tune/p6_sweep/runs/cand50/score_gemini
+2026-11-20 04:42:02,326 cand50 gemini 9.36 oficial 19.53
+2026-11-20 04:42:02,326 nbest3 gemini 9.52 oficial 19.70
+2026-11-20 04:42:07,802 page 16: 33 lines, 41.2 s
+2026-11-20 04:42:07,805 ALL DONE: load 0.6 s, decode 344.7 s wall / 380.6 s cpu, peak 677 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/nbest8/lines_mapped.json
+WER norm 19.53% | CER norm 5.51% -> outputs/x04/illum/tune/p6_sweep/runs/nbest8/score_oficial
+WER norm 9.36% | CER norm 3.76% -> outputs/x04/illum/tune/p6_sweep/runs/nbest8/score_gemini
+2026-11-20 04:42:08,497 nbest8 gemini 9.36 oficial 19.53
+2026-11-20 04:42:13,377 page 5: 19 lines, 8.8 s
+2026-11-20 04:42:20,863 page 5: 19 lines, 10.2 s
+2026-11-20 04:42:32,096 page 6: 33 lines, 18.7 s
+2026-11-20 04:42:41,274 page 6: 33 lines, 20.4 s
+2026-11-20 04:42:59,102 page 8: 33 lines, 27.0 s
+2026-11-20 04:43:09,729 page 8: 33 lines, 28.4 s
+2026-11-20 04:43:24,670 page 9: 33 lines, 25.6 s
+2026-11-20 04:43:37,250 page 9: 33 lines, 27.5 s
+2026-11-20 04:43:51,854 page 11: 35 lines, 27.2 s
+2026-11-20 04:44:06,824 page 11: 35 lines, 29.6 s
+2026-11-20 04:44:16,347 page 13: 32 lines, 24.5 s
+2026-11-20 04:44:34,094 page 13: 32 lines, 27.2 s
+2026-11-20 04:44:38,755 page 14: 34 lines, 22.4 s
+2026-11-20 04:44:58,447 page 14: 34 lines, 24.3 s
+2026-11-20 04:45:06,236 page 15: 33 lines, 27.5 s
+2026-11-20 04:45:28,834 page 15: 33 lines, 30.4 s
+2026-11-20 04:45:32,088 page 16: 33 lines, 25.8 s
+2026-11-20 04:45:32,091 ALL DONE: load 0.6 s, decode 207.4 s wall / 242.8 s cpu, peak 647 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/beam0/lines_mapped.json
+WER norm 20.03% | CER norm 5.66% -> outputs/x04/illum/tune/p6_sweep/runs/beam0/score_oficial
+WER norm 10.01% | CER norm 3.90% -> outputs/x04/illum/tune/p6_sweep/runs/beam0/score_gemini
+2026-11-20 04:45:32,812 beam0 gemini 10.01 oficial 20.03
+2026-11-20 04:45:47,044 page 5: 19 lines, 11.9 s
+2026-11-20 04:45:57,103 page 16: 33 lines, 28.2 s
+2026-11-20 04:45:57,105 ALL DONE: load 0.6 s, decode 226.3 s wall / 262.2 s cpu, peak 668 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/beam128/lines_mapped.json
+WER norm 19.53% | CER norm 5.51% -> outputs/x04/illum/tune/p6_sweep/runs/beam128/score_oficial
+WER norm 9.36% | CER norm 3.76% -> outputs/x04/illum/tune/p6_sweep/runs/beam128/score_gemini
+2026-11-20 04:45:57,882 beam128 gemini 9.36 oficial 19.53
+2026-11-20 04:46:09,566 page 5: 19 lines, 9.5 s
+2026-11-20 04:46:16,938 page 6: 33 lines, 29.9 s
+2026-11-20 04:46:28,971 page 6: 33 lines, 19.4 s
+2026-11-20 04:46:56,401 page 8: 33 lines, 27.4 s
+2026-11-20 04:47:01,518 page 8: 33 lines, 44.6 s
+2026-11-20 04:47:22,133 page 9: 33 lines, 25.7 s
+2026-11-20 04:47:41,634 page 9: 33 lines, 40.1 s
+2026-11-20 04:47:49,362 page 11: 35 lines, 27.2 s
+2026-11-20 04:48:14,527 page 13: 32 lines, 25.1 s
+2026-11-20 04:48:20,033 page 11: 35 lines, 38.4 s
+2026-11-20 04:48:37,135 page 14: 34 lines, 22.6 s
+2026-11-20 04:49:05,497 page 15: 33 lines, 28.3 s
+2026-11-20 04:49:07,729 page 13: 32 lines, 47.7 s
+2026-11-20 04:49:31,849 page 16: 33 lines, 26.3 s
+2026-11-20 04:49:31,852 ALL DONE: load 0.6 s, decode 211.6 s wall / 250.2 s cpu, peak 666 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/fold/lines_mapped.json
+WER norm 20.15% | CER norm 5.72% -> outputs/x04/illum/tune/p6_sweep/runs/fold/score_oficial
+WER norm 10.22% | CER norm 3.99% -> outputs/x04/illum/tune/p6_sweep/runs/fold/score_gemini
+2026-11-20 04:49:46,092 page 14: 34 lines, 38.3 s
+2026-11-20 04:50:34,698 page 15: 33 lines, 48.6 s
+2026-11-20 04:51:19,467 page 16: 33 lines, 44.8 s
+2026-11-20 04:51:19,470 ALL DONE: load 0.6 s, decode 344.2 s wall / 383.5 s cpu, peak 670 MB
+mapped 0 characters (0 distinct) -> outputs/x04/illum/tune/p6_sweep/runs/minlen3/lines_mapped.json
+WER norm 19.53% | CER norm 5.51% -> outputs/x04/illum/tune/p6_sweep/runs/minlen3/score_oficial
+WER norm 9.36% | CER norm 3.76% -> outputs/x04/illum/tune/p6_sweep/runs/minlen3/score_gemini
+2026-11-20 04:51:20,289 minlen3 gemini 9.36 oficial 19.53
+2026-11-20 04:51:20,289 fold gemini 10.22 oficial 20.15
+2026-11-20 04:51:20,290 P6 chosen []: gemini 9.36 oficial 19.53
+	Command being timed: "bash tools/run_x04.sh tune illum outputs/x04 cuda:0"
+	User time (seconds): 5039.29
+	System time (seconds): 11.85
+	Percent of CPU this job got: 214%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 39:19.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1858592
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 519
+	Minor (reclaiming a frame) page faults: 2787632
+	Voluntary context switches: 107313
+	Involuntary context switches: 125848
+	Swaps: 0
+	File system inputs: 50056
+	File system outputs: 16952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,30 @@
+{
+ "accepted": {},
+ "chosen": [],
+ "overrides": {},
+ "result": {
+  "name": "base",
+  "overrides": {},
+  "oficial": {
+   "wer": 19.53,
+   "cer": 5.51
+  },
+  "gemini": {
+   "wer": 9.36,
+   "cer": 3.76
+  }
+ },
+ "base": {
+  "name": "base",
+  "overrides": {},
+  "oficial": {
+   "wer": 19.53,
+   "cer": 5.51
+  },
+  "gemini": {
+   "wer": 9.36,
+   "cer": 3.76
+  }
+ },
+ "config_source": "configs/x04/illum.json"
+}

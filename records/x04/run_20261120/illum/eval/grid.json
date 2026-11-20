@@ -1,0 +1,44 @@
+{
+ "r1_st_c1m\u00b7p6": {
+  "heldout/gemini": {
+   "wer": 6.33,
+   "cer": 2.26
+  },
+  "heldout/oficial": {
+   "wer": 18.74,
+   "cer": 4.35
+  },
+  "test10/gemini": {
+   "wer": 3.49,
+   "cer": 1.5
+  }
+ },
+ "x04_illum\u00b7p0": {
+  "heldout/gemini": {
+   "wer": 15.81,
+   "cer": 4.31
+  },
+  "heldout/oficial": {
+   "wer": 26.3,
+   "cer": 6.11
+  },
+  "test10/gemini": {
+   "wer": 11.94,
+   "cer": 3.35
+  }
+ },
+ "x04_illum\u00b7p6": {
+  "heldout/gemini": {
+   "wer": 6.02,
+   "cer": 2.0
+  },
+  "heldout/oficial": {
+   "wer": 17.64,
+   "cer": 3.95
+  },
+  "test10/gemini": {
+   "wer": 3.67,
+   "cer": 1.62
+  }
+ }
+}

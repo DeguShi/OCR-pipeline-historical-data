@@ -1,0 +1,30 @@
+{
+ "accepted": {},
+ "chosen": [],
+ "overrides": {},
+ "result": {
+  "name": "base",
+  "overrides": {},
+  "oficial": {
+   "wer": 19.7,
+   "cer": 5.66
+  },
+  "gemini": {
+   "wer": 9.74,
+   "cer": 3.87
+  }
+ },
+ "base": {
+  "name": "base",
+  "overrides": {},
+  "oficial": {
+   "wer": 19.7,
+   "cer": 5.66
+  },
+  "gemini": {
+   "wer": 9.74,
+   "cer": 3.87
+  }
+ },
+ "config_source": "configs/x04/blue_illum.json"
+}

@@ -1,0 +1,214 @@
+Using bfloat16 Automatic Mixed Precision (AMP)
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+`Trainer(val_check_interval=1.0)` was configured so validation will run at the end of the training epoch..
+Loading from checkpoint models/10.5281_zenodo.21788410/medium.safetensors.
+You are using a CUDA device ('NVIDIA L4') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Loading `train_dataloader` to estimate number of stepping batches.
+┏━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃    ┃ Name                          ┃ Type           ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0  │ net                           │ PPOCRv6Model   │ 15.9 M │ train │     0 │
+│ 1  │ net.nn                        │ PPOCRv6Recogn… │ 15.9 M │ train │     0 │
+│ 2  │ criterion                     │ CTCLoss        │      0 │ train │     0 │
+│ 3  │ nrtr_criterion                │ CrossEntropyL… │      0 │ train │     0 │
+│ 4  │ val_cer                       │ CharErrorRate  │      0 │ train │     0 │
+│ 5  │ val_wer                       │ WordErrorRate  │      0 │ train │     0 │
+│ 6  │ nrtr_head                     │ NRTRHead       │ 18.9 M │ train │     0 │
+│ 7  │ nrtr_head.input_proj          │ Linear         │  393 K │ train │     0 │
+│ 8  │ nrtr_head.embedding           │ Embeddings     │  832 K │ train │     0 │
+│ 9  │ nrtr_head.positional_encoding │ PositionalEnc… │      0 │ train │     0 │
+│ 10 │ nrtr_head.decoder             │ ModuleList     │ 16.8 M │ train │     0 │
+│ 11 │ nrtr_head.tgt_word_prj        │ Linear         │  832 K │ train │     0 │
+└────┴───────────────────────────────┴────────────────┴────────┴───────┴───────┘
+Trainable params: 34.7 M                                                        
+Non-trainable params: 0                                                         
+Total params: 34.7 M                                                            
+Total estimated model params size (MB): 138.923                                 
+Modules in train mode: 414                                                      
+Modules in eval mode: 0                                                         
+Total FLOPs: 0                                                                  
+stage 0/19 ━━━━━━━━━━━━━━━━ 137/137 0:02:16 • 0:00:00 0.78it/s v_num: 0.000     
+                                                               train_loss_step: 
+                                                               8.204            
+                                                               val_accuracy:    
+                                                               0.739            
+                                                               val_word_accurac…
+                                                               0.338            
+                                                               train_loss_epoch:
+                                                               8.859            
+stage 1/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:51 • 0:00:00 1.26it/s v_num: 0.000     
+                                                               train_loss_step: 
+                                                               5.071            
+                                                               val_accuracy:    
+                                                               0.857            
+                                                               val_word_accurac…
+                                                               0.527            
+                                                               train_loss_epoch:
+                                                               6.593            
+stage 2/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 • 0:00:00 1.26it/s v_num: 0.000     
+                                                               train_loss_step: 
+                                                               3.932            
+                                                               val_accuracy:    
+                                                               0.921            
+                                                               val_word_accurac…
+                                                               0.695            
+                                                               train_loss_epoch:
+                                                               4.172            
+stage 3/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:51 • 0:00:00 1.26it/s v_num: 0.000     
+                                                               train_loss_step: 
+                                                               3.389            
+                                                               val_accuracy:    
+                                                               0.938            
+                                                               val_word_accurac…
+                                                               0.748            
+                                                               train_loss_epoch:
+                                                               3.534            
+stage 4/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 • 0:00:00 1.26it/s v_num: 0.000     
+                                                               train_loss_step: 
+                                                               3.175            
+                                                               val_accuracy:    
+                                                               0.946            
+                                                               val_word_accurac…
+                                                               0.781            
+                                                               train_loss_epoch:
+                                                               3.336            
+stage 5/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 • 0:00:00 1.26it/s v_num: 0.000     
+                                                               train_loss_step: 
+                                                               3.204            
+                                                               val_accuracy:    
+                                                               0.951            
+                                                               val_word_accurac…
+                                                               0.800            
+                                                               train_loss_epoch:
+                                                               3.219            
+stage 6/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:51 • 0:00:00 1.26it/s v_num: 0.000     
+                                                               train_loss_step: 
+                                                               3.088            
+                                                               val_accuracy:    
+                                                               0.956            
+                                                               val_word_accurac…
+                                                               0.818            
+                                                               train_loss_epoch:
+                                                               3.129            
+stage 7/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 • 0:00:00 1.26it/s v_num: 0.000     
+                                                               train_loss_step: 
+                                                               2.830            
+                                                               val_accuracy:    
+                                                               0.955            
+                                                               val_word_accurac…
+                                                               0.817            
+                                                               train_loss_epoch:
+                                                               3.043            
+stage 8/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 • 0:00:00 1.26it/s v_num: 0.000     
+                                                               train_loss_step: 
+                                                               2.947            
+                                                               val_accuracy:    
+                                                               0.956            
+                                                               val_word_accurac…
+                                                               0.824            
+                                                               train_loss_epoch:
+                                                               2.956            
+stage 9/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 • 0:00:00 1.26it/s v_num: 0.000     
+                                                               train_loss_step: 
+                                                               2.898            
+                                                               val_accuracy:    
+                                                               0.957            
+                                                               val_word_accurac…
+                                                               0.823            
+                                                               train_loss_epoch:
+                                                               2.866            
+stage 10/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:51 •        1.26it/s v_num: 0.000     
+                                     0:00:00                   train_loss_step: 
+                                                               2.757            
+                                                               val_accuracy:    
+                                                               0.957            
+                                                               val_word_accurac…
+                                                               0.825            
+                                                               train_loss_epoch:
+                                                               2.773            
+stage 11/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 •        1.26it/s v_num: 0.000     
+                                     0:00:00                   train_loss_step: 
+                                                               2.703            
+                                                               val_accuracy:    
+                                                               0.957            
+                                                               val_word_accurac…
+                                                               0.828            
+                                                               train_loss_epoch:
+                                                               2.687            
+stage 12/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 •        1.26it/s v_num: 0.000     
+                                     0:00:00                   train_loss_step: 
+                                                               2.634            
+                                                               val_accuracy:    
+                                                               0.958            
+                                                               val_word_accurac…
+                                                               0.831            
+                                                               train_loss_epoch:
+                                                               2.615            
+stage 13/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 •        1.26it/s v_num: 0.000     
+                                     0:00:00                   train_loss_step: 
+                                                               2.591            
+                                                               val_accuracy:    
+                                                               0.959            
+                                                               val_word_accurac…
+                                                               0.834            
+                                                               train_loss_epoch:
+                                                               2.555            
+stage 14/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 •        1.26it/s v_num: 0.000     
+                                     0:00:00                   train_loss_step: 
+                                                               2.470            
+                                                               val_accuracy:    
+                                                               0.959            
+                                                               val_word_accurac…
+                                                               0.837            
+                                                               train_loss_epoch:
+                                                               2.501            
+stage 15/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:51 •        1.25it/s v_num: 0.000     
+                                     0:00:00                   train_loss_step: 
+                                                               2.409            
+                                                               val_accuracy:    
+                                                               0.959            
+                                                               val_word_accurac…
+                                                               0.835            
+                                                               train_loss_epoch:
+                                                               2.463            
+stage 16/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:51 •        1.26it/s v_num: 0.000     
+                                     0:00:00                   train_loss_step: 
+                                                               2.412            
+                                                               val_accuracy:    
+                                                               0.960            
+                                                               val_word_accurac…
+                                                               0.835            
+                                                               train_loss_epoch:
+                                                               2.434            
+stage 17/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 •        1.26it/s v_num: 0.000     
+                                     0:00:00                   train_loss_step: 
+                                                               2.487            
+                                                               val_accuracy:    
+                                                               0.959            
+                                                               val_word_accurac…
+                                                               0.833            
+                                                               train_loss_epoch:
+                                                               2.415            
+stage 18/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:51 •        1.26it/s v_num: 0.000     
+                                     0:00:00                   train_loss_step: 
+                                                               2.628            
+                                                               val_accuracy:    
+                                                               0.959            
+                                                               val_word_accurac…
+                                                               0.835            
+                                                               train_loss_epoch:
+                                                               2.401            
+`Trainer.fit` stopped: `max_epochs=20` reached.
+stage 19/19 ━━━━━━━━━━━━━━━━ 137/137 0:01:50 •        1.26it/s v_num: 0.000     
+                                     0:00:00                   train_loss_step: 
+                                                               2.282            
+                                                               val_accuracy:    
+                                                               0.960            
+                                                               val_word_accurac…
+                                                               0.837            
+                                                               train_loss_epoch:
+                                                               2.397            
+Converting best model /content/x04/outputs/x04/blue_illum/train/model_x04_blue_illum_lr1e-4/checkpoint_16-0.9598.ckpt (score: 0.9598) to weights file /content/x04/outputs/x04/blue_illum/train/model_x04_blue_illum_lr1e-4/best_0.9598.safetensors

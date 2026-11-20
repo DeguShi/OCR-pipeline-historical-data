@@ -1,0 +1,62 @@
+[
+ {
+  "wer_a": 17.64,
+  "wer_b": 18.74,
+  "dwer": -1.1,
+  "ci95": [
+   -2.21,
+   -0.31
+  ],
+  "p_signflip": 0.06,
+  "blocks": 65,
+  "a": "x04_illum\u00b7p6",
+  "b": "r1_st_c1m\u00b7p6",
+  "set": "heldout",
+  "ref": "oficial",
+  "pages_won_tied_lost": [
+   3,
+   0,
+   0
+  ]
+ },
+ {
+  "wer_a": 6.02,
+  "wer_b": 6.33,
+  "dwer": -0.3,
+  "ci95": [
+   -1.35,
+   0.75
+  ],
+  "p_signflip": 0.78,
+  "blocks": 67,
+  "a": "x04_illum\u00b7p6",
+  "b": "r1_st_c1m\u00b7p6",
+  "set": "heldout",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "wer_a": 3.67,
+  "wer_b": 3.49,
+  "dwer": 0.18,
+  "ci95": [
+   -0.4,
+   0.75
+  ],
+  "p_signflip": 0.65,
+  "blocks": 231,
+  "a": "x04_illum\u00b7p6",
+  "b": "r1_st_c1m\u00b7p6",
+  "set": "test10",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   3,
+   3,
+   4
+  ]
+ }
+]

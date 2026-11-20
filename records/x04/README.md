@@ -65,3 +65,48 @@ A first L4 session was lost before it ran: a Colab CLI command under the free ac
 shared local `sessions.json` (the CLI prunes local sessions it cannot see under the current account), after which the
 VM went unpolled and was released. Pro commands now run with a separate HOME (own token and session file).
 Full job launched 2026-11-20 ~00:40: raw, blue_illum, illum in sequence, each train + tune (with the P6 sweep).
+
+## 2026-11-20 — result
+
+**Runs.** Colab Pro L4, bf16-mixed, batch 16, code a7c1768 (train/tune) and 2e4e77b (eval); one sequential job,
+each variant ~40 min training + ~40 min tuning (P6 sweep with 2 workers), eval 10 min. Units: 13.06 (190.46 →
+177.40), including the first L4 session lost before it ran. Records: `run_20261120/` (logs, environments, tool SHAs,
+rebuild checks, tuning scores and sweeps, the illum eval with lines and scores). Weights not in git:
+`outputs/x04_colab_full/` (sha256 in each `weights.sha256`).
+
+**Tuning pages** (9 pages, official GT, WER / CER; validation accuracy is kraken's best checkpoint):
+
+| model | P0 | P6 | val. acc. |
+|---|---|---|---|
+| st_c1m (E16, L4 bf16) | — | 19.64 / 5.57 | — |
+| raw (control, same recipe, L4 bf16) | 35.21 / 10.57 | 20.82 / 6.53 | 0.9592 |
+| blue_illum | 31.38 / 8.50 | 19.70 / 5.66 | 0.9598 |
+| illum | 31.32 / 8.65 | **19.53 / 5.51** | 0.9601 |
+
+No P6 sweep variant was accepted for any model (`final_overrides.json`: chosen []).
+
+- **Retrain noise.** The control, with the seed, lines, recipe, GPU type and precision of st_c1m, errs 1.18 WER
+  points more than st_c1m on the tuning pages. One retrain gives one draw of this noise, not its spread.
+- **Treatment.** Both treated variants read better greedily than the control (P0 −3.83 and −3.89 points); after P6
+  the gap is 1.12 (blue_illum) and 1.29 (illum). Only illum passes the threshold of 1.18, by 0.11.
+- **Frozen:** illum (`frozen.json`), before any held-out or test page was decoded with an X04 model.
+
+**Evaluation of illum, once** (difference = illum·P6 minus R1·P6 from E20; word-block CI95; exact page sign-flip p):
+
+| set / reference | illum·P6 | R1·P6 | difference | block CI95 | page CI95 | pages won/tied/lost |
+|---|---|---|---|---|---|---|
+| held-out / official (\RH) | 17.64 | 18.74 | −1.10 | [−2.21, −0.31] | [−1.66, −0.42] | 3/0/0 (p 0.25) |
+| held-out / Gemini | 6.02 | 6.33 | −0.30 | [−1.35, 0.75] | [−1.60, 0.44] | 1/1/1 |
+| test10 / Gemini | 3.67 | 3.49 | +0.18 | [−0.40, 0.75] | [−0.14, 0.51] | 3/3/4 (p 0.47) |
+
+**Against the criterion.** illum meets both parts: tuning P6 below the control by more than the measured noise, and
+held-out against the official GT not worse (lower by 1.10; three pages, so the page test cannot reach p < 0.25). On
+test10, illum and R1·P6 are not distinguishable. By the rule written before the run, illum qualifies as v7.
+
+**Reading.** The consistent part is greedy reading: the treated image lowers tuning P0 by about 4 points against
+the control. After P6 the differences between models (st_c1m, control, treated) are of the size of the measured
+retrain noise, and on the test pages illum does not differ from v6. Whether to adopt illum as the main recognizer
+is left to the author: it changes the paper's main system for a gain that the test set does not show.
+
+**Also useful elsewhere.** A retrain of the same recipe moved tuning WER by 1.18 points; differences of about one
+point between single trained recognizers (e.g. R1 vs R4 on held-out in E20) are within that.

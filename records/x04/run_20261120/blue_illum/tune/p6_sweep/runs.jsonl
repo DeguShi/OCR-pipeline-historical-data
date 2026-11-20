@@ -1,0 +1,17 @@
+{"name": "base", "overrides": {}, "oficial": {"wer": 19.7, "cer": 5.66}, "gemini": {"wer": 9.74, "cer": 3.87}}
+{"name": "alpha8", "overrides": {"ctc_alpha": 8}, "oficial": {"wer": 19.58, "cer": 5.67}, "gemini": {"wer": 9.63, "cer": 3.88}}
+{"name": "alpha24", "overrides": {"ctc_alpha": 24}, "oficial": {"wer": 19.64, "cer": 5.69}, "gemini": {"wer": 9.68, "cer": 3.9}}
+{"name": "beta05", "overrides": {"context_beta": 0.5}, "oficial": {"wer": 19.86, "cer": 5.7}, "gemini": {"wer": 10.11, "cer": 3.92}}
+{"name": "beta15", "overrides": {"context_beta": 1.5}, "oficial": {"wer": 19.58, "cer": 5.76}, "gemini": {"wer": 9.79, "cer": 4.01}}
+{"name": "ratio04", "overrides": {"lexicon_max_ratio": 0.4}, "oficial": {"wer": 19.81, "cer": 5.68}, "gemini": {"wer": 9.84, "cer": 3.87}}
+{"name": "ratio06", "overrides": {"lexicon_max_ratio": 0.6}, "oficial": {"wer": 19.7, "cer": 5.66}, "gemini": {"wer": 9.74, "cer": 3.87}}
+{"name": "short40", "overrides": {"context_short": 40}, "oficial": {"wer": 19.7, "cer": 5.66}, "gemini": {"wer": 9.74, "cer": 3.87}}
+{"name": "short80", "overrides": {"context_short": 80}, "oficial": {"wer": 19.7, "cer": 5.66}, "gemini": {"wer": 9.74, "cer": 3.87}}
+{"name": "cand20", "overrides": {"ctc_candidates": 20}, "oficial": {"wer": 19.7, "cer": 5.68}, "gemini": {"wer": 9.74, "cer": 3.89}}
+{"name": "cand50", "overrides": {"ctc_candidates": 50}, "oficial": {"wer": 19.58, "cer": 5.57}, "gemini": {"wer": 9.63, "cer": 3.78}}
+{"name": "nbest3", "overrides": {"context_nbest": 3}, "oficial": {"wer": 19.75, "cer": 5.68}, "gemini": {"wer": 9.79, "cer": 3.91}}
+{"name": "nbest8", "overrides": {"context_nbest": 8}, "oficial": {"wer": 19.64, "cer": 5.62}, "gemini": {"wer": 9.68, "cer": 3.83}}
+{"name": "beam0", "overrides": {"beam": 0}, "oficial": {"wer": 19.98, "cer": 5.77}, "gemini": {"wer": 10.22, "cer": 3.96}}
+{"name": "beam128", "overrides": {"beam": 128}, "oficial": {"wer": 19.7, "cer": 5.68}, "gemini": {"wer": 9.74, "cer": 3.89}}
+{"name": "minlen3", "overrides": {"lexicon_min_len": 3}, "oficial": {"wer": 19.58, "cer": 5.62}, "gemini": {"wer": 9.58, "cer": 3.81}}
+{"name": "fold", "overrides": {"fold_accents": true}, "oficial": {"wer": 20.26, "cer": 5.91}, "gemini": {"wer": 10.59, "cer": 4.11}}

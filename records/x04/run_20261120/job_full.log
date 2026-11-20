@@ -1,0 +1,44 @@
+PART setup 0s
+2026-11-20 00:47:46,157 rec_ops ()
+2026-11-20 00:48:52,145 REBUILD OK: {'lines': 2532, 'kept': 2425, 'pages': 78, 'kept_chars': 96248}
+{"thresholds": {"min_chars": 10, "min_mean_prob": 0.9, "min_min_prob": 0.0, "max_change": 0.1, "min_known": 0.0, "max_transcript_cer": 0.4}, "lines": 2532, "kept": 2425, "pages": 78, "kept_chars": 96248}
+6f49a1dba26fb957d026f4d254747af048a197e06c6d8a85b4b08122299ea73f  outputs/x04/raw/train/train.arrow
+TRAIN x04_raw_lr1e-4 batch 16 best best_0.9592.safetensors sha256 aec2d06e897cdd87
+aec2d06e897cdd8716d8fea1ccb87c69af4ec891d2d84d37b4e83505b4040862  models/finetuned/x04/x04_raw.safetensors
+PART raw train 2488s
+  raw train 	Elapsed (wall clock) time (h:mm:ss or m:ss): 41:27.94
+  raw train 	Maximum resident set size (kbytes): 4775912
+TUNE raw p0 35.21 10.57
+TUNE raw p6 20.82 6.53
+PART raw tune 2612s
+  raw tune 	Elapsed (wall clock) time (h:mm:ss or m:ss): 43:32.06
+  raw tune 	Maximum resident set size (kbytes): 2127052
+2026-11-20 02:12:46,480 rec_ops ('channel', 'illumination')
+2026-11-20 02:13:22,172 REBUILD OK: {'lines': 2532, 'kept': 2425, 'pages': 78, 'kept_chars': 96248}
+{"thresholds": {"min_chars": 10, "min_mean_prob": 0.9, "min_min_prob": 0.0, "max_change": 0.1, "min_known": 0.0, "max_transcript_cer": 0.4}, "lines": 2532, "kept": 2425, "pages": 78, "kept_chars": 96248}
+11129b464c653511c30371a9efd08e48dfe5be337b7a34a995c5cfdda7e45e2c  outputs/x04/blue_illum/train/train.arrow
+TRAIN x04_blue_illum_lr1e-4 batch 16 best best_0.9598.safetensors sha256 b031c2a86b571084
+b031c2a86b5710844896e584123218e863a176b2a3054f3adf1f704becd0704a  models/finetuned/x04/x04_blue_illum.safetensors
+PART blue_illum train 2434s
+  blue_illum train 	Elapsed (wall clock) time (h:mm:ss or m:ss): 40:33.98
+  blue_illum train 	Maximum resident set size (kbytes): 4767876
+TUNE blue_illum p0 31.38 8.5
+TUNE blue_illum p6 19.7 5.66
+PART blue_illum tune 2287s
+  blue_illum tune 	Elapsed (wall clock) time (h:mm:ss or m:ss): 38:06.68
+  blue_illum tune 	Maximum resident set size (kbytes): 1864176
+2026-11-20 03:31:27,427 rec_ops ('illumination',)
+2026-11-20 03:32:00,901 REBUILD OK: {'lines': 2532, 'kept': 2425, 'pages': 78, 'kept_chars': 96248}
+{"thresholds": {"min_chars": 10, "min_mean_prob": 0.9, "min_min_prob": 0.0, "max_change": 0.1, "min_known": 0.0, "max_transcript_cer": 0.4}, "lines": 2532, "kept": 2425, "pages": 78, "kept_chars": 96248}
+75d43d236edd58973ae067efcb6cecd527bc3b44e4ddd3ce575ca58106763702  outputs/x04/illum/train/train.arrow
+TRAIN x04_illum_lr1e-4 batch 16 best best_0.9601.safetensors sha256 17da5634553e6380
+17da5634553e63805f12908ac42568517bddbca0b0656dc1ce4c4d1b43628250  models/finetuned/x04/x04_illum.safetensors
+PART illum train 2435s
+  illum train 	Elapsed (wall clock) time (h:mm:ss or m:ss): 40:34.78
+  illum train 	Maximum resident set size (kbytes): 4767208
+TUNE illum p0 31.32 8.65
+TUNE illum p6 19.53 5.51
+PART illum tune 2360s
+  illum tune 	Elapsed (wall clock) time (h:mm:ss or m:ss): 39:19.99
+  illum tune 	Maximum resident set size (kbytes): 1858592
+JOB_OK

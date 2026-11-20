@@ -1,0 +1,56 @@
+[
+ {
+  "a": "x04_illum\u00b7p6",
+  "b": "r1_st_c1m\u00b7p6",
+  "set": "heldout",
+  "ref": "oficial",
+  "pages": 3,
+  "won_tied_lost": [
+   3,
+   0,
+   0
+  ],
+  "dwer": -1.1,
+  "p_signflip_pages": 0.25,
+  "ci95_page_bootstrap": [
+   -1.66,
+   -0.42
+  ]
+ },
+ {
+  "a": "x04_illum\u00b7p6",
+  "b": "r1_st_c1m\u00b7p6",
+  "set": "heldout",
+  "ref": "gemini",
+  "pages": 3,
+  "won_tied_lost": [
+   1,
+   1,
+   1
+  ],
+  "dwer": -0.3,
+  "p_signflip_pages": 1.0,
+  "ci95_page_bootstrap": [
+   -1.6,
+   0.44
+  ]
+ },
+ {
+  "a": "x04_illum\u00b7p6",
+  "b": "r1_st_c1m\u00b7p6",
+  "set": "test10",
+  "ref": "gemini",
+  "pages": 10,
+  "won_tied_lost": [
+   3,
+   3,
+   4
+  ],
+  "dwer": 0.18,
+  "p_signflip_pages": 0.4688,
+  "ci95_page_bootstrap": [
+   -0.14,
+   0.51
+  ]
+ }
+]
