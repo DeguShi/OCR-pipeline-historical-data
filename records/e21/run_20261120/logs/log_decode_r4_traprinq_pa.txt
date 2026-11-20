@@ -1,0 +1,7 @@
+2026-11-20 00:58:27,744 20 pages, 428594 LM unigrams, 163 labels
+2026-11-20 00:58:38,625 Alphabet determined to be of regular style.
+2026-11-20 00:58:38,658 Alphabet determined to be of regular style.
+2026-11-20 01:00:20,186 alpha 0.786 beta -0.313 -> outputs/e21/raw/r4_traprinq/pa/a0.786_b-0.313
+mapped 5 characters (4 distinct) -> outputs/e21/lines/r4_traprinq/pa.json
+WER norm 34.61% | CER norm 12.64% -> outputs/e21/score/atas/r4_traprinq/pa/gemini
+DECODED r4_traprinq pa

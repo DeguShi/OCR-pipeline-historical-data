@@ -1,0 +1,7 @@
+2026-11-20 00:41:29,981 20 pages, 428594 LM unigrams, 117 labels
+2026-11-20 00:41:42,391 Alphabet determined to be of regular style.
+2026-11-20 00:41:42,634 Alphabet determined to be of regular style.
+2026-11-20 00:44:55,362 alpha 0.67 beta 0.757 -> outputs/e21/raw/r3_mccatmus/pa/a0.67_b0.757
+mapped 50 characters (15 distinct) -> outputs/e21/lines/r3_mccatmus/pa.json
+WER norm 68.72% | CER norm 30.61% -> outputs/e21/score/atas/r3_mccatmus/pa/gemini
+DECODED r3_mccatmus pa

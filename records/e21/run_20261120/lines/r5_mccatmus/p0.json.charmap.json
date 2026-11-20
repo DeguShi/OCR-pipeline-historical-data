@@ -1,0 +1,27 @@
+{
+ "input": "outputs/e21/raw/r5_mccatmus/p0/lines.json",
+ "alphabet_size": 88,
+ "mapped": 6,
+ "map": {
+  "ĩ": {
+   "n": 2,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH TILDE"
+  },
+  "í": {
+   "n": 2,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH ACUTE"
+  },
+  "ś": {
+   "n": 1,
+   "to": "s",
+   "name": "LATIN SMALL LETTER S WITH ACUTE"
+  },
+  "ŗ": {
+   "n": 1,
+   "to": "r",
+   "name": "LATIN SMALL LETTER R WITH CEDILLA"
+  }
+ }
+}

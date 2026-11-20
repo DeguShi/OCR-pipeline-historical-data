@@ -1,0 +1,82 @@
+{
+ "input": "outputs/e21/raw/r3_mccatmus/pa/a0.67_b0.757/lines.json",
+ "alphabet_size": 88,
+ "mapped": 50,
+ "map": {
+  "⟦": {
+   "n": 10,
+   "to": "",
+   "name": "MATHEMATICAL LEFT WHITE SQUARE BRACKET"
+  },
+  "à": {
+   "n": 9,
+   "to": "a",
+   "name": "LATIN SMALL LETTER A WITH GRAVE"
+  },
+  "́": {
+   "n": 5,
+   "to": "",
+   "name": "COMBINING ACUTE ACCENT"
+  },
+  "⟧": {
+   "n": 5,
+   "to": "",
+   "name": "MATHEMATICAL RIGHT WHITE SQUARE BRACKET"
+  },
+  "̀": {
+   "n": 4,
+   "to": "",
+   "name": "COMBINING GRAVE ACCENT"
+  },
+  "?": {
+   "n": 4,
+   "to": "",
+   "name": "QUESTION MARK"
+  },
+  "+": {
+   "n": 3,
+   "to": "",
+   "name": "PLUS SIGN"
+  },
+  "^": {
+   "n": 2,
+   "to": "",
+   "name": "CIRCUMFLEX ACCENT"
+  },
+  "è": {
+   "n": 2,
+   "to": "e",
+   "name": "LATIN SMALL LETTER E WITH GRAVE"
+  },
+  "ù": {
+   "n": 1,
+   "to": "u",
+   "name": "LATIN SMALL LETTER U WITH GRAVE"
+  },
+  "ì": {
+   "n": 1,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH GRAVE"
+  },
+  "W": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN CAPITAL LETTER W"
+  },
+  "_": {
+   "n": 1,
+   "to": "",
+   "name": "LOW LINE"
+  },
+  "!": {
+   "n": 1,
+   "to": "",
+   "name": "EXCLAMATION MARK"
+  },
+  "⁊": {
+   "n": 1,
+   "to": "",
+   "name": "TIRONIAN SIGN ET"
+  }
+ }
+}

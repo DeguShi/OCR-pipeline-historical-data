@@ -1,0 +1,47 @@
+{
+ "input": "outputs/e21/raw/r2_traprinq/pa/a0.67_b0.757/lines.json",
+ "alphabet_size": 88,
+ "mapped": 113,
+ "map": {
+  "_": {
+   "n": 54,
+   "to": "",
+   "name": "LOW LINE"
+  },
+  "̃": {
+   "n": 28,
+   "to": "",
+   "name": "COMBINING TILDE"
+  },
+  "̄": {
+   "n": 14,
+   "to": "",
+   "name": "COMBINING MACRON"
+  },
+  "̧": {
+   "n": 13,
+   "to": "",
+   "name": "COMBINING CEDILLA"
+  },
+  "ŗ": {
+   "n": 1,
+   "to": "r",
+   "name": "LATIN SMALL LETTER R WITH CEDILLA"
+  },
+  "/": {
+   "n": 1,
+   "to": "",
+   "name": "SOLIDUS"
+  },
+  "Ç": {
+   "n": 1,
+   "to": "C",
+   "name": "LATIN CAPITAL LETTER C WITH CEDILLA"
+  },
+  "ꝯ": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN SMALL LETTER CON"
+  }
+ }
+}

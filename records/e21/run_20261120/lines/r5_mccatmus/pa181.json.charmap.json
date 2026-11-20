@@ -1,0 +1,37 @@
+{
+ "input": "outputs/e21/raw/r5_mccatmus/pa181/a1.817_b2.136/lines.json",
+ "alphabet_size": 88,
+ "mapped": 25,
+ "map": {
+  "̧": {
+   "n": 14,
+   "to": "",
+   "name": "COMBINING CEDILLA"
+  },
+  "̃": {
+   "n": 5,
+   "to": "",
+   "name": "COMBINING TILDE"
+  },
+  "́": {
+   "n": 3,
+   "to": "",
+   "name": "COMBINING ACUTE ACCENT"
+  },
+  "ĩ": {
+   "n": 1,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH TILDE"
+  },
+  "+": {
+   "n": 1,
+   "to": "",
+   "name": "PLUS SIGN"
+  },
+  "?": {
+   "n": 1,
+   "to": "",
+   "name": "QUESTION MARK"
+  }
+ }
+}

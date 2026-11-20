@@ -1,0 +1,24 @@
+2026-11-20 00:29:31,951 page 3: 42 lines, 42.5 s
+2026-11-20 00:30:14,801 page 6: 41 lines, 42.8 s
+2026-11-20 00:30:51,626 page 7: 41 lines, 36.8 s
+2026-11-20 00:31:43,740 page 9: 42 lines, 52.1 s
+2026-11-20 00:32:26,968 page 14: 39 lines, 43.2 s
+2026-11-20 00:33:01,827 page 15: 41 lines, 34.8 s
+2026-11-20 00:33:38,029 page 16: 41 lines, 36.2 s
+2026-11-20 00:34:23,133 page 18: 40 lines, 45.1 s
+2026-11-20 00:35:05,981 page 21: 42 lines, 42.8 s
+2026-11-20 00:35:39,346 page 23: 42 lines, 33.3 s
+2026-11-20 00:36:02,784 page 28: 36 lines, 23.4 s
+2026-11-20 00:36:41,615 page 33: 42 lines, 38.8 s
+2026-11-20 00:37:17,033 page 35: 40 lines, 35.4 s
+2026-11-20 00:37:54,279 page 37: 33 lines, 37.2 s
+2026-11-20 00:38:23,121 page 38: 36 lines, 28.8 s
+2026-11-20 00:39:11,308 page 43: 44 lines, 48.2 s
+2026-11-20 00:39:55,532 page 45: 39 lines, 44.2 s
+2026-11-20 00:40:23,317 page 47: 38 lines, 27.8 s
+2026-11-20 00:40:59,612 page 48: 41 lines, 36.3 s
+2026-11-20 00:41:22,568 page 50: 29 lines, 22.9 s
+2026-11-20 00:41:22,572 ALL DONE: load 0.7 s, decode 752.6 s wall / 747.0 s cpu, peak 662 MB
+mapped 0 characters (0 distinct) -> outputs/e21/lines/r2_traprinq/p6.json
+WER norm 60.40% | CER norm 28.78% -> outputs/e21/score/atas/r2_traprinq/p6/gemini
+DECODED r2_traprinq p6

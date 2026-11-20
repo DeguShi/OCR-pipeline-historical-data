@@ -1,0 +1,27 @@
+{
+ "input": "outputs/e21/raw/r4_traprinq/pa/a0.786_b-0.313/lines.json",
+ "alphabet_size": 88,
+ "mapped": 5,
+ "map": {
+  "́": {
+   "n": 2,
+   "to": "",
+   "name": "COMBINING ACUTE ACCENT"
+  },
+  "Ç": {
+   "n": 1,
+   "to": "C",
+   "name": "LATIN CAPITAL LETTER C WITH CEDILLA"
+  },
+  "í": {
+   "n": 1,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH ACUTE"
+  },
+  "̃": {
+   "n": 1,
+   "to": "",
+   "name": "COMBINING TILDE"
+  }
+ }
+}

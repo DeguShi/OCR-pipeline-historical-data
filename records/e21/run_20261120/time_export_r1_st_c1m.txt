@@ -1,0 +1,43 @@
+2026-11-19 22:19:03,899 page 3: 42 lines
+2026-11-19 22:20:46,995 page 6: 41 lines
+2026-11-19 22:22:29,519 page 7: 41 lines
+2026-11-19 22:24:14,175 page 9: 42 lines
+2026-11-19 22:25:43,604 page 14: 39 lines
+2026-11-19 22:27:27,919 page 15: 41 lines
+2026-11-19 22:29:13,901 page 16: 41 lines
+2026-11-19 22:30:56,386 page 18: 40 lines
+2026-11-19 22:32:35,152 page 21: 42 lines
+2026-11-19 22:34:10,181 page 23: 42 lines
+2026-11-19 22:35:34,441 page 28: 36 lines
+2026-11-19 22:37:15,050 page 33: 42 lines
+2026-11-19 22:38:45,633 page 35: 40 lines
+2026-11-19 22:39:55,531 page 37: 33 lines
+2026-11-19 22:41:14,412 page 38: 36 lines
+2026-11-19 22:42:47,929 page 43: 44 lines
+2026-11-19 22:44:14,264 page 45: 39 lines
+2026-11-19 22:45:30,067 page 47: 38 lines
+2026-11-19 22:47:11,261 page 48: 41 lines
+2026-11-19 22:48:13,055 page 50: 29 lines
+	Command being timed: "/content/venv/bin/python tools/export_posteriors.py --config configs/final_v6.json --pages 3,6,7,9,14,15,16,18,21,23,28,33,35,37,38,43,45,47,48,50 --images data/e21/book/images --references data/e21/book/references --cache outputs/e21/cache --device cpu --out outputs/e21/post/r1_st_c1m"
+	User time (seconds): 1851.86
+	System time (seconds): 11.51
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 31:15.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1387864
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2019
+	Minor (reclaiming a frame) page faults: 2366070
+	Voluntary context switches: 7222
+	Involuntary context switches: 153485
+	Swaps: 0
+	File system inputs: 576128
+	File system outputs: 38688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

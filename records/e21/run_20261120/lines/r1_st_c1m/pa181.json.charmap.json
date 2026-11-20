@@ -1,0 +1,52 @@
+{
+ "input": "outputs/e21/raw/r1_st_c1m/pa181/a0.704_b0.852/lines.json",
+ "alphabet_size": 88,
+ "mapped": 27,
+ "map": {
+  "̧": {
+   "n": 14,
+   "to": "",
+   "name": "COMBINING CEDILLA"
+  },
+  "̃": {
+   "n": 6,
+   "to": "",
+   "name": "COMBINING TILDE"
+  },
+  "~": {
+   "n": 1,
+   "to": "",
+   "name": "TILDE"
+  },
+  "?": {
+   "n": 1,
+   "to": "",
+   "name": "QUESTION MARK"
+  },
+  "W": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN CAPITAL LETTER W"
+  },
+  "+": {
+   "n": 1,
+   "to": "",
+   "name": "PLUS SIGN"
+  },
+  "^": {
+   "n": 1,
+   "to": "",
+   "name": "CIRCUMFLEX ACCENT"
+  },
+  "́": {
+   "n": 1,
+   "to": "",
+   "name": "COMBINING ACUTE ACCENT"
+  },
+  "»": {
+   "n": 1,
+   "to": "",
+   "name": "RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK"
+  }
+ }
+}

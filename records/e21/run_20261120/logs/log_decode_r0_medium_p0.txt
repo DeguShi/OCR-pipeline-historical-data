@@ -1,0 +1,4 @@
+2026-11-19 23:46:45,566 20 pages, 789 lines
+mapped 168 characters (40 distinct) -> outputs/e21/lines/r0_medium/p0.json
+WER norm 52.65% | CER norm 14.14% -> outputs/e21/score/atas/r0_medium/p0/gemini
+DECODED r0_medium p0

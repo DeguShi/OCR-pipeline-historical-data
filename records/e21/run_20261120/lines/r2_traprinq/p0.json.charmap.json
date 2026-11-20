@@ -1,0 +1,32 @@
+{
+ "input": "outputs/e21/raw/r2_traprinq/p0/lines.json",
+ "alphabet_size": 88,
+ "mapped": 13,
+ "map": {
+  "̄": {
+   "n": 7,
+   "to": "",
+   "name": "COMBINING MACRON"
+  },
+  "̃": {
+   "n": 2,
+   "to": "",
+   "name": "COMBINING TILDE"
+  },
+  "ẽ": {
+   "n": 2,
+   "to": "e",
+   "name": "LATIN SMALL LETTER E WITH TILDE"
+  },
+  "ꝯ": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN SMALL LETTER CON"
+  },
+  "ĩ": {
+   "n": 1,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH TILDE"
+  }
+ }
+}

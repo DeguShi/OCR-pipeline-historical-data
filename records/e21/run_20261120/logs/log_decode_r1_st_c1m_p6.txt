@@ -1,0 +1,24 @@
+2026-11-20 00:11:47,625 page 3: 42 lines, 34.7 s
+2026-11-20 00:12:26,094 page 6: 41 lines, 38.4 s
+2026-11-20 00:12:55,471 page 7: 41 lines, 29.4 s
+2026-11-20 00:13:35,005 page 9: 42 lines, 39.4 s
+2026-11-20 00:14:09,234 page 14: 39 lines, 34.2 s
+2026-11-20 00:14:38,300 page 15: 41 lines, 29.0 s
+2026-11-20 00:15:14,638 page 16: 41 lines, 36.3 s
+2026-11-20 00:15:48,880 page 18: 40 lines, 34.2 s
+2026-11-20 00:16:19,857 page 21: 42 lines, 30.9 s
+2026-11-20 00:16:44,021 page 23: 42 lines, 24.1 s
+2026-11-20 00:17:05,881 page 28: 36 lines, 21.8 s
+2026-11-20 00:17:39,572 page 33: 42 lines, 33.7 s
+2026-11-20 00:18:11,387 page 35: 40 lines, 31.8 s
+2026-11-20 00:18:36,056 page 37: 33 lines, 24.6 s
+2026-11-20 00:19:06,937 page 38: 36 lines, 30.9 s
+2026-11-20 00:19:45,047 page 43: 44 lines, 38.1 s
+2026-11-20 00:20:22,351 page 45: 39 lines, 37.3 s
+2026-11-20 00:20:52,893 page 47: 38 lines, 30.5 s
+2026-11-20 00:21:18,699 page 48: 41 lines, 25.8 s
+2026-11-20 00:21:41,546 page 50: 29 lines, 22.8 s
+2026-11-20 00:21:41,549 ALL DONE: load 0.7 s, decode 628.0 s wall / 623.1 s cpu, peak 663 MB
+mapped 1 characters (1 distinct) -> outputs/e21/lines/r1_st_c1m/p6.json
+WER norm 22.50% | CER norm 7.26% -> outputs/e21/score/atas/r1_st_c1m/p6/gemini
+DECODED r1_st_c1m p6

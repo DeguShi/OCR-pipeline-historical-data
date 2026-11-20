@@ -1,0 +1,52 @@
+{
+ "input": "outputs/e21/raw/r1_st_c1m/p0/lines.json",
+ "alphabet_size": 88,
+ "mapped": 12,
+ "map": {
+  "̃": {
+   "n": 2,
+   "to": "",
+   "name": "COMBINING TILDE"
+  },
+  "ẽ": {
+   "n": 2,
+   "to": "e",
+   "name": "LATIN SMALL LETTER E WITH TILDE"
+  },
+  "̧": {
+   "n": 2,
+   "to": "",
+   "name": "COMBINING CEDILLA"
+  },
+  "ņ": {
+   "n": 1,
+   "to": "n",
+   "name": "LATIN SMALL LETTER N WITH CEDILLA"
+  },
+  "ŗ": {
+   "n": 1,
+   "to": "r",
+   "name": "LATIN SMALL LETTER R WITH CEDILLA"
+  },
+  "?": {
+   "n": 1,
+   "to": "",
+   "name": "QUESTION MARK"
+  },
+  "W": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN CAPITAL LETTER W"
+  },
+  "ȩ": {
+   "n": 1,
+   "to": "e",
+   "name": "LATIN SMALL LETTER E WITH CEDILLA"
+  },
+  "́": {
+   "n": 1,
+   "to": "",
+   "name": "COMBINING ACUTE ACCENT"
+  }
+ }
+}

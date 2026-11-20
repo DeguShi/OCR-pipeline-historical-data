@@ -31,3 +31,54 @@ R1·PA, R1·PA181 and R0·P6 with block CI, page sign-flip p and page-bootstrap 
 
 **Caveats known in advance.** Gemini reference, not a human GT. st_c1m, R4 and R5 were all trained on Gemini labels of
 book 1, so absolute numbers are optimistic for every adapted recognizer, not only v6.
+
+## 2026-11-20 — result
+
+**Run.** Free Colab CPU VM (2 vCPU), code 4ae4422 (runner SHA checked on the VM), book tarball sha256 618bb007…
+(re-packed with `COPYFILE_DISABLE=1`: the first tarball carried macOS `._*.jpg` files and the smoke test died in
+page discovery). Smoke (page 3, R1/R4, P0/PA/P6) passed first; full job: export 2 h 13 min (R0 43 min, R1 31, R2 21,
+R4 21, R3 9, R5 7), 21 decodes 1 h 44 min, report 30 s. Records: `run_20261120/` (report, scores, mapped lines, logs,
+environments, tool SHAs); posteriors (41 MB) kept off git in `outputs/e21_colab/`.
+
+**Check.** R1·P6 here is 22.50 WER / 7.26 CER, the same as E19's default run (22.50 / 7.26) through
+`ocr_pipeline.run`: the exported-posterior path reproduces it on this book.
+
+**Grid** (20 eval pages, Gemini reference, normalized corpus WER / CER):
+
+| recognizer | P0 | PA | PA181 | P6 |
+|---|---|---|---|---|
+| R0 medium (published) | 52.65 / 14.14 | 30.34 / 9.80 | — | 25.96 / 8.58 |
+| R1 st_c1m (ours) | 50.65 / 13.24 | 26.07 / 7.86 | 25.60 / 7.32 | **22.50 / 7.26** |
+| R2 TraPrInq (published) | 78.94 / 33.92 | 65.61 / 31.48 | — | 60.40 / 28.78 |
+| R3 McCATMuS (published) | 85.40 / 34.83 | 68.72 / 30.61 | — | 58.55 / 26.61 |
+| R4 TraPrInq + our labels | 52.26 / 16.47 | 34.61 / 12.64 | 36.24 / 13.60 | 30.84 / 11.41 |
+| R5 McCATMuS + our labels | 72.15 / 24.02 | 46.83 / 18.00 | 45.66 / 17.83 | 44.06 / 16.35 |
+
+**Paired tests** (difference = first minus second; word-block bootstrap CI95, 10k, seed 42; page bootstrap CI95;
+exact page sign-flip p, 2^20 sign patterns, so p < 0.0001 is printed as 0.0 in the JSON):
+
+| pair | dWER | block CI95 | page CI95 | pages won/tied/lost |
+|---|---|---|---|---|
+| R1·P6 − R4·PA | −12.11 | [−13.97, −10.27] | [−14.72, −9.50] | 19/0/1 |
+| R1·P6 − R4·PA181 | −13.74 | [−15.63, −11.89] | [−16.81, −10.81] | 19/0/1 |
+| R1·P6 − R4·P6 | −8.34 | [−10.29, −6.40] | [−10.70, −5.95] | 19/0/1 |
+| R1·P6 − R5·PA | −24.33 | [−26.56, −22.12] | [−27.48, −21.69] | 20/0/0 |
+| R1·P6 − R5·PA181 | −23.16 | [−25.42, −20.92] | [−26.37, −20.53] | 20/0/0 |
+| R1·P6 − R1·PA | −3.57 | [−4.77, −2.36] | [−4.65, −2.44] | 18/0/2 |
+| R1·P6 − R1·PA181 | −3.10 | [−4.23, −1.99] | [−4.15, −2.03] | 17/1/2 |
+| R1·P6 − R0·P6 | −3.46 | [−5.05, −1.86] | [−5.48, −1.10] | 16/0/4 (p 0.012) |
+| R4·P6 − R4·PA (decoder, R4 fixed) | −3.77 | [−4.88, −2.65] | [−4.45, −3.09] | 19/1/0 |
+| R1·PA − R4·PA (recognizer, PA fixed) | −8.53 | [−10.38, −6.73] | [−10.94, −6.22] | 18/0/2 |
+| R1·P0 − R4·P0 (recognizer, greedy) | −1.61 | [−3.85, 0.61] | [−4.58, 1.56] | 13/0/7 (p 0.34) |
+
+**What this shows.** On the second book the ordering of book 1 holds and the gaps are larger. R1·P6 errs 12.11
+points less than R4·PA (book-1 test: 2.34) and 8.34 less than R4·P6 (book 1: 1.11, p 0.066 there); all page CIs
+exclude zero. Both parts contribute: with R4 fixed, P6 errs 3.77 points less than PA (book 1: 1.24); with PA fixed,
+R1 errs 8.53 less than R4. Read greedily the two adapted recognizers are not distinguishable here (−1.61, CI95 −3.85
+to 0.61), where on book 1 R4 read better (+2.21 on test), so R1's advantage on this book appears only once a
+lexicon-based decoder is applied. The published medium with P6 (25.96) errs less than R4·PA (34.61): fine-tuning
+TraPrInq on book-1 lines did not carry over to this clerk as well as starting from the general recognizer did.
+The larger PA search (181 configurations) does not help R4 here (36.24 vs 34.61).
+
+**Limits.** Gemini reference, not a human GT; all three adapted recognizers learned from Gemini labels of book 1, so
+absolute numbers are optimistic for each of them. Twenty consecutive folios by one clerk; one second book.

@@ -1,0 +1,4 @@
+2026-11-20 00:08:00,873 20 pages, 789 lines
+mapped 12 characters (9 distinct) -> outputs/e21/lines/r1_st_c1m/p0.json
+WER norm 50.65% | CER norm 13.24% -> outputs/e21/score/atas/r1_st_c1m/p0/gemini
+DECODED r1_st_c1m p0

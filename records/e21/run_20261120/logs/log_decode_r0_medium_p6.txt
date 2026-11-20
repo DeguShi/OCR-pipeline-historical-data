@@ -1,0 +1,24 @@
+2026-11-19 23:51:15,678 page 3: 42 lines, 65.6 s
+2026-11-19 23:52:20,737 page 6: 41 lines, 65.0 s
+2026-11-19 23:53:11,575 page 7: 41 lines, 50.8 s
+2026-11-19 23:54:25,056 page 9: 42 lines, 73.4 s
+2026-11-19 23:55:20,141 page 14: 39 lines, 55.1 s
+2026-11-19 23:56:11,975 page 15: 41 lines, 51.8 s
+2026-11-19 23:57:26,324 page 16: 41 lines, 74.3 s
+2026-11-19 23:58:35,886 page 18: 40 lines, 69.5 s
+2026-11-19 23:59:40,922 page 21: 42 lines, 65.0 s
+2026-11-20 00:00:18,968 page 23: 42 lines, 38.0 s
+2026-11-20 00:00:58,545 page 28: 36 lines, 39.5 s
+2026-11-20 00:01:42,667 page 33: 42 lines, 44.1 s
+2026-11-20 00:02:30,562 page 35: 40 lines, 47.9 s
+2026-11-20 00:03:14,228 page 37: 33 lines, 43.6 s
+2026-11-20 00:03:56,237 page 38: 36 lines, 42.0 s
+2026-11-20 00:04:57,237 page 43: 44 lines, 61.0 s
+2026-11-20 00:05:50,196 page 45: 39 lines, 52.9 s
+2026-11-20 00:06:34,612 page 47: 38 lines, 44.4 s
+2026-11-20 00:07:21,402 page 48: 41 lines, 46.8 s
+2026-11-20 00:07:59,236 page 50: 29 lines, 37.8 s
+2026-11-20 00:07:59,247 ALL DONE: load 0.7 s, decode 1068.6 s wall / 1060.1 s cpu, peak 664 MB
+mapped 42 characters (21 distinct) -> outputs/e21/lines/r0_medium/p6.json
+WER norm 25.96% | CER norm 8.58% -> outputs/e21/score/atas/r0_medium/p6/gemini
+DECODED r0_medium p6

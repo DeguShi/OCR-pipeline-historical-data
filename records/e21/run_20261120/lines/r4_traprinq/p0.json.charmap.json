@@ -1,0 +1,37 @@
+{
+ "input": "outputs/e21/raw/r4_traprinq/p0/lines.json",
+ "alphabet_size": 88,
+ "mapped": 7,
+ "map": {
+  "ĩ": {
+   "n": 2,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH TILDE"
+  },
+  "ş": {
+   "n": 1,
+   "to": "s",
+   "name": "LATIN SMALL LETTER S WITH CEDILLA"
+  },
+  "ẽ": {
+   "n": 1,
+   "to": "e",
+   "name": "LATIN SMALL LETTER E WITH TILDE"
+  },
+  "ć": {
+   "n": 1,
+   "to": "c",
+   "name": "LATIN SMALL LETTER C WITH ACUTE"
+  },
+  "í": {
+   "n": 1,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH ACUTE"
+  },
+  "́": {
+   "n": 1,
+   "to": "",
+   "name": "COMBINING ACUTE ACCENT"
+  }
+ }
+}

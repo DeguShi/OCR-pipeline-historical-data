@@ -1,0 +1,112 @@
+{
+ "input": "outputs/e21/raw/r0_medium/p6/lines.json",
+ "alphabet_size": 88,
+ "mapped": 42,
+ "map": {
+  "н": {
+   "n": 5,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER EN"
+  },
+  "°": {
+   "n": 4,
+   "to": "",
+   "name": "DEGREE SIGN"
+  },
+  "о": {
+   "n": 4,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER O"
+  },
+  "е": {
+   "n": 3,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER IE"
+  },
+  "~": {
+   "n": 3,
+   "to": "",
+   "name": "TILDE"
+  },
+  "л": {
+   "n": 2,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER EL"
+  },
+  "и": {
+   "n": 2,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER I"
+  },
+  "с": {
+   "n": 2,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER ES"
+  },
+  "а": {
+   "n": 2,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER A"
+  },
+  "«": {
+   "n": 2,
+   "to": "",
+   "name": "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK"
+  },
+  "à": {
+   "n": 2,
+   "to": "a",
+   "name": "LATIN SMALL LETTER A WITH GRAVE"
+  },
+  "À": {
+   "n": 2,
+   "to": "A",
+   "name": "LATIN CAPITAL LETTER A WITH GRAVE"
+  },
+  "^": {
+   "n": 1,
+   "to": "",
+   "name": "CIRCUMFLEX ACCENT"
+  },
+  "–": {
+   "n": 1,
+   "to": "",
+   "name": "EN DASH"
+  },
+  "í": {
+   "n": 1,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH ACUTE"
+  },
+  "è": {
+   "n": 1,
+   "to": "e",
+   "name": "LATIN SMALL LETTER E WITH GRAVE"
+  },
+  "ь": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER SOFT SIGN"
+  },
+  "д": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER DE"
+  },
+  "в": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER VE"
+  },
+  "т": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER TE"
+  },
+  "р": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER ER"
+  }
+ }
+}

@@ -1,0 +1,24 @@
+2026-11-20 00:45:48,040 page 3: 42 lines, 49.5 s
+2026-11-20 00:46:32,119 page 6: 41 lines, 44.0 s
+2026-11-20 00:47:07,323 page 7: 41 lines, 35.2 s
+2026-11-20 00:47:56,656 page 9: 42 lines, 49.3 s
+2026-11-20 00:48:44,259 page 14: 39 lines, 47.6 s
+2026-11-20 00:49:22,188 page 15: 41 lines, 37.9 s
+2026-11-20 00:50:07,560 page 16: 41 lines, 45.3 s
+2026-11-20 00:51:01,361 page 18: 40 lines, 53.8 s
+2026-11-20 00:51:41,323 page 21: 42 lines, 39.9 s
+2026-11-20 00:52:11,393 page 23: 42 lines, 30.0 s
+2026-11-20 00:52:37,217 page 28: 36 lines, 25.8 s
+2026-11-20 00:53:18,126 page 33: 42 lines, 40.9 s
+2026-11-20 00:53:59,271 page 35: 40 lines, 41.1 s
+2026-11-20 00:54:27,809 page 37: 33 lines, 28.5 s
+2026-11-20 00:55:03,775 page 38: 36 lines, 35.9 s
+2026-11-20 00:55:49,515 page 43: 44 lines, 45.7 s
+2026-11-20 00:56:35,031 page 45: 39 lines, 45.5 s
+2026-11-20 00:57:13,385 page 47: 38 lines, 38.3 s
+2026-11-20 00:57:49,792 page 48: 41 lines, 36.4 s
+2026-11-20 00:58:20,930 page 50: 29 lines, 31.1 s
+2026-11-20 00:58:20,933 ALL DONE: load 0.7 s, decode 801.8 s wall / 795.5 s cpu, peak 662 MB
+mapped 12 characters (7 distinct) -> outputs/e21/lines/r3_mccatmus/p6.json
+WER norm 58.55% | CER norm 26.61% -> outputs/e21/score/atas/r3_mccatmus/p6/gemini
+DECODED r3_mccatmus p6

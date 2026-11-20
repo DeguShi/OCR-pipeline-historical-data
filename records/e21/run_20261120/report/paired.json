@@ -1,0 +1,222 @@
+[
+ {
+  "wer_a": 22.5,
+  "wer_b": 34.61,
+  "dwer": -12.11,
+  "ci95": [
+   -13.97,
+   -10.27
+  ],
+  "p_signflip": 0.0,
+  "blocks": 370,
+  "a": "r1_st_c1m\u00b7p6",
+  "b": "r4_traprinq\u00b7pa",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   19,
+   0,
+   1
+  ]
+ },
+ {
+  "wer_a": 22.5,
+  "wer_b": 36.24,
+  "dwer": -13.74,
+  "ci95": [
+   -15.63,
+   -11.89
+  ],
+  "p_signflip": 0.0,
+  "blocks": 370,
+  "a": "r1_st_c1m\u00b7p6",
+  "b": "r4_traprinq\u00b7pa181",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   19,
+   0,
+   1
+  ]
+ },
+ {
+  "wer_a": 22.5,
+  "wer_b": 30.84,
+  "dwer": -8.34,
+  "ci95": [
+   -10.29,
+   -6.4
+  ],
+  "p_signflip": 0.0,
+  "blocks": 370,
+  "a": "r1_st_c1m\u00b7p6",
+  "b": "r4_traprinq\u00b7p6",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   19,
+   0,
+   1
+  ]
+ },
+ {
+  "wer_a": 22.5,
+  "wer_b": 46.83,
+  "dwer": -24.33,
+  "ci95": [
+   -26.56,
+   -22.12
+  ],
+  "p_signflip": 0.0,
+  "blocks": 370,
+  "a": "r1_st_c1m\u00b7p6",
+  "b": "r5_mccatmus\u00b7pa",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   20,
+   0,
+   0
+  ]
+ },
+ {
+  "wer_a": 22.5,
+  "wer_b": 45.66,
+  "dwer": -23.16,
+  "ci95": [
+   -25.42,
+   -20.92
+  ],
+  "p_signflip": 0.0,
+  "blocks": 370,
+  "a": "r1_st_c1m\u00b7p6",
+  "b": "r5_mccatmus\u00b7pa181",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   20,
+   0,
+   0
+  ]
+ },
+ {
+  "wer_a": 22.5,
+  "wer_b": 26.07,
+  "dwer": -3.57,
+  "ci95": [
+   -4.77,
+   -2.36
+  ],
+  "p_signflip": 0.0,
+  "blocks": 370,
+  "a": "r1_st_c1m\u00b7p6",
+  "b": "r1_st_c1m\u00b7pa",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   18,
+   0,
+   2
+  ]
+ },
+ {
+  "wer_a": 22.5,
+  "wer_b": 25.6,
+  "dwer": -3.1,
+  "ci95": [
+   -4.23,
+   -1.99
+  ],
+  "p_signflip": 0.0,
+  "blocks": 370,
+  "a": "r1_st_c1m\u00b7p6",
+  "b": "r1_st_c1m\u00b7pa181",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   17,
+   1,
+   2
+  ]
+ },
+ {
+  "wer_a": 22.5,
+  "wer_b": 25.96,
+  "dwer": -3.46,
+  "ci95": [
+   -5.05,
+   -1.86
+  ],
+  "p_signflip": 0.0,
+  "blocks": 370,
+  "a": "r1_st_c1m\u00b7p6",
+  "b": "r0_medium\u00b7p6",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   16,
+   0,
+   4
+  ]
+ },
+ {
+  "wer_a": 30.84,
+  "wer_b": 34.61,
+  "dwer": -3.77,
+  "ci95": [
+   -4.88,
+   -2.65
+  ],
+  "p_signflip": 0.0,
+  "blocks": 370,
+  "a": "r4_traprinq\u00b7p6",
+  "b": "r4_traprinq\u00b7pa",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   19,
+   1,
+   0
+  ]
+ },
+ {
+  "wer_a": 26.07,
+  "wer_b": 34.61,
+  "dwer": -8.53,
+  "ci95": [
+   -10.38,
+   -6.73
+  ],
+  "p_signflip": 0.0,
+  "blocks": 370,
+  "a": "r1_st_c1m\u00b7pa",
+  "b": "r4_traprinq\u00b7pa",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   18,
+   0,
+   2
+  ]
+ },
+ {
+  "wer_a": 50.65,
+  "wer_b": 52.26,
+  "dwer": -1.61,
+  "ci95": [
+   -3.85,
+   0.61
+  ],
+  "p_signflip": 0.16,
+  "blocks": 370,
+  "a": "r1_st_c1m\u00b7p0",
+  "b": "r4_traprinq\u00b7p0",
+  "set": "atas",
+  "ref": "gemini",
+  "pages_won_tied_lost": [
+   13,
+   0,
+   7
+  ]
+ }
+]

@@ -1,0 +1,82 @@
+{
+ "input": "outputs/e21/raw/r0_medium/pa/a0.401_b0.672/lines.json",
+ "alphabet_size": 88,
+ "mapped": 71,
+ "map": {
+  "~": {
+   "n": 30,
+   "to": "",
+   "name": "TILDE"
+  },
+  "̧": {
+   "n": 13,
+   "to": "",
+   "name": "COMBINING CEDILLA"
+  },
+  "^": {
+   "n": 8,
+   "to": "",
+   "name": "CIRCUMFLEX ACCENT"
+  },
+  "°": {
+   "n": 5,
+   "to": "",
+   "name": "DEGREE SIGN"
+  },
+  "̆": {
+   "n": 2,
+   "to": "",
+   "name": "COMBINING BREVE"
+  },
+  "«": {
+   "n": 2,
+   "to": "",
+   "name": "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK"
+  },
+  "¬": {
+   "n": 2,
+   "to": "",
+   "name": "NOT SIGN"
+  },
+  "́": {
+   "n": 2,
+   "to": "",
+   "name": "COMBINING ACUTE ACCENT"
+  },
+  "̈": {
+   "n": 1,
+   "to": "",
+   "name": "COMBINING DIAERESIS"
+  },
+  "–": {
+   "n": 1,
+   "to": "",
+   "name": "EN DASH"
+  },
+  "̊": {
+   "n": 1,
+   "to": "",
+   "name": "COMBINING RING ABOVE"
+  },
+  "б": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER BE"
+  },
+  "е": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER IE"
+  },
+  "а": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER A"
+  },
+  "W": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN CAPITAL LETTER W"
+  }
+ }
+}

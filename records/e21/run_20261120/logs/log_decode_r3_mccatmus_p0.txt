@@ -1,0 +1,4 @@
+2026-11-20 00:41:23,831 20 pages, 789 lines
+mapped 46 characters (11 distinct) -> outputs/e21/lines/r3_mccatmus/p0.json
+WER norm 85.40% | CER norm 34.83% -> outputs/e21/score/atas/r3_mccatmus/p0/gemini
+DECODED r3_mccatmus p0

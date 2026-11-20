@@ -1,0 +1,207 @@
+{
+ "input": "outputs/e21/raw/r0_medium/p0/lines.json",
+ "alphabet_size": 88,
+ "mapped": 168,
+ "map": {
+  "о": {
+   "n": 35,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER O"
+  },
+  "е": {
+   "n": 13,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER IE"
+  },
+  "н": {
+   "n": 13,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER EN"
+  },
+  "а": {
+   "n": 13,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER A"
+  },
+  "с": {
+   "n": 10,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER ES"
+  },
+  "б": {
+   "n": 7,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER BE"
+  },
+  "р": {
+   "n": 6,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER ER"
+  },
+  "д": {
+   "n": 5,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER DE"
+  },
+  "и": {
+   "n": 5,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER I"
+  },
+  "^": {
+   "n": 5,
+   "to": "",
+   "name": "CIRCUMFLEX ACCENT"
+  },
+  "л": {
+   "n": 4,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER EL"
+  },
+  "°": {
+   "n": 4,
+   "to": "",
+   "name": "DEGREE SIGN"
+  },
+  "в": {
+   "n": 4,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER VE"
+  },
+  "ä": {
+   "n": 3,
+   "to": "a",
+   "name": "LATIN SMALL LETTER A WITH DIAERESIS"
+  },
+  "т": {
+   "n": 3,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER TE"
+  },
+  "~": {
+   "n": 3,
+   "to": "",
+   "name": "TILDE"
+  },
+  "м": {
+   "n": 3,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER EM"
+  },
+  "à": {
+   "n": 2,
+   "to": "a",
+   "name": "LATIN SMALL LETTER A WITH GRAVE"
+  },
+  "ï": {
+   "n": 2,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH DIAERESIS"
+  },
+  "ъ": {
+   "n": 2,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER HARD SIGN"
+  },
+  "«": {
+   "n": 2,
+   "to": "",
+   "name": "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK"
+  },
+  "å": {
+   "n": 2,
+   "to": "a",
+   "name": "LATIN SMALL LETTER A WITH RING ABOVE"
+  },
+  "к": {
+   "n": 2,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER KA"
+  },
+  "è": {
+   "n": 2,
+   "to": "e",
+   "name": "LATIN SMALL LETTER E WITH GRAVE"
+  },
+  "¬": {
+   "n": 2,
+   "to": "",
+   "name": "NOT SIGN"
+  },
+  "ь": {
+   "n": 2,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER SOFT SIGN"
+  },
+  "ш": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER SHA"
+  },
+  "ö": {
+   "n": 1,
+   "to": "o",
+   "name": "LATIN SMALL LETTER O WITH DIAERESIS"
+  },
+  "–": {
+   "n": 1,
+   "to": "",
+   "name": "EN DASH"
+  },
+  "Ø": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN CAPITAL LETTER O WITH STROKE"
+  },
+  "æ": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN SMALL LETTER AE"
+  },
+  "ĕ": {
+   "n": 1,
+   "to": "e",
+   "name": "LATIN SMALL LETTER E WITH BREVE"
+  },
+  "í": {
+   "n": 1,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH ACUTE"
+  },
+  "ч": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER CHE"
+  },
+  "я": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER YA"
+  },
+  "п": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER PE"
+  },
+  "і": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER BYELORUSSIAN-UKRAINIAN I"
+  },
+  "̆": {
+   "n": 1,
+   "to": "",
+   "name": "COMBINING BREVE"
+  },
+  "з": {
+   "n": 1,
+   "to": "",
+   "name": "CYRILLIC SMALL LETTER ZE"
+  },
+  "W": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN CAPITAL LETTER W"
+  }
+ }
+}

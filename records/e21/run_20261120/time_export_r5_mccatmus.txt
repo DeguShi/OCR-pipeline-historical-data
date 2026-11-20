@@ -1,0 +1,43 @@
+2026-11-19 23:40:11,214 page 3: 42 lines
+2026-11-19 23:40:35,584 page 6: 41 lines
+2026-11-19 23:40:57,453 page 7: 41 lines
+2026-11-19 23:41:20,535 page 9: 42 lines
+2026-11-19 23:41:40,871 page 14: 39 lines
+2026-11-19 23:42:02,783 page 15: 41 lines
+2026-11-19 23:42:27,877 page 16: 41 lines
+2026-11-19 23:42:50,425 page 18: 40 lines
+2026-11-19 23:43:10,754 page 21: 42 lines
+2026-11-19 23:43:31,984 page 23: 42 lines
+2026-11-19 23:43:51,953 page 28: 36 lines
+2026-11-19 23:44:15,876 page 33: 42 lines
+2026-11-19 23:44:37,123 page 35: 40 lines
+2026-11-19 23:44:52,972 page 37: 33 lines
+2026-11-19 23:45:11,451 page 38: 36 lines
+2026-11-19 23:45:32,203 page 43: 44 lines
+2026-11-19 23:45:50,598 page 45: 39 lines
+2026-11-19 23:46:07,291 page 47: 38 lines
+2026-11-19 23:46:29,701 page 48: 41 lines
+2026-11-19 23:46:43,677 page 50: 29 lines
+	Command being timed: "/content/venv/bin/python tools/export_posteriors.py --config configs/e20/r5_mccatmus.json --pages 3,6,7,9,14,15,16,18,21,23,28,33,35,37,38,43,45,47,48,50 --images data/e21/book/images --references data/e21/book/references --cache outputs/e21/cache --device cpu --out outputs/e21/post/r5_mccatmus"
+	User time (seconds): 412.65
+	System time (seconds): 23.17
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:12.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1296640
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 40
+	Minor (reclaiming a frame) page faults: 8994756
+	Voluntary context switches: 857
+	Involuntary context switches: 40763
+	Swaps: 0
+	File system inputs: 35240
+	File system outputs: 43176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

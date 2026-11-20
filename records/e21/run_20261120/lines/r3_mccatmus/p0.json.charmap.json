@@ -1,0 +1,62 @@
+{
+ "input": "outputs/e21/raw/r3_mccatmus/p0/lines.json",
+ "alphabet_size": 88,
+ "mapped": 46,
+ "map": {
+  "à": {
+   "n": 32,
+   "to": "a",
+   "name": "LATIN SMALL LETTER A WITH GRAVE"
+  },
+  "è": {
+   "n": 3,
+   "to": "e",
+   "name": "LATIN SMALL LETTER E WITH GRAVE"
+  },
+  "^": {
+   "n": 2,
+   "to": "",
+   "name": "CIRCUMFLEX ACCENT"
+  },
+  "?": {
+   "n": 2,
+   "to": "",
+   "name": "QUESTION MARK"
+  },
+  "î": {
+   "n": 1,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH CIRCUMFLEX"
+  },
+  "ù": {
+   "n": 1,
+   "to": "u",
+   "name": "LATIN SMALL LETTER U WITH GRAVE"
+  },
+  "ì": {
+   "n": 1,
+   "to": "i",
+   "name": "LATIN SMALL LETTER I WITH GRAVE"
+  },
+  "W": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN CAPITAL LETTER W"
+  },
+  "_": {
+   "n": 1,
+   "to": "",
+   "name": "LOW LINE"
+  },
+  "Y": {
+   "n": 1,
+   "to": "",
+   "name": "LATIN CAPITAL LETTER Y"
+  },
+  "!": {
+   "n": 1,
+   "to": "",
+   "name": "EXCLAMATION MARK"
+  }
+ }
+}

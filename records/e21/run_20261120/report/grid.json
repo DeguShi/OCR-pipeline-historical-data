@@ -1,0 +1,128 @@
+{
+ "r0_medium\u00b7p0": {
+  "atas/gemini": {
+   "wer": 52.65,
+   "cer": 14.14
+  }
+ },
+ "r0_medium\u00b7p6": {
+  "atas/gemini": {
+   "wer": 25.96,
+   "cer": 8.58
+  }
+ },
+ "r0_medium\u00b7pa": {
+  "atas/gemini": {
+   "wer": 30.34,
+   "cer": 9.8
+  }
+ },
+ "r1_st_c1m\u00b7p0": {
+  "atas/gemini": {
+   "wer": 50.65,
+   "cer": 13.24
+  }
+ },
+ "r1_st_c1m\u00b7p6": {
+  "atas/gemini": {
+   "wer": 22.5,
+   "cer": 7.26
+  }
+ },
+ "r1_st_c1m\u00b7pa": {
+  "atas/gemini": {
+   "wer": 26.07,
+   "cer": 7.86
+  }
+ },
+ "r1_st_c1m\u00b7pa181": {
+  "atas/gemini": {
+   "wer": 25.6,
+   "cer": 7.32
+  }
+ },
+ "r2_traprinq\u00b7p0": {
+  "atas/gemini": {
+   "wer": 78.94,
+   "cer": 33.92
+  }
+ },
+ "r2_traprinq\u00b7p6": {
+  "atas/gemini": {
+   "wer": 60.4,
+   "cer": 28.78
+  }
+ },
+ "r2_traprinq\u00b7pa": {
+  "atas/gemini": {
+   "wer": 65.61,
+   "cer": 31.48
+  }
+ },
+ "r3_mccatmus\u00b7p0": {
+  "atas/gemini": {
+   "wer": 85.4,
+   "cer": 34.83
+  }
+ },
+ "r3_mccatmus\u00b7p6": {
+  "atas/gemini": {
+   "wer": 58.55,
+   "cer": 26.61
+  }
+ },
+ "r3_mccatmus\u00b7pa": {
+  "atas/gemini": {
+   "wer": 68.72,
+   "cer": 30.61
+  }
+ },
+ "r4_traprinq\u00b7p0": {
+  "atas/gemini": {
+   "wer": 52.26,
+   "cer": 16.47
+  }
+ },
+ "r4_traprinq\u00b7p6": {
+  "atas/gemini": {
+   "wer": 30.84,
+   "cer": 11.41
+  }
+ },
+ "r4_traprinq\u00b7pa": {
+  "atas/gemini": {
+   "wer": 34.61,
+   "cer": 12.64
+  }
+ },
+ "r4_traprinq\u00b7pa181": {
+  "atas/gemini": {
+   "wer": 36.24,
+   "cer": 13.6
+  }
+ },
+ "r5_mccatmus\u00b7p0": {
+  "atas/gemini": {
+   "wer": 72.15,
+   "cer": 24.02
+  }
+ },
+ "r5_mccatmus\u00b7p6": {
+  "atas/gemini": {
+   "wer": 44.06,
+   "cer": 16.35
+  }
+ },
+ "r5_mccatmus\u00b7pa": {
+  "atas/gemini": {
+   "wer": 46.83,
+   "cer": 18.0
+  }
+ },
+ "r5_mccatmus\u00b7pa181": {
+  "atas/gemini": {
+   "wer": 45.66,
+   "cer": 17.83
+  }
+ }
+}

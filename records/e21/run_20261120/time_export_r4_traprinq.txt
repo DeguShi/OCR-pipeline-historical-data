@@ -1,0 +1,43 @@
+2026-11-19 23:20:06,381 page 3: 42 lines
+2026-11-19 23:21:15,091 page 6: 41 lines
+2026-11-19 23:22:22,128 page 7: 41 lines
+2026-11-19 23:23:31,325 page 9: 42 lines
+2026-11-19 23:24:29,678 page 14: 39 lines
+2026-11-19 23:25:38,868 page 15: 41 lines
+2026-11-19 23:26:50,472 page 16: 41 lines
+2026-11-19 23:27:58,524 page 18: 40 lines
+2026-11-19 23:29:04,222 page 21: 42 lines
+2026-11-19 23:30:07,999 page 23: 42 lines
+2026-11-19 23:31:05,399 page 28: 36 lines
+2026-11-19 23:32:12,266 page 33: 42 lines
+2026-11-19 23:33:11,815 page 35: 40 lines
+2026-11-19 23:33:57,724 page 37: 33 lines
+2026-11-19 23:34:49,547 page 38: 36 lines
+2026-11-19 23:35:51,730 page 43: 44 lines
+2026-11-19 23:36:48,313 page 45: 39 lines
+2026-11-19 23:37:40,237 page 47: 38 lines
+2026-11-19 23:38:47,348 page 48: 41 lines
+2026-11-19 23:39:29,681 page 50: 29 lines
+	Command being timed: "/content/venv/bin/python tools/export_posteriors.py --config configs/e20/r4_traprinq.json --pages 3,6,7,9,14,15,16,18,21,23,28,33,35,37,38,43,45,47,48,50 --images data/e21/book/images --references data/e21/book/references --cache outputs/e21/cache --device cpu --out outputs/e21/post/r4_traprinq"
+	User time (seconds): 1217.03
+	System time (seconds): 26.13
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 20:46.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1464012
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 11150553
+	Voluntary context switches: 697
+	Involuntary context switches: 93545
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 42296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

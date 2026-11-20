@@ -1,0 +1,44 @@
+PART setup 0s
+  export r0_medium 	Elapsed (wall clock) time (h:mm:ss or m:ss): 42:50.64
+  export r0_medium 	Maximum resident set size (kbytes): 2255564
+  export r1_st_c1m 	Elapsed (wall clock) time (h:mm:ss or m:ss): 31:15.64
+  export r1_st_c1m 	Maximum resident set size (kbytes): 1387864
+  export r2_traprinq 	Elapsed (wall clock) time (h:mm:ss or m:ss): 20:30.18
+  export r2_traprinq 	Maximum resident set size (kbytes): 1489136
+  export r3_mccatmus 	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:35.99
+  export r3_mccatmus 	Maximum resident set size (kbytes): 1301532
+  export r4_traprinq 	Elapsed (wall clock) time (h:mm:ss or m:ss): 20:46.42
+  export r4_traprinq 	Maximum resident set size (kbytes): 1464012
+  export r5_mccatmus 	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:12.75
+  export r5_mccatmus 	Maximum resident set size (kbytes): 1296640
+PART export 7987s
+  export 	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:13:06
+  export 	Maximum resident set size (kbytes): 2255564
+EVAL atas r0_medium p0 gemini 52.65 14.14
+EVAL atas r0_medium p6 gemini 25.96 8.58
+EVAL atas r0_medium pa gemini 30.34 9.8
+EVAL atas r1_st_c1m p0 gemini 50.65 13.24
+EVAL atas r1_st_c1m p6 gemini 22.5 7.26
+EVAL atas r1_st_c1m pa gemini 26.07 7.86
+EVAL atas r1_st_c1m pa181 gemini 25.6 7.32
+EVAL atas r2_traprinq p0 gemini 78.94 33.92
+EVAL atas r2_traprinq p6 gemini 60.4 28.78
+EVAL atas r2_traprinq pa gemini 65.61 31.48
+EVAL atas r3_mccatmus p0 gemini 85.4 34.83
+EVAL atas r3_mccatmus p6 gemini 58.55 26.61
+EVAL atas r3_mccatmus pa gemini 68.72 30.61
+EVAL atas r4_traprinq p0 gemini 52.26 16.47
+EVAL atas r4_traprinq p6 gemini 30.84 11.41
+EVAL atas r4_traprinq pa gemini 34.61 12.64
+EVAL atas r4_traprinq pa181 gemini 36.24 13.6
+EVAL atas r5_mccatmus p0 gemini 72.15 24.02
+EVAL atas r5_mccatmus p6 gemini 44.06 16.35
+EVAL atas r5_mccatmus pa gemini 46.83 18.0
+EVAL atas r5_mccatmus pa181 gemini 45.66 17.83
+PART decode 6248s
+  decode 	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:44:08
+  decode 	Maximum resident set size (kbytes): 751968
+PART report 30s
+  report 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.31
+  report 	Maximum resident set size (kbytes): 438844
+JOB_OK

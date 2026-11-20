@@ -1,0 +1,4 @@
+2026-11-20 00:58:22,090 20 pages, 789 lines
+mapped 7 characters (6 distinct) -> outputs/e21/lines/r4_traprinq/p0.json
+WER norm 52.26% | CER norm 16.47% -> outputs/e21/score/atas/r4_traprinq/p0/gemini
+DECODED r4_traprinq p0

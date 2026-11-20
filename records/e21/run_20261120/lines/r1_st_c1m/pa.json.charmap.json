@@ -1,0 +1,57 @@
+{
+ "input": "outputs/e21/raw/r1_st_c1m/pa/a1.371_b2.804/lines.json",
+ "alphabet_size": 88,
+ "mapped": 40,
+ "map": {
+  "̧": {
+   "n": 20,
+   "to": "",
+   "name": "COMBINING CEDILLA"
+  },
+  "̃": {
+   "n": 10,
+   "to": "",
+   "name": "COMBINING TILDE"
+  },
+  "́": {
+   "n": 3,
+   "to": "",
+   "name": "COMBINING ACUTE ACCENT"
+  },
+  "⁊": {
+   "n": 1,
+   "to": "",
+   "name": "TIRONIAN SIGN ET"
+  },
+  "~": {
+   "n": 1,
+   "to": "",
+   "name": "TILDE"
+  },
+  "¬": {
+   "n": 1,
+   "to": "",
+   "name": "NOT SIGN"
+  },
+  "⁋": {
+   "n": 1,
+   "to": "",
+   "name": "REVERSED PILCROW SIGN"
+  },
+  "?": {
+   "n": 1,
+   "to": "",
+   "name": "QUESTION MARK"
+  },
+  "^": {
+   "n": 1,
+   "to": "",
+   "name": "CIRCUMFLEX ACCENT"
+  },
+  "»": {
+   "n": 1,
+   "to": "",
+   "name": "RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK"
+  }
+ }
+}
