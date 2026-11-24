@@ -43,6 +43,15 @@ DOWNLOADS = {  # path (as engine.MODELS / configs expect) -> (url, algorithm, di
     Path('models/finetuned/e20/r5_mccatmus_lr3e-4.safetensors'):  # E20 R5
         (f'{HUB}/e20/r5_mccatmus_lr3e-4.safetensors', 'sha256',
          '97254bd758fce9d09c0c919ec75ceb78feb484e18791d6b5106899a769d34dec'),
+    Path('models/finetuned/x04/x04_raw.safetensors'):  # X04 control (records/x04)
+        (f'{HUB}/x04/x04_raw.safetensors', 'sha256',
+         'aec2d06e897cdd8716d8fea1ccb87c69af4ec891d2d84d37b4e83505b4040862'),
+    Path('models/finetuned/x04/x04_blue_illum.safetensors'):  # X04 channel b + illumination
+        (f'{HUB}/x04/x04_blue_illum.safetensors', 'sha256',
+         'b031c2a86b5710844896e584123218e863a176b2a3054f3adf1f704becd0704a'),
+    Path('models/finetuned/x04/x04_illum.safetensors'):  # X04 illumination (frozen variant)
+        (f'{HUB}/x04/x04_illum.safetensors', 'sha256',
+         '17da5634553e63805f12908ac42568517bddbca0b0656dc1ce4c4d1b43628250'),
     Path('models/lexicon/pt_br_50k.txt'):
         ('https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/pt_br/pt_br_50k.txt',
          'sha256', 'a61d6f2ede97c5daad5fb3907b72a228f0aff12668be6d24da590d20804fa611'),

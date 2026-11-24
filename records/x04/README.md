@@ -71,8 +71,9 @@ Full job launched 2026-11-20 ~00:40: raw, blue_illum, illum in sequence, each tr
 **Runs.** Colab Pro L4, bf16-mixed, batch 16, code a7c1768 (train/tune) and 2e4e77b (eval); one sequential job,
 each variant ~40 min training + ~40 min tuning (P6 sweep with 2 workers), eval 10 min. Units: 13.06 (190.46 →
 177.40), including the first L4 session lost before it ran. Records: `run_20261120/` (logs, environments, tool SHAs,
-rebuild checks, tuning scores and sweeps, the illum eval with lines and scores). Weights not in git:
-`outputs/x04_colab_full/` (sha256 in each `weights.sha256`).
+rebuild checks, tuning scores and sweeps, the illum eval with lines and scores). Weights not in git: HF model repo
+`x04/x04_{raw,blue_illum,illum}.safetensors` (uploaded 2026-11-24; sha256 in `setup_pipeline.py` and each
+`weights.sha256`), fetched by `setup_pipeline.py --config configs/x04/V.json`.
 
 **Tuning pages** (9 pages, official GT, WER / CER; validation accuracy is kraken's best checkpoint):
 
