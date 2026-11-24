@@ -46,7 +46,9 @@ WER/CER): P0 65.13 / 27.46, P6 32.31 / 14.04 (a pipeline check only).
 
 **Consequence for the plan.** 20 epochs ≈ 3.2 h per variant on a T4, ≈ 9.5 h for the three, past what one free
 session reliably lasts (the recipe trains a fixed 20 epochs, no resume). st_c1m took 45 min on an L4 in bf16.
-Outputs: `outputs/x04_colab_smoke/` (git-ignored; train.arrow and the 1-epoch weights left out on purpose).
+Outputs: `outputs/x04_colab_smoke/` (git-ignored; train.arrow and the 1-epoch weights left out on purpose). Deleted
+locally on 2026-11-24 with `outputs/x04_colab_full/`; both are in `gdrive:OCR-backup-20261118/x04_20261124/`
+(`x04_outputs_20261124.tar.gz`, md5 e799fd6669844bc4c5d6752c9e1a5e14, with a per-file sha256 manifest).
 
 ### 2026-11-19 — decision: Colab Pro L4, bf16-mixed (user approval for this job)
 
