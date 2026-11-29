@@ -143,3 +143,7 @@ recognizers have probably been trained on this hand and on most of these lines.*
   The dump's ids are "<number>-<encoding>" (old `pgNNNN-8.txt` / `-0.txt` files, with the Gutenberg header and footer,
   which the builder strips); duplicate rows are identical. Its texts are older file versions than the live site's, a
   small difference recorded here rather than corrected.
+- Catalog for both arms (2026-11-29, from the PGLAF mirror in 8 byte ranges): 21,290,329 bytes, sha256
+  8c06ec1c46751dc184b640b8a8ed5842c873ae3b621d575f8e76837f12f33eb6, 79,769 rows, none malformed. The unchanged rule
+  (authors born 1790–1875, alive after 1850) matches 631 Spanish and 2,923 French books (cap 400, seed 0). Dump
+  revision: 164853d214065df26a630ee1ab91a0c39e461caf.
