@@ -29,16 +29,20 @@ def dump_rows(repo: str, revision: str, language: str) -> tuple[dict[str, str], 
                    if re.match(rf'data/{language}-\d+-of-\d+-[0-9a-f]+\.parquet$', f))
     if not files:
         raise SystemExit(f'no data/{language}-*.parquet in {repo}@{revision}')
-    texts, shards = {}, []
+    texts, shards, conflicts = {}, [], 0
     for name in files:
         path = Path(hf_hub_download(repo, name, repo_type='dataset', revision=revision))
         shards.append({'file': name, 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
         table = pq.read_table(path)
         if not {'id', 'text'} <= set(table.column_names):
             raise SystemExit(f'{name}: columns {table.column_names}, expected id and text')
-        for book_id, text in zip(table['id'].to_pylist(), table['text'].to_pylist()):
-            texts[str(book_id).strip()] = text
-    logger.info('%d books in %d shard(s) of %s', len(texts), len(files), repo)
+        for dump_id, text in zip(table['id'].to_pylist(), table['text'].to_pylist()):
+            number = str(dump_id).strip().split('-')[0]  # dump ids are "<Gutenberg number>-<file encoding>", e.g. 15421-8
+            if number in texts and texts[number] != text:
+                conflicts += 1  # never seen in the es shard (duplicates are identical rows); keep the longer text
+                text = max(texts[number], text, key=len)
+            texts[number] = text
+    logger.info('%d books in %d shard(s) of %s (%d conflicting duplicates)', len(texts), len(files), repo, conflicts)
     return texts, shards
 
 

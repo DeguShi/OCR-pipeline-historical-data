@@ -140,3 +140,6 @@ recognizers have probably been trained on this hand and on most of these lines.*
   per language) by `tools/fill_gutenberg_cache.py` (the builder's own selection code), and the builder then runs
   `--offline` on that cache. The catalog itself comes from the mirror (sha256 in the manifests). Books absent from the
   dump are skipped and listed (`hf_fill_<lang>.json`); the rule, the cap and the counting are unchanged.
+  The dump's ids are "<number>-<encoding>" (old `pgNNNN-8.txt` / `-0.txt` files, with the Gutenberg header and footer,
+  which the builder strips); duplicate rows are identical. Its texts are older file versions than the live site's, a
+  small difference recorded here rather than corrected.
