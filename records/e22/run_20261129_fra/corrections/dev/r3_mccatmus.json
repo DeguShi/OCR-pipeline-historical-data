@@ -1,0 +1,63 @@
+{
+ "raw": "outputs/e22fr/score/dev/r3_mccatmus/p0",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "runs": {
+  "p6_pt": {
+   "path": "outputs/e22fr/score/dev/r3_mccatmus/p6_pt",
+   "fixed": 21,
+   "broken": 555,
+   "kept_wrong": 106,
+   "kept_right": 1552,
+   "words": 2234,
+   "ins_raw": 6,
+   "ins_run": 6,
+   "fix_rate": 16.54,
+   "break_rate": 26.34,
+   "fixed_per_broken": 0.04
+  },
+  "p6_fr": {
+   "path": "outputs/e22fr/score/dev/r3_mccatmus/p6_fr",
+   "fixed": 55,
+   "broken": 220,
+   "kept_wrong": 72,
+   "kept_right": 1887,
+   "words": 2234,
+   "ins_raw": 6,
+   "ins_run": 6,
+   "fix_rate": 43.31,
+   "break_rate": 10.44,
+   "fixed_per_broken": 0.25
+  },
+  "p6_frt": {
+   "path": "outputs/e22fr/score/dev/r3_mccatmus/p6_frt",
+   "fixed": 57,
+   "broken": 218,
+   "kept_wrong": 70,
+   "kept_right": 1889,
+   "words": 2234,
+   "ins_raw": 6,
+   "ins_run": 6,
+   "fix_rate": 44.88,
+   "break_rate": 10.35,
+   "fixed_per_broken": 0.26
+  }
+ }
+}

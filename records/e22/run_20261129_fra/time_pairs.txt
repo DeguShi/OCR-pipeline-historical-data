@@ -1,0 +1,116 @@
+WER A 20.81  B 26.99  dWER -6.18  CI95 [-8.34, -4.11]  p=0.0001  blocks 231  pages A won/tied/lost [12, 2, 3]
+WER A 20.81  B 42.35  dWER -21.53  CI95 [-23.73, -19.3]  p=0.0001  blocks 231  pages A won/tied/lost [17, 0, 0]
+WER A 20.81  B 20.81  dWER +0.00  CI95 [-0.18, 0.18]  p=1.0000  blocks 231  pages A won/tied/lost [2, 13, 2]
+WER A 20.81  B 26.99  dWER -6.18  CI95 [-8.34, -4.09]  p=0.0001  blocks 231  pages A won/tied/lost [12, 2, 3]
+WER A 42.35  B 26.99  dWER +15.35  CI95 [13.12, 17.54]  p=0.0001  blocks 231  pages A won/tied/lost [1, 1, 15]
+WER A 43.69  B 65.35  dWER -21.67  CI95 [-23.96, -19.44]  p=0.0001  blocks 231  pages A won/tied/lost [17, 0, 0]
+WER A 43.69  B 64.91  dWER -21.22  CI95 [-23.31, -19.13]  p=0.0001  blocks 231  pages A won/tied/lost [17, 0, 0]
+WER A 43.73  B 43.69  dWER +0.04  CI95 [-0.14, 0.23]  p=1.0000  blocks 231  pages A won/tied/lost [1, 14, 2]
+WER A 43.73  B 65.35  dWER -21.62  CI95 [-23.92, -19.38]  p=0.0001  blocks 231  pages A won/tied/lost [17, 0, 0]
+WER A 64.91  B 65.35  dWER -0.45  CI95 [-2.29, 1.4]  p=0.6653  blocks 231  pages A won/tied/lost [10, 2, 5]
+WER A 13.34  B 5.95  dWER +7.39  CI95 [5.73, 9.06]  p=0.0001  blocks 231  pages A won/tied/lost [0, 0, 17]
+WER A 13.34  B 29.86  dWER -16.52  CI95 [-18.52, -14.58]  p=0.0001  blocks 231  pages A won/tied/lost [17, 0, 0]
+WER A 13.16  B 13.34  dWER -0.18  CI95 [-0.36, -0.04]  p=0.1261  blocks 231  pages A won/tied/lost [4, 13, 0]
+WER A 13.16  B 5.95  dWER +7.21  CI95 [5.53, 8.87]  p=0.0001  blocks 231  pages A won/tied/lost [0, 0, 17]
+WER A 29.86  B 5.95  dWER +23.90  CI95 [21.84, 26.0]  p=0.0001  blocks 231  pages A won/tied/lost [0, 0, 17]
+WER A 43.73  B 20.81  dWER +22.92  CI95 [20.09, 25.71]  p=0.0001  blocks 231  pages A won/tied/lost [1, 0, 16]
+WER A 43.69  B 20.81  dWER +22.87  CI95 [20.04, 25.65]  p=0.0001  blocks 231  pages A won/tied/lost [1, 0, 16]
+2026-11-29 20:55:01,805 p6_pt: {'path': 'outputs/e22fr/score/dev/r0_medium/p6_pt', 'fixed': 123, 'broken': 467, 'kept_wrong': 452, 'kept_right': 1192, 'words': 2234, 'ins_raw': 28, 'ins_run': 27, 'fix_rate': 21.39, 'break_rate': 28.15, 'fixed_per_broken': 0.26}
+2026-11-29 20:55:01,812 p6_fr: {'path': 'outputs/e22fr/score/dev/r0_medium/p6_fr', 'fixed': 280, 'broken': 143, 'kept_wrong': 295, 'kept_right': 1516, 'words': 2234, 'ins_raw': 28, 'ins_run': 27, 'fix_rate': 48.7, 'break_rate': 8.62, 'fixed_per_broken': 1.96}
+2026-11-29 20:55:01,820 p6_frt: {'path': 'outputs/e22fr/score/dev/r0_medium/p6_frt', 'fixed': 280, 'broken': 143, 'kept_wrong': 295, 'kept_right': 1516, 'words': 2234, 'ins_raw': 28, 'ins_run': 27, 'fix_rate': 48.7, 'break_rate': 8.62, 'fixed_per_broken': 1.96}
+2026-11-29 20:55:01,943 p6_pt: {'path': 'outputs/e22fr/score/dev/r1_st_c1m/p6_pt', 'fixed': 209, 'broken': 199, 'kept_wrong': 1204, 'kept_right': 622, 'words': 2234, 'ins_raw': 47, 'ins_run': 47, 'fix_rate': 14.79, 'break_rate': 24.24, 'fixed_per_broken': 1.05}
+2026-11-29 20:55:01,952 p6_fr: {'path': 'outputs/e22fr/score/dev/r1_st_c1m/p6_fr', 'fixed': 540, 'broken': 49, 'kept_wrong': 873, 'kept_right': 772, 'words': 2234, 'ins_raw': 47, 'ins_run': 54, 'fix_rate': 38.22, 'break_rate': 5.97, 'fixed_per_broken': 11.02}
+2026-11-29 20:55:01,981 p6_frt: {'path': 'outputs/e22fr/score/dev/r1_st_c1m/p6_frt', 'fixed': 538, 'broken': 48, 'kept_wrong': 875, 'kept_right': 773, 'words': 2234, 'ins_raw': 47, 'ins_run': 54, 'fix_rate': 38.08, 'break_rate': 5.85, 'fixed_per_broken': 11.21}
+2026-11-29 20:55:02,386 p6_pt: {'path': 'outputs/e22fr/score/dev/r3_mccatmus/p6_pt', 'fixed': 21, 'broken': 555, 'kept_wrong': 106, 'kept_right': 1552, 'words': 2234, 'ins_raw': 6, 'ins_run': 6, 'fix_rate': 16.54, 'break_rate': 26.34, 'fixed_per_broken': 0.04}
+2026-11-29 20:55:02,393 p6_fr: {'path': 'outputs/e22fr/score/dev/r3_mccatmus/p6_fr', 'fixed': 55, 'broken': 220, 'kept_wrong': 72, 'kept_right': 1887, 'words': 2234, 'ins_raw': 6, 'ins_run': 6, 'fix_rate': 43.31, 'break_rate': 10.44, 'fixed_per_broken': 0.25}
+2026-11-29 20:55:02,401 p6_frt: {'path': 'outputs/e22fr/score/dev/r3_mccatmus/p6_frt', 'fixed': 57, 'broken': 218, 'kept_wrong': 70, 'kept_right': 1889, 'words': 2234, 'ins_raw': 6, 'ins_run': 6, 'fix_rate': 44.88, 'break_rate': 10.35, 'fixed_per_broken': 0.26}
+WER A 29.17  B 37.68  dWER -8.51  CI95 [-9.67, -7.35]  p=0.0001  blocks 885  pages A won/tied/lost [34, 4, 15]
+WER A 29.17  B 49.67  dWER -20.51  CI95 [-21.6, -19.4]  p=0.0001  blocks 885  pages A won/tied/lost [51, 1, 1]
+WER A 29.12  B 29.17  dWER -0.05  CI95 [-0.14, 0.04]  p=0.4180  blocks 885  pages A won/tied/lost [5, 46, 2]
+WER A 29.12  B 37.68  dWER -8.56  CI95 [-9.72, -7.4]  p=0.0001  blocks 885  pages A won/tied/lost [35, 3, 15]
+WER A 49.67  B 37.68  dWER +12.00  CI95 [10.81, 13.16]  p=0.0001  blocks 885  pages A won/tied/lost [2, 2, 49]
+WER A 48.57  B 69.92  dWER -21.36  CI95 [-22.48, -20.18]  p=0.0001  blocks 885  pages A won/tied/lost [48, 2, 3]
+WER A 48.57  B 67.61  dWER -19.05  CI95 [-20.08, -18.01]  p=0.0001  blocks 885  pages A won/tied/lost [49, 4, 0]
+WER A 48.59  B 48.57  dWER +0.02  CI95 [-0.08, 0.13]  p=0.8337  blocks 885  pages A won/tied/lost [7, 38, 8]
+WER A 48.59  B 69.92  dWER -21.33  CI95 [-22.46, -20.16]  p=0.0001  blocks 885  pages A won/tied/lost [48, 2, 3]
+WER A 67.61  B 69.92  dWER -2.31  CI95 [-3.23, -1.37]  p=0.0001  blocks 885  pages A won/tied/lost [37, 2, 14]
+WER A 39.22  B 51.07  dWER -11.86  CI95 [-12.95, -10.77]  p=0.0001  blocks 885  pages A won/tied/lost [43, 3, 7]
+WER A 39.22  B 55.89  dWER -16.67  CI95 [-17.68, -15.65]  p=0.0001  blocks 885  pages A won/tied/lost [50, 2, 1]
+WER A 39.17  B 39.22  dWER -0.05  CI95 [-0.17, 0.08]  p=0.5731  blocks 885  pages A won/tied/lost [8, 39, 6]
+WER A 39.17  B 51.07  dWER -11.90  CI95 [-12.99, -10.82]  p=0.0001  blocks 885  pages A won/tied/lost [43, 3, 7]
+WER A 55.89  B 51.07  dWER +4.81  CI95 [3.8, 5.79]  p=0.0001  blocks 885  pages A won/tied/lost [14, 2, 37]
+WER A 48.59  B 29.12  dWER +19.47  CI95 [18.08, 20.88]  p=0.0001  blocks 885  pages A won/tied/lost [0, 0, 53]
+WER A 48.57  B 29.17  dWER +19.40  CI95 [18.0, 20.81]  p=0.0001  blocks 885  pages A won/tied/lost [0, 0, 53]
+2026-11-29 20:55:23,182 p6_pt: {'path': 'outputs/e22fr/score/test/r0_medium/p6_pt', 'fixed': 625, 'broken': 1660, 'kept_wrong': 2446, 'kept_right': 3847, 'words': 8578, 'ins_raw': 161, 'ins_run': 155, 'fix_rate': 20.35, 'break_rate': 30.14, 'fixed_per_broken': 0.38}
+2026-11-29 20:55:23,226 p6_fr: {'path': 'outputs/e22fr/score/test/r0_medium/p6_fr', 'fixed': 1274, 'broken': 545, 'kept_wrong': 1797, 'kept_right': 4962, 'words': 8578, 'ins_raw': 161, 'ins_run': 160, 'fix_rate': 41.48, 'break_rate': 9.9, 'fixed_per_broken': 2.34}
+2026-11-29 20:55:23,268 p6_frt: {'path': 'outputs/e22fr/score/test/r0_medium/p6_frt', 'fixed': 1274, 'broken': 541, 'kept_wrong': 1797, 'kept_right': 4966, 'words': 8578, 'ins_raw': 161, 'ins_run': 160, 'fix_rate': 41.48, 'break_rate': 9.82, 'fixed_per_broken': 2.35}
+2026-11-29 20:55:23,467 p6_pt: {'path': 'outputs/e22fr/score/test/r1_st_c1m/p6_pt', 'fixed': 789, 'broken': 585, 'kept_wrong': 4995, 'kept_right': 2209, 'words': 8578, 'ins_raw': 214, 'ins_run': 220, 'fix_rate': 13.64, 'break_rate': 20.94, 'fixed_per_broken': 1.35}
+2026-11-29 20:55:23,510 p6_fr: {'path': 'outputs/e22fr/score/test/r1_st_c1m/p6_fr', 'fixed': 2015, 'broken': 148, 'kept_wrong': 3769, 'kept_right': 2646, 'words': 8578, 'ins_raw': 214, 'ins_run': 249, 'fix_rate': 34.84, 'break_rate': 5.3, 'fixed_per_broken': 13.61}
+2026-11-29 20:55:23,552 p6_frt: {'path': 'outputs/e22fr/score/test/r1_st_c1m/p6_frt', 'fixed': 2011, 'broken': 146, 'kept_wrong': 3773, 'kept_right': 2648, 'words': 8578, 'ins_raw': 214, 'ins_run': 249, 'fix_rate': 34.77, 'break_rate': 5.23, 'fixed_per_broken': 13.77}
+2026-11-29 20:55:23,788 p6_pt: {'path': 'outputs/e22fr/score/test/r3_mccatmus/p6_pt', 'fixed': 654, 'broken': 1074, 'kept_wrong': 3533, 'kept_right': 3317, 'words': 8578, 'ins_raw': 194, 'ins_run': 187, 'fix_rate': 15.62, 'break_rate': 24.46, 'fixed_per_broken': 0.61}
+2026-11-29 20:55:23,832 p6_fr: {'path': 'outputs/e22fr/score/test/r3_mccatmus/p6_fr', 'fixed': 1436, 'broken': 406, 'kept_wrong': 2751, 'kept_right': 3985, 'words': 8578, 'ins_raw': 194, 'ins_run': 207, 'fix_rate': 34.3, 'break_rate': 9.25, 'fixed_per_broken': 3.54}
+2026-11-29 20:55:23,864 p6_frt: {'path': 'outputs/e22fr/score/test/r3_mccatmus/p6_frt', 'fixed': 1433, 'broken': 399, 'kept_wrong': 2754, 'kept_right': 3992, 'words': 8578, 'ins_raw': 194, 'ins_run': 207, 'fix_rate': 34.22, 'break_rate': 9.09, 'fixed_per_broken': 3.59}
+COVERAGE {"dev": {"tokens": 2206, "fr": 93.29, "frt": 93.29, "pt": 80.19}, "test": {"tokens": 8161, "fr": 93.8, "frt": 93.8, "pt": 80.96}}
+GRID dev r0_medium {"p0": {"wer": 26.99, "cer": 8.26}, "p6_fr": {"wer": 20.81, "cer": 7.24}, "p6_frt": {"wer": 20.81, "cer": 7.21}, "p6_pt": {"wer": 42.35, "cer": 15.12}}
+GRID dev r1_st_c1m {"p0": {"wer": 65.35, "cer": 26.26}, "p6_fr": {"wer": 43.69, "cer": 20.59}, "p6_frt": {"wer": 43.73, "cer": 20.65}, "p6_pt": {"wer": 64.91, "cer": 29.03}}
+GRID dev r3_mccatmus {"p0": {"wer": 5.95, "cer": 1.61}, "p6_fr": {"wer": 13.34, "cer": 3.63}, "p6_frt": {"wer": 13.16, "cer": 3.55}, "p6_pt": {"wer": 29.86, "cer": 9.11}}
+GRID test r0_medium {"p0": {"wer": 37.68, "cer": 10.85}, "p6_fr": {"wer": 29.17, "cer": 10.2}, "p6_frt": {"wer": 29.12, "cer": 10.21}, "p6_pt": {"wer": 49.67, "cer": 18.27}}
+GRID test r1_st_c1m {"p0": {"wer": 69.92, "cer": 26.28}, "p6_fr": {"wer": 48.57, "cer": 21.18}, "p6_frt": {"wer": 48.59, "cer": 21.22}, "p6_pt": {"wer": 67.61, "cer": 29.59}}
+GRID test r3_mccatmus {"p0": {"wer": 51.07, "cer": 17.34}, "p6_fr": {"wer": 39.22, "cer": 16.14}, "p6_frt": {"wer": 39.17, "cer": 16.14}, "p6_pt": {"wer": 55.89, "cer": 23.18}}
+PAIR dev r0_medium·p6_fr - r0_medium·p0 dWER -6.18 CI95 [-8.34, -4.11]
+PAIR dev r0_medium·p6_fr - r0_medium·p6_pt dWER -21.53 CI95 [-23.73, -19.3]
+PAIR dev r0_medium·p6_frt - r0_medium·p0 dWER -6.18 CI95 [-8.34, -4.09]
+PAIR dev r0_medium·p6_frt - r0_medium·p6_fr dWER +0.00 CI95 [-0.18, 0.18]
+PAIR dev r0_medium·p6_pt - r0_medium·p0 dWER +15.35 CI95 [13.12, 17.54]
+PAIR dev r1_st_c1m·p6_fr - r0_medium·p6_fr dWER +22.87 CI95 [20.04, 25.65]
+PAIR dev r1_st_c1m·p6_fr - r1_st_c1m·p0 dWER -21.67 CI95 [-23.96, -19.44]
+PAIR dev r1_st_c1m·p6_fr - r1_st_c1m·p6_pt dWER -21.22 CI95 [-23.31, -19.13]
+PAIR dev r1_st_c1m·p6_frt - r0_medium·p6_frt dWER +22.92 CI95 [20.09, 25.71]
+PAIR dev r1_st_c1m·p6_frt - r1_st_c1m·p0 dWER -21.62 CI95 [-23.92, -19.38]
+PAIR dev r1_st_c1m·p6_frt - r1_st_c1m·p6_fr dWER +0.04 CI95 [-0.14, 0.23]
+PAIR dev r1_st_c1m·p6_pt - r1_st_c1m·p0 dWER -0.45 CI95 [-2.29, 1.4]
+PAIR dev r3_mccatmus·p6_fr - r3_mccatmus·p0 dWER +7.39 CI95 [5.73, 9.06]
+PAIR dev r3_mccatmus·p6_fr - r3_mccatmus·p6_pt dWER -16.52 CI95 [-18.52, -14.58]
+PAIR dev r3_mccatmus·p6_frt - r3_mccatmus·p0 dWER +7.21 CI95 [5.53, 8.87]
+PAIR dev r3_mccatmus·p6_frt - r3_mccatmus·p6_fr dWER -0.18 CI95 [-0.36, -0.04]
+PAIR dev r3_mccatmus·p6_pt - r3_mccatmus·p0 dWER +23.90 CI95 [21.84, 26.0]
+PAIR test r0_medium·p6_fr - r0_medium·p0 dWER -8.51 CI95 [-9.67, -7.35]
+PAIR test r0_medium·p6_fr - r0_medium·p6_pt dWER -20.51 CI95 [-21.6, -19.4]
+PAIR test r0_medium·p6_frt - r0_medium·p0 dWER -8.56 CI95 [-9.72, -7.4]
+PAIR test r0_medium·p6_frt - r0_medium·p6_fr dWER -0.05 CI95 [-0.14, 0.04]
+PAIR test r0_medium·p6_pt - r0_medium·p0 dWER +12.00 CI95 [10.81, 13.16]
+PAIR test r1_st_c1m·p6_fr - r0_medium·p6_fr dWER +19.40 CI95 [18.0, 20.81]
+PAIR test r1_st_c1m·p6_fr - r1_st_c1m·p0 dWER -21.36 CI95 [-22.48, -20.18]
+PAIR test r1_st_c1m·p6_fr - r1_st_c1m·p6_pt dWER -19.05 CI95 [-20.08, -18.01]
+PAIR test r1_st_c1m·p6_frt - r0_medium·p6_frt dWER +19.47 CI95 [18.08, 20.88]
+PAIR test r1_st_c1m·p6_frt - r1_st_c1m·p0 dWER -21.33 CI95 [-22.46, -20.16]
+PAIR test r1_st_c1m·p6_frt - r1_st_c1m·p6_fr dWER +0.02 CI95 [-0.08, 0.13]
+PAIR test r1_st_c1m·p6_pt - r1_st_c1m·p0 dWER -2.31 CI95 [-3.23, -1.37]
+PAIR test r3_mccatmus·p6_fr - r3_mccatmus·p0 dWER -11.86 CI95 [-12.95, -10.77]
+PAIR test r3_mccatmus·p6_fr - r3_mccatmus·p6_pt dWER -16.67 CI95 [-17.68, -15.65]
+PAIR test r3_mccatmus·p6_frt - r3_mccatmus·p0 dWER -11.90 CI95 [-12.99, -10.82]
+PAIR test r3_mccatmus·p6_frt - r3_mccatmus·p6_fr dWER -0.05 CI95 [-0.17, 0.08]
+PAIR test r3_mccatmus·p6_pt - r3_mccatmus·p0 dWER +4.81 CI95 [3.8, 5.79]
+	Command being timed: "bash tools/run_e22.sh pairs outputs/e22fr cpu"
+	User time (seconds): 19.30
+	System time (seconds): 9.88
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 247964
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 10
+	Minor (reclaiming a frame) page faults: 335520
+	Voluntary context switches: 5766
+	Involuntary context switches: 9810
+	Swaps: 0
+	File system inputs: 5520
+	File system outputs: 432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,13 @@
+PART setup 0s
+SKIP data (done)
+SKIP dict (done)
+SKIP choose (done)
+SKIP export (done)
+SKIP decode (done)
+PART score 8s (dictionaries: all)
+  score 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.96
+  score 	Maximum resident set size (kbytes): 26092
+PART pairs 28s (dictionaries: all)
+  pairs 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.13
+  pairs 	Maximum resident set size (kbytes): 247964
+JOB_OK

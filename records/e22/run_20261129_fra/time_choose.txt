@@ -1,0 +1,95 @@
+INFO ok models/10.5281_zenodo.21788410/medium.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 13:08:17,986 page 1: 25 lines
+2026-11-29 13:08:56,729 page 2: 25 lines
+2026-11-29 13:09:39,086 page 3: 25 lines
+2026-11-29 13:10:25,176 page 4: 25 lines
+2026-11-29 13:11:10,016 page 5: 25 lines
+2026-11-29 13:11:41,718 page 6: 16 lines
+2026-11-29 13:12:23,871 page 7: 25 lines
+2026-11-29 13:13:09,395 page 8: 25 lines
+2026-11-29 13:13:52,099 page 9: 25 lines
+2026-11-29 13:14:38,571 page 10: 25 lines
+2026-11-29 13:15:25,035 page 11: 25 lines
+2026-11-29 13:16:09,491 page 12: 25 lines
+2026-11-29 13:16:59,782 page 13: 25 lines
+2026-11-29 13:17:52,524 page 14: 25 lines
+2026-11-29 13:17:58,283 page 15: 3 lines
+2026-11-29 13:18:55,783 page 16: 25 lines
+2026-11-29 13:19:03,897 page 17: 3 lines
+2026-11-29 13:19:03,898 17 pages, 372 lines (0 empty) in 686s
+2026-11-29 13:19:09,423 17 pages, 372 lines
+WER norm 26.99% | CER norm 8.26% -> outputs/e22fr/choose/r0_medium/baseline/score
+INFO ok models/finetuned/st_c1m.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 13:20:00,737 page 1: 25 lines
+2026-11-29 13:20:39,722 page 2: 25 lines
+2026-11-29 13:21:21,839 page 3: 25 lines
+2026-11-29 13:22:06,477 page 4: 25 lines
+2026-11-29 13:22:48,994 page 5: 25 lines
+2026-11-29 13:23:16,920 page 6: 16 lines
+2026-11-29 13:23:57,806 page 7: 25 lines
+2026-11-29 13:24:41,934 page 8: 25 lines
+2026-11-29 13:25:23,767 page 9: 25 lines
+2026-11-29 13:26:09,187 page 10: 25 lines
+2026-11-29 13:26:57,485 page 11: 25 lines
+2026-11-29 13:27:42,257 page 12: 25 lines
+2026-11-29 13:28:35,859 page 13: 25 lines
+2026-11-29 13:29:19,385 page 14: 25 lines
+2026-11-29 13:29:25,081 page 15: 3 lines
+2026-11-29 13:30:21,239 page 16: 25 lines
+2026-11-29 13:30:29,462 page 17: 3 lines
+2026-11-29 13:30:29,463 17 pages, 372 lines (0 empty) in 669s
+2026-11-29 13:30:31,221 17 pages, 372 lines
+WER norm 65.35% | CER norm 26.26% -> outputs/e22fr/choose/r1_st_c1m/baseline/score
+INFO ok models/10.5281_zenodo.13788177/mccatmus.mlmodel
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 13:30:41,112 /content/venv/lib/python3.12/site-packages/kraken/models/ctc.py:99: UserWarning: Using legacy polygon extractor, as the model was not trained with the new method. Please retrain your model to get speed improvement.
+  warnings.warn('Using legacy polygon extractor, as the model was '
+
+2026-11-29 13:30:49,467 page 1: 25 lines
+2026-11-29 13:30:58,430 page 2: 25 lines
+2026-11-29 13:31:06,571 page 3: 25 lines
+2026-11-29 13:31:16,422 page 4: 25 lines
+2026-11-29 13:31:26,322 page 5: 25 lines
+2026-11-29 13:31:31,632 page 6: 16 lines
+2026-11-29 13:31:41,417 page 7: 25 lines
+2026-11-29 13:31:52,108 page 8: 25 lines
+2026-11-29 13:32:00,945 page 9: 25 lines
+2026-11-29 13:32:11,871 page 10: 25 lines
+2026-11-29 13:32:23,017 page 11: 25 lines
+2026-11-29 13:32:33,673 page 12: 25 lines
+2026-11-29 13:32:43,815 page 13: 25 lines
+2026-11-29 13:32:54,387 page 14: 25 lines
+2026-11-29 13:32:55,712 page 15: 3 lines
+2026-11-29 13:33:09,670 page 16: 25 lines
+2026-11-29 13:33:11,287 page 17: 3 lines
+2026-11-29 13:33:11,288 17 pages, 372 lines (0 empty) in 150s
+2026-11-29 13:33:13,347 17 pages, 372 lines
+WER norm 5.95% | CER norm 1.61% -> outputs/e22fr/choose/r3_mccatmus/baseline/score
+	Command being timed: "bash tools/run_e22.sh choose outputs/e22fr cpu"
+	User time (seconds): 1499.45
+	System time (seconds): 23.77
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 25:45.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1262724
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2664
+	Minor (reclaiming a frame) page faults: 6601786
+	Voluntary context switches: 4713
+	Involuntary context switches: 134314
+	Swaps: 0
+	File system inputs: 558608
+	File system outputs: 15472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

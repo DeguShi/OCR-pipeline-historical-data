@@ -1,0 +1,105 @@
+{
+ "config": "configs/e22/r3_mccatmus_pt.json",
+ "posteriors": "outputs/e22fr/post/dev/r3_mccatmus",
+ "load_seconds": {
+  "wall": 1.54,
+  "cpu": 1.31
+ },
+ "decode_wall": 550.57,
+ "decode_cpu": 457.46,
+ "pages": {
+  "1": {
+   "wall": 23.67,
+   "cpu": 20.07,
+   "lines": 25
+  },
+  "2": {
+   "wall": 25.54,
+   "cpu": 21.11,
+   "lines": 25
+  },
+  "3": {
+   "wall": 32.14,
+   "cpu": 26.89,
+   "lines": 25
+  },
+  "4": {
+   "wall": 25.77,
+   "cpu": 20.85,
+   "lines": 25
+  },
+  "5": {
+   "wall": 26.34,
+   "cpu": 21.85,
+   "lines": 25
+  },
+  "6": {
+   "wall": 15.53,
+   "cpu": 12.75,
+   "lines": 16
+  },
+  "7": {
+   "wall": 39.21,
+   "cpu": 33.37,
+   "lines": 25
+  },
+  "8": {
+   "wall": 44.03,
+   "cpu": 36.31,
+   "lines": 25
+  },
+  "9": {
+   "wall": 40.89,
+   "cpu": 33.05,
+   "lines": 25
+  },
+  "10": {
+   "wall": 38.67,
+   "cpu": 33.38,
+   "lines": 25
+  },
+  "11": {
+   "wall": 31.95,
+   "cpu": 26.73,
+   "lines": 25
+  },
+  "12": {
+   "wall": 53.5,
+   "cpu": 43.03,
+   "lines": 25
+  },
+  "13": {
+   "wall": 49.12,
+   "cpu": 41.7,
+   "lines": 25
+  },
+  "14": {
+   "wall": 44.31,
+   "cpu": 36.76,
+   "lines": 25
+  },
+  "15": {
+   "wall": 5.92,
+   "cpu": 5.65,
+   "lines": 3
+  },
+  "16": {
+   "wall": 44.69,
+   "cpu": 37.05,
+   "lines": 25
+  },
+  "17": {
+   "wall": 9.29,
+   "cpu": 6.91,
+   "lines": 3
+  }
+ },
+ "peak_rss_mb": 656.7,
+ "model_bytes": {
+  "models/lexicon/pt_hist_legal_w1.txt": 2377326,
+  "models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz": 14738085
+ },
+ "python": "3.12.12",
+ "machine": "x86_64",
+ "processor": "x86_64"
+}

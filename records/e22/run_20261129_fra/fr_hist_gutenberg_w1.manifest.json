@@ -1,0 +1,2429 @@
+{
+  "rule": {
+    "language": "fr",
+    "born_min": 1790,
+    "born_max": 1875,
+    "alive_after": 1850,
+    "min_count": 2,
+    "delay": 1.0,
+    "extra_weight": 1,
+    "book_weight": 1,
+    "mirror": "https://gutenberg.pglaf.org",
+    "max_books": 400,
+    "sample_seed": 0,
+    "offline": true
+  },
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv",
+  "books_matched": 2923,
+  "catalog_sha256": "8c06ec1c46751dc184b640b8a8ed5842c873ae3b621d575f8e76837f12f33eb6",
+  "tokens": 23112434,
+  "words_kept": 122444,
+  "output_sha256": "75647a1d4aa79af1c34718e9f15ed7ddbcae127c2c3c4397aa1965da8385839a",
+  "books": [
+    {
+      "id": "799",
+      "title": "De la terre à la lune: trajet direct en 97 heures 20 minutes",
+      "authors": "Verne, Jules, 1828-1905",
+      "sha256": "4b6676633c9d002eb0c90060f1dc5918590c07fe748f0b6f27e2e5be86d8f41c"
+    },
+    {
+      "id": "1910",
+      "title": "La Tulipe Noire",
+      "authors": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888",
+      "sha256": null
+    },
+    {
+      "id": "2650",
+      "title": "Du côté de chez Swann",
+      "authors": "Proust, Marcel, 1871-1922",
+      "sha256": "42a53d7e3d726d030500091f52e1d47415f0fe9183cc4f6967df41b4594fbedc"
+    },
+    {
+      "id": "2999",
+      "title": "A l'ombre des jeunes filles en fleurs — Deuxième partie",
+      "authors": "Proust, Marcel, 1871-1922",
+      "sha256": "00317b603d9064b820ad51a282284ff14ad952a12331ccb8b3557d339de922f2"
+    },
+    {
+      "id": "4559",
+      "title": "Poil de Carotte",
+      "authors": "Renard, Jules, 1864-1910",
+      "sha256": "a96c55d83b7a2d67b6e7b714463ee4729bc8144a026ed556466b51eeb0b0ef50"
+    },
+    {
+      "id": "6309",
+      "title": "Ma Cousine Pot-Au-Feu",
+      "authors": "Tinseau, Léon de, 1844-1921",
+      "sha256": "5ea9001c63ac282a7033201819d2218bdacc0d8ddf595f167e8e18bc787cfc31"
+    },
+    {
+      "id": "7442",
+      "title": "Michel Strogoff: De Moscou a Irkoutsk",
+      "authors": "Verne, Jules, 1828-1905",
+      "sha256": "44b8f7d12ff10165ddd361487dbd7b24004be1cefe7119899c36effbded3c2cf"
+    },
+    {
+      "id": "7771",
+      "title": "Les quarante-cinq — Tome 2",
+      "authors": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888",
+      "sha256": "61b8d82713de5848d911d49c594d04a6f97c70ddd8caf1e9886c98f253283b5b"
+    },
+    {
+      "id": "7818",
+      "title": "Niels Henrik Abel",
+      "authors": "Mittag-Leffler, Magnus Gustaf, 1846-1927",
+      "sha256": null
+    },
+    {
+      "id": "8074",
+      "title": "La Cité Antique\nÉtude sur Le Culte, Le Droit, Les Institutions de la Grèce et de Rome",
+      "authors": "Fustel de Coulanges, 1830-1889",
+      "sha256": "501d1b610896cd801a322911e9fcf8f8d4e30534090538eb1082ec18096a121a"
+    },
+    {
+      "id": "8175",
+      "title": "Kéraban-Le-Têtu, Volume II",
+      "authors": "Verne, Jules, 1828-1905",
+      "sha256": "94dc170fd713412ef08bf5878b94787125a5c685c236ca53b7f5dca44c5fc984"
+    },
+    {
+      "id": "8524",
+      "title": "L'Île Des Pingouins",
+      "authors": "France, Anatole, 1844-1924",
+      "sha256": "9cae7c09d9124bb755cbdd4e1d859e40e027a3e6632fe27f9c7a2c5fc1ca1f7c"
+    },
+    {
+      "id": "8739",
+      "title": "Thermidor: d'après les sources originales et les documents authentiques",
+      "authors": "Hamel, Ernest, 1826-1898",
+      "sha256": "069a42166f56fc43ff54770143d09f85e7590593c7385fd9dff32cf6209cc7c8"
+    },
+    {
+      "id": "9638",
+      "title": "La dame de Monsoreau — Tome 2.",
+      "authors": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888",
+      "sha256": "94998c93b562ba36b264e87d4b7e1ffca7d64ecabf199ade4b1511e451127bac"
+    },
+    {
+      "id": "9639",
+      "title": "La dame de Monsoreau — Tome 3.",
+      "authors": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888",
+      "sha256": "026e15fcb85e148c74b3fb1c6d5d1942ac0fe3bac5cf928381505cc34f721b83"
+    },
+    {
+      "id": "9655",
+      "title": "Stello",
+      "authors": "Vigny, Alfred de, 1797-1863",
+      "sha256": "fca59ca02362213bc8619b1e91461eaf3f93f63d64275323005f43fe5d2d6187"
+    },
+    {
+      "id": "10604",
+      "title": "Les affinités électives\nSuivies d'un choix de pensées du même",
+      "authors": "Goethe, Johann Wolfgang von, 1749-1832; Carlowitz, Aloïse Christine, baronne de, 1797-1863 [Translator]",
+      "sha256": "f21eed963d1b62146765b5567e65bd3802a3ffe27c397bbf0366ede761f837ef"
+    },
+    {
+      "id": "11042",
+      "title": "Isabelle",
+      "authors": "Gide, André, 1869-1951",
+      "sha256": "ac8f620957ca6fb4a0654970a7284d9556a6c34927720c1300c21355a526e31b"
+    },
+    {
+      "id": "11176",
+      "title": "Mémoires du sergent Bourgogne",
+      "authors": "Bourgogne, Adrien-Jean-Baptiste-François, 1785-1867; Cottin, Paul, 1856-1932 [Editor]; Hénault, Maurice, 1867- [Editor]",
+      "sha256": "dbc8704c9ec35036d48f79a5867b7bb20e6c5090f9855014d262dfb20a8ee20e"
+    },
+    {
+      "id": "11495",
+      "title": "La Main Gauche",
+      "authors": "Maupassant, Guy de, 1850-1893",
+      "sha256": "8064e74cfab9add2d780072ba6f1bb6949be6264b234ea394d08fee090c56c6a"
+    },
+    {
+      "id": "11590",
+      "title": "Les Français en Amérique pendant la guerre de l'indépendance des États-Unis 1777-1783",
+      "authors": "Balch, Thomas, 1821-1877",
+      "sha256": "209569e31150c03764b7e0ef510dfc4b80162b5f3c6a9d16c1e18c4d636f9d2d"
+    },
+    {
+      "id": "11645",
+      "title": "La rôtisserie de la Reine Pédauque",
+      "authors": "France, Anatole, 1844-1924",
+      "sha256": "c215b83338c8603d43a477b84ab331440b772139d8c38dceab81904c156334d0"
+    },
+    {
+      "id": "11714",
+      "title": "Contes de la Becasse",
+      "authors": "Maupassant, Guy de, 1850-1893",
+      "sha256": "a627d21a9856cc20113c309cc5d4818a55e7ebe0b85308343d9a636cc4135933"
+    },
+    {
+      "id": "11744",
+      "title": "L'oppidum de Bibracte\nGuide historique et archéologique au Mont Beuvray; d'après les documents archéologiques les plus récents",
+      "authors": "Bulliot, Jacques-Gabriel, 1817-1902 [Editor]",
+      "sha256": null
+    },
+    {
+      "id": "11766",
+      "title": "Contes bruns",
+      "authors": "Balzac, Honoré de, 1799-1850; Chasles, Philarète, 1798-1873; Rabou, Charles, 1803-1870",
+      "sha256": "34a5f75f5d0181a57f8126f068eee86a9b110cb8f8a4ef7199415011a6d58aa2"
+    },
+    {
+      "id": "11893",
+      "title": "Journal d'un sous-officier, 1870",
+      "authors": "Delorme, Amédée, 1850-1936",
+      "sha256": "585c77bebdf119fa839b18bc3fab567d6865d2045b8238a0e320452226e2f805"
+    },
+    {
+      "id": "11905",
+      "title": "Sous les marronniers: Contes et récits",
+      "authors": "Muller, Eugène, 1826-1913",
+      "sha256": "c1ad2ea2253d927f330eec118e0ac28a72596e6d59befa7a0ca868cb02e3fdf8"
+    },
+    {
+      "id": "11928",
+      "title": "Les douze nouvelles nouvelles",
+      "authors": "Houssaye, Arsène, 1815-1896",
+      "sha256": "912117ab2921d66d882313c681d255fe89b3ac93d8a4bad9e1e6568e99cb0667"
+    },
+    {
+      "id": "12065",
+      "title": "Trois contes",
+      "authors": "Flaubert, Gustave, 1821-1880",
+      "sha256": "b23fbc8461bbedcb0d8370853956c93a7ba6b84b99ae7d56366aa1b9a798297a"
+    },
+    {
+      "id": "12072",
+      "title": "Contes des fées",
+      "authors": "Bonnières, Robert de, 1850-1905",
+      "sha256": "84fffa57afdc30fdbe2751526f4a5230da2c5143e79d02f1fcfd3889d9379e90"
+    },
+    {
+      "id": "12332",
+      "title": "Contes de Caliban",
+      "authors": "Bergerat, Emile, 1845-1923",
+      "sha256": "2d93c73a13bbe59ee3785536b7057082fc5779593acb1e841178e70be54f2db1"
+    },
+    {
+      "id": "12356",
+      "title": "Bref récit et succincte narration de la navigation faite en MDXXXV et MDXXXVI par le capitaine Jacques Cartier aux îles de Canada, Hochelaga, Saguenay et autres",
+      "authors": "Cartier, Jacques, 1491-1557; Avezac, M. d' (Marie Armand Pascal), 1800-1875 [Author of introduction, etc.]",
+      "sha256": "c80bf21f621adb570a8f195d387f697ef44802ecafdd28f586b8142b03c0b993"
+    },
+    {
+      "id": "12447",
+      "title": "Pauline",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "28fe4e41ed09726dbf1b3e47d8cb5c69f8bb6704094db64bd85bc1e363f79685"
+    },
+    {
+      "id": "12489",
+      "title": "L'art de la mise en scène: Essai d'esthétique théâtrale",
+      "authors": "Becq de Fouquières, L. (Louis), 1831-1887",
+      "sha256": "6b8d46b935261ab0e702268fe97192efc881eed52b13c32db39b74d8cde1e971"
+    },
+    {
+      "id": "12620",
+      "title": "Contes d'Amérique",
+      "authors": "Mullem, Louis, 1836-1908",
+      "sha256": "5deae34b1362e4e806afdc938c0492c37d257ba020ec2a7b0bce7d218b256325"
+    },
+    {
+      "id": "13149",
+      "title": "Hélika: Memoire d'un vieux maître d'école",
+      "authors": "DeGuise, Charles, 1827-1884",
+      "sha256": "51dc0166f619419292f1d8f6c175b01264a3fbac354630ac8baaeb7b28acfc12"
+    },
+    {
+      "id": "13284",
+      "title": "Influence morale des sports athlétiques\nDiscours Prononcé au Congrès Olympique du Havre, Le 29 Juillet 1897.",
+      "authors": "Didon, père (Henri), 1840-1900",
+      "sha256": "ba52547e769299820ba5fc3aae7e547b4ca6626c67b8c7cb851403c89a6cdfd8"
+    },
+    {
+      "id": "13339",
+      "title": "Les Pardaillan — Tome 02 : L'épopée d'amour",
+      "authors": "Zévaco, Michel, 1860-1918",
+      "sha256": "3a9283d0c044f3561c5c1d627a82246a416c9830ac6339524e91f091767c6937"
+    },
+    {
+      "id": "13374",
+      "title": "Consuelo, Tome 3 (1861)",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "fb8b28cb97df2fbb629a6377ef8ed58d33ee5a8466ebf7a1b99c5cbd8a0ef3a7"
+    },
+    {
+      "id": "13383",
+      "title": "Les Pardaillan — Tome 03 : La Fausta",
+      "authors": "Zévaco, Michel, 1860-1918",
+      "sha256": "d1e7eba7b15cde6f7c76821c7b30be79fae639134190468a2e9d508d00c9cb6f"
+    },
+    {
+      "id": "13456",
+      "title": "Les deux nigauds",
+      "authors": "Ségur, Sophie, comtesse de, 1799-1874",
+      "sha256": "818430f3a67503f987852ba91d5632498e37cb52ccb7868d0b8bba1dd032bc2c"
+    },
+    {
+      "id": "13594",
+      "title": "Portraits littéraires, Tome I",
+      "authors": "Sainte-Beuve, Charles Augustin, 1804-1869",
+      "sha256": "65562609ac3c86a20dd1f90791cbf3572d603eacda63cabcf12fe8356c6168a2"
+    },
+    {
+      "id": "13734",
+      "title": "Jim Harrison, boxeur",
+      "authors": "Doyle, Arthur Conan, 1859-1930",
+      "sha256": "358f9e2eba20061c1805247e8a0ad43dcefd39bb46a4f4ed2c9b5177cb74bb2f"
+    },
+    {
+      "id": "13744",
+      "title": "Isidora",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "ec2967032fb6440d3c748dfdf796fd4433142a996ec57a89d052b0bc454ed05c"
+    },
+    {
+      "id": "13792",
+      "title": "Journaux intimes",
+      "authors": "Baudelaire, Charles, 1821-1867",
+      "sha256": "c2adc2827641ba61b21cd4445169e5a70079851c1aec43708d9412d97d68cae6"
+    },
+    {
+      "id": "13807",
+      "title": "Abélard, Tome II",
+      "authors": "Rémusat, Charles de, 1797-1875",
+      "sha256": "7de7811ae5c78ad350f9366d5c28000d1cf19be763944d58a943251d1fd82fcb"
+    },
+    {
+      "id": "13839",
+      "title": "Correspondance, 1812-1876 — Tome 5",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "72d3f99fc75d0ac01a6232117a3a158d570a83673af60b5267d4eadaed863a3a"
+    },
+    {
+      "id": "13848",
+      "title": "Les diaboliques",
+      "authors": "Barbey d'Aurevilly, J. (Jules), 1808-1889",
+      "sha256": "e64b61f231ab901d16b6d83d81fae9fc2e6652aac7558d2943930a3dc272a68e"
+    },
+    {
+      "id": "14113",
+      "title": "Les fantômes, étude cruelle",
+      "authors": "Flor O'Squarr, Ch. (Charles), 1830-1889",
+      "sha256": "16497408340e4a5d337955c2b059fcaaaf5faf5d02bf8ca833b158db25ae32af"
+    },
+    {
+      "id": "14158",
+      "title": "De l'origine des espèces",
+      "authors": "Darwin, Charles, 1809-1882",
+      "sha256": "d9023bad6b240a45d97440e6377290a4e2de050e4f04cc75e63296a6d3989ccd"
+    },
+    {
+      "id": "14159",
+      "title": "Les Roquevillard",
+      "authors": "Bordeaux, Henry, 1870-1963",
+      "sha256": "9c7b6c7794bf297fcd8539430e3047924744823a1458cc61e1bfb749061087f6"
+    },
+    {
+      "id": "14162",
+      "title": "Les tribulations d'un chinois en Chine",
+      "authors": "Verne, Jules, 1828-1905",
+      "sha256": "69e8600e44651b1a60c215121ee29f2df38f9d176563f968cc4be2e242abb15e"
+    },
+    {
+      "id": "14247",
+      "title": "Nouveaux contes de fées pour les petits enfants",
+      "authors": "Ségur, Sophie, comtesse de, 1799-1874; Didier, Jules, 1831-1892 [Illustrator]; Doré, Gustave, 1832-1883 [Illustrator]",
+      "sha256": "cdc430939fc385055e889595a0fbee59a3f30b31f1c57fbd0ba307fc23277ee9"
+    },
+    {
+      "id": "14286",
+      "title": "L'Odyssée",
+      "authors": "Homer, 751? BCE-651? BCE; Leconte de Lisle, 1818-1894 [Translator]",
+      "sha256": "e79397b405020670fc1e995181cc04599ad3449f970118ea22b7db3349253820"
+    },
+    {
+      "id": "14398",
+      "title": "La fée des grèves",
+      "authors": "Féval, Paul, 1817-1887",
+      "sha256": "67903cbd66876af50f03641ede48fc67a79d2956ec77ded4909b37cbefb900dd"
+    },
+    {
+      "id": "14537",
+      "title": "Un amour vrai",
+      "authors": "Conan, Laure, 1845-1924",
+      "sha256": "fcbed1cda4bee47e5d9be5de0f2529acebb6aece626f0acb83b3f9d9d6a9723a"
+    },
+    {
+      "id": "14702",
+      "title": "Le loup blanc",
+      "authors": "Féval, Paul, 1817-1887",
+      "sha256": "303609769a99d53a2aca8df6df32c16a68bb6e2d638bb352a9927be84fd36ef9"
+    },
+    {
+      "id": "14799",
+      "title": "Journal des Goncourt  (Premier Volume)\nMémoires de la vie littéraire",
+      "authors": "Goncourt, Edmond de, 1822-1896; Goncourt, Jules de, 1830-1870",
+      "sha256": "9edc5bc56777bb0faccf10c87b458993ca544288cf17ff3ae4e804388bcb87a6"
+    },
+    {
+      "id": "14820",
+      "title": "Une femme d'argent",
+      "authors": "Malot, Hector, 1830-1907",
+      "sha256": "a8ef76121e331c3ec61395c97b6282a37afc220ff6eda9f78fb5ae0965cc246e"
+    },
+    {
+      "id": "14828",
+      "title": "Les îles: Promenades dans le golfe Saint-Laurent\nUne partie de la Côte Nord, l'île aux Oeufs, l'Anticosti, l'île Saint-Paul, l'archipel de la Madeleine",
+      "authors": "Faucher de Saint-Maurice, 1844-1897",
+      "sha256": "df846570f8ff34cea8e8812862a4331b533ac0e336fa96f99bd6838f6666ba18"
+    },
+    {
+      "id": "14911",
+      "title": "Bruges-la-Morte",
+      "authors": "Rodenbach, Georges, 1855-1898",
+      "sha256": "781d4baba1a014b7e3368019354a96c2afc3df04d069a26cd33549b316d1c8b2"
+    },
+    {
+      "id": "15107",
+      "title": "La corde au cou",
+      "authors": "Gaboriau, Emile, 1832-1873",
+      "sha256": "806e88f837a48d3a71aca6ace1ed537d1f9669e2d3a5bf2eadc9f20e6ebe5fca"
+    },
+    {
+      "id": "15112",
+      "title": "Œuvres complètes - Volume 1\nPoèmes Saturniens, Fêtes Galantes, Bonne chanson, Romances sans paroles, Sagesse, Jadis et naguère",
+      "authors": "Verlaine, Paul, 1844-1896",
+      "sha256": "983dc8b040bc114695110b5efa9ee706e2b497c12070c020aa7c55678121d3df"
+    },
+    {
+      "id": "15203",
+      "title": "Un billet de loterie\n(Le numéro 9672)",
+      "authors": "Verne, Jules, 1828-1905",
+      "sha256": "41545433958fac5206f1b0d2e3ef56e1e0cf5bd6217f44b04d2cae858e4d9776"
+    },
+    {
+      "id": "15372",
+      "title": "Le portrait de monsieur W. H.",
+      "authors": "Wilde, Oscar, 1854-1900; Savine, Albert, 1859-1927 [Translator]",
+      "sha256": "ef4f7dd07436731ecbb8d60a606a259fcf9802c9862ed63230216ae2e4f2882e"
+    },
+    {
+      "id": "15434",
+      "title": "En Kabylie: Voyage d'une Parisienne au Djurjura",
+      "authors": "Vilbort, J. (Joseph), 1829-1911",
+      "sha256": "443436e35238b53e0e98790d2ff9ee1b32c6d383960bb75952beda57c4338b27"
+    },
+    {
+      "id": "15463",
+      "title": "Marie; ou, l'Esclavage aux Etats-Unis: Tableau de moeurs américaines",
+      "authors": "Beaumont, Gustave de, 1802-1866",
+      "sha256": "4bdfa6e82d25ad5aae9c9f289bb89f80715d60518be1859fe6d858eb1619212a"
+    },
+    {
+      "id": "15555",
+      "title": "La chasse à l'oppossum",
+      "authors": "Wilde, Oscar, 1854-1900 [Dubious author]",
+      "sha256": "7008567ad0b47a0177d5a1517303b16090d333114ee76c2339bffe8954015cf6"
+    },
+    {
+      "id": "15558",
+      "title": "La nouvelle Carthage",
+      "authors": "Eekhoud, Georges, 1854-1927",
+      "sha256": "a68f5c1e7f36d5b238e00c85a8ffc293eb29e2adf0f5a9eb48aab7f92c5679e3"
+    },
+    {
+      "id": "15574",
+      "title": "Le capitaine Paul",
+      "authors": "Dumas, Alexandre, 1802-1870",
+      "sha256": "3f082f49b42e31812f5eb5916e1e85f963202fa82ff6ccc652f66aedb57a5047"
+    },
+    {
+      "id": "15584",
+      "title": "Jean Ziska: épisode de la guerre des Hussites",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "a2cfb6a55e48d3458ecf3dd0c3d67ad577e3fd99acb4681e652765b1c10f5269"
+    },
+    {
+      "id": "16286",
+      "title": "Lucrezia Floriani",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "86396925261cdc45c421b18b2acf536257b40a804e6f6ea57db5372cfe035020"
+    },
+    {
+      "id": "16336",
+      "title": "Pour la patrie: Roman du XXe siècle",
+      "authors": "Tardivel, Jules Paul, 1851-1905",
+      "sha256": "629ee963a929eae30be4457d1319ce01551ac0816cf85bd53db46c950cd4acdd"
+    },
+    {
+      "id": "16848",
+      "title": "Numa Roumestan: Moeurs Parisiennes",
+      "authors": "Daudet, Alphonse, 1840-1897",
+      "sha256": "5aebb3003b0d9f71fbc5b51d13ea998291fdc31181ee415d8934a590f880fc7c"
+    },
+    {
+      "id": "16849",
+      "title": "Les Huguenots: Cent ans de persécution, 1685-1789",
+      "authors": "Janzé, baron de, 1822-1892",
+      "sha256": "c1e3ab327520184ebea15cd7e173607759f149d9bb17f5d685a67b41e00a36b0"
+    },
+    {
+      "id": "16850",
+      "title": "Au pays des lys noirs: Souvenirs de jeunesse et d'âge mûr",
+      "authors": "Retté, Adolphe, 1863-1930",
+      "sha256": "6de14a930ada7bb41167af3b72e0e8184b12e501f207d168f8bd336aa938b6b1"
+    },
+    {
+      "id": "16852",
+      "title": "Au bonheur des dames",
+      "authors": "Zola, Émile, 1840-1902",
+      "sha256": "841fcf099a6d9bd525c0de97b4e7d8b53fa83ed23908b8fa935b9a0fb41c1c0d"
+    },
+    {
+      "id": "16862",
+      "title": "Le monsieur au parapluie",
+      "authors": "Moinaux, Jules, 1825-1895",
+      "sha256": "78b01e0dfe79a91a2dffeccd550bc2f549706399c1294f3594aaa606d7a090dd"
+    },
+    {
+      "id": "16883",
+      "title": "Les amours jaunes",
+      "authors": "Corbière, Tristan, 1845-1875",
+      "sha256": "9e9e9509135ba5a3d2c05ff8be2cfcb794d7b282bc623669423eb5da631a8472"
+    },
+    {
+      "id": "16884",
+      "title": "Ubu Roi, ou, les Polonais",
+      "authors": "Jarry, Alfred, 1873-1907",
+      "sha256": "72cd5e27a8b74a2b1d589a72ea53554a56e469d3e776c1d9312f8a5c63905f67"
+    },
+    {
+      "id": "16989",
+      "title": "Poésies",
+      "authors": "Lautréamont, comte de, 1846-1870",
+      "sha256": "468105bf88bcaf63f6aecbc7a202702a0a8d0ed0c0e15623b4197302dda95a5b"
+    },
+    {
+      "id": "17044",
+      "title": "Mémoires du duc de Saint-Simon\nSiècle de Louis XIV, la régence, Louis XV",
+      "authors": "Saint-Simon, Louis de Rouvroy, duc de, 1675-1755; Sainte-Beuve, Charles Augustin, 1804-1869 [Commentator]; Taine, Hippolyte, 1828-1893 [Commentator]",
+      "sha256": "477504e585cd8946c21d5da8b0bbc9bbf92cb420610987190b2e5690beab18f5"
+    },
+    {
+      "id": "17281",
+      "title": "Les loups de Paris I. Le club des morts",
+      "authors": "Lermina, Jules, 1839-1915",
+      "sha256": "b405999789ae32e6f0b2c4150786cbb7a3202f8c1109683659b038fe331ca75f"
+    },
+    {
+      "id": "17298",
+      "title": "Argent et Noblesse",
+      "authors": "Conscience, Hendrik, 1812-1883",
+      "sha256": "9d7334f9ea07d26aad07de0f3ca9a7940a523d737dcf53577d0a412dd4723ed0"
+    },
+    {
+      "id": "17319",
+      "title": "Chateaubriand",
+      "authors": "Lemaître, Jules, 1853-1914",
+      "sha256": "4bd9519e638acbfad13bcb8cfd0a162414b463540300e9dc1a27a4410e66dd02"
+    },
+    {
+      "id": "17517",
+      "title": "L'Œuvre",
+      "authors": "Zola, Émile, 1840-1902",
+      "sha256": "6b66e64f289ae9dc057669b73babd4ea0c68e1c2191633d07608f7d1aeff03f2"
+    },
+    {
+      "id": "17519",
+      "title": "Les misérables Tome V: Jean Valjean",
+      "authors": "Hugo, Victor, 1802-1885",
+      "sha256": "04158e9070eb41f7192e951e70bc32c5a737eecb3433a837faa6e83d72442640"
+    },
+    {
+      "id": "17533",
+      "title": "Le Rêve",
+      "authors": "Zola, Émile, 1840-1902",
+      "sha256": "6e708e3b8bddd585759a918f7607c62f4272a4344d29f62c7170511ac245f6ad"
+    },
+    {
+      "id": "17553",
+      "title": "La Curée",
+      "authors": "Zola, Émile, 1840-1902",
+      "sha256": "0a5353027cdcf024ca07c17354514f253cd958725042601ac77465fdae2d8ba1"
+    },
+    {
+      "id": "17573",
+      "title": "L'amour au pays bleu",
+      "authors": "France, Hector, 1837-1908",
+      "sha256": "d30942bb692ec08b5d4237fdbd29639fc3d980f53030f3127d9d289a07058bd5"
+    },
+    {
+      "id": "17623",
+      "title": "Le secret de l'échafaud",
+      "authors": "Villiers de L'Isle-Adam, Auguste, comte de, 1838-1889",
+      "sha256": "8ae3c824489af99bfd7f9428a001d19b5cf40db2e50c0acf4730758675fccc9f"
+    },
+    {
+      "id": "17691",
+      "title": "Le tour de France en aéroplane",
+      "authors": "Graffigny, H. de (Henry), 1863-1934; Raffin, Ferdinand, 1870?-1948 [Illustrator]",
+      "sha256": "189397d259faa7c88ab2ca08266363e008b0edb2f0ba349c77621c859e9a6f1d"
+    },
+    {
+      "id": "17696",
+      "title": "Simone: Histoire d'une jeune fille moderne",
+      "authors": "Tissot, Victor, 1845-1917",
+      "sha256": "ce7596f3378883a25699e55fe0881d369d6db2482ce6aeb0422ef4e9b2c382d0"
+    },
+    {
+      "id": "17714",
+      "title": "Le Négrier, Vol. I\nAventures de mer",
+      "authors": "Corbière, Edouard, 1793-1875",
+      "sha256": "c063ad8daaec2835c827ae9be73b81cf7aedffdf9dba1492c2ea3bc394f14fa9"
+    },
+    {
+      "id": "17758",
+      "title": "Amours fragiles\nLe roi Apépi—Le bel Edwards—Les inconséquences de M. Drommel",
+      "authors": "Cherbuliez, Victor, 1829-1899",
+      "sha256": "0f24ef1735afcbbbd2b3fc35a4b3ae6afdd46395c0fb6392f6e005877f31bd83"
+    },
+    {
+      "id": "17899",
+      "title": "Poésies choisies de André Chénier",
+      "authors": "Chénier, André, 1762-1794; Derocquigny, Jules, 1860-1936 [Editor]",
+      "sha256": "82e8e2b2eb6c0379e52f6b5e56d781a5ab4fae93726eee9c1fd1de47cfe1fdb7"
+    },
+    {
+      "id": "17914",
+      "title": "Mistress Branican",
+      "authors": "Verne, Jules, 1828-1905",
+      "sha256": "a33d3774fcf2e0e80c626b4938b8949eee7d49fae61e137f91d5224bf49ebaf0"
+    },
+    {
+      "id": "17992",
+      "title": "Le comte de Monte-Cristo, Tome IV",
+      "authors": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888",
+      "sha256": "46ccd8917553171f6181c39998988ecac099217b80a0bb963f396bf89b60eeca"
+    },
+    {
+      "id": "18027",
+      "title": "Les cotillons célèbres. Deuxième Série",
+      "authors": "Gaboriau, Emile, 1832-1873",
+      "sha256": "ab1e92a50ca8a3560772e9125142290ca69a1168ea6c27288a7b430df5e9d4a1"
+    },
+    {
+      "id": "18075",
+      "title": "Mademoiselle La Quintinie",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "03598db5c9daa6227dfe5cfda2a4cd01c66fb85fa40ef8f4c2a13237ca7aafae"
+    },
+    {
+      "id": "18092",
+      "title": "Germaine",
+      "authors": "About, Edmond, 1828-1885",
+      "sha256": "c622b6e65bfe4c6b2047cf9980138e91591cd0fe44b2a53da268063477157ac6"
+    },
+    {
+      "id": "18123",
+      "title": "Nouvelles mille et une nuits",
+      "authors": "Stevenson, Robert Louis, 1850-1894; Bentzon, Th., 1840-1907 [Author of introduction, etc.]",
+      "sha256": "0d2fa6d5f319a044062a2de3fd9416e63085c7f9fe9f0cb833067b688304154d"
+    },
+    {
+      "id": "18215",
+      "title": "Le marquis de Loc-Ronan",
+      "authors": "Capendu, Ernest, 1826-1868",
+      "sha256": "d8380f8c9245d62587ab12de8037b688d19c6d5f1311333575e8db95e6c5450c"
+    },
+    {
+      "id": "18262",
+      "title": "Contes humoristiques - Tome I",
+      "authors": "Allais, Alphonse, 1854-1905",
+      "sha256": "8e777cb9c45e96a4ff3f0ae5838bb84a7a4ba8fc8a8f794e1bd6d30b8ca5add9"
+    },
+    {
+      "id": "18358",
+      "title": "Madame Chrysanthème",
+      "authors": "Loti, Pierre, 1850-1923",
+      "sha256": "db6fc63b9607b9656927e29737fecf3b700d3d700e26035dde80b23301fa7e64"
+    },
+    {
+      "id": "18427",
+      "title": "Mon frère Yves",
+      "authors": "Loti, Pierre, 1850-1923",
+      "sha256": "f855142bb711e2c583d078c8f7d0ab74952b0e04d03085239ce2dfe106da171f"
+    },
+    {
+      "id": "18585",
+      "title": "Les Nez-Percés",
+      "authors": "Chevalier, H. Emile (Henri Emile), 1828-1879",
+      "sha256": "76fc617dd02b205a586f855deac1ce0efbc302ac1ca13b847550dd7cfb0f0b4c"
+    },
+    {
+      "id": "18693",
+      "title": "Nounou: Histoire de la Moucheronne",
+      "authors": "Dombre, Roger, 1859-1914",
+      "sha256": "25455f0249b8d8ecbc274442b713b8bab2518fcc57f8f6aea53ed15df8b6e6da"
+    },
+    {
+      "id": "18717",
+      "title": "Micah Clarke - Tome II\nLe Capitaine Micah Clarke",
+      "authors": "Doyle, Arthur Conan, 1859-1930; Savine, Albert, 1859-1927 [Translator]",
+      "sha256": "2e5c1c54a93474d218ac6ff55f8af1e29f29fe059e19386374387178c6e1fefd"
+    },
+    {
+      "id": "18899",
+      "title": "Mademoiselle Clocque",
+      "authors": "Boylesve, René, 1867-1926",
+      "sha256": "dae8df3788ae60b27de90551df71b063e5413d1df223a528c1defa395007a0e4"
+    },
+    {
+      "id": "18922",
+      "title": "Les mystères de Paris, Tome II",
+      "authors": "Sue, Eugène, 1804-1857",
+      "sha256": "4feb0f2a404cda20e667340447c038f79fe719f24b99d258eb6cbdf1f152a9db"
+    },
+    {
+      "id": "19187",
+      "title": "Chevalier de Mornac: Chronique de la Nouvelle-France (1664)",
+      "authors": "Marmette, Joseph, 1844-1895",
+      "sha256": "8e91f17c2c463084da2e69b375ec4bf5307d73b9bd7fe89ff65afcab3f754cc1"
+    },
+    {
+      "id": "19657",
+      "title": "Notre-Dame de Paris",
+      "authors": "Hugo, Victor, 1802-1885",
+      "sha256": "39648e864987d9eef0da7215d36e46bc70eec9e2d22e23618d6b314677beff6f"
+    },
+    {
+      "id": "19854",
+      "title": "Expéditions autour de ma tente: Boutades militaires",
+      "authors": "Chartrand, Joseph Damase, 1852-1905",
+      "sha256": "ad38edad35f1477bf6f459b57b2194df8c418c0215c942a8276168502cfb97b8"
+    },
+    {
+      "id": "19992",
+      "title": "Rimes familières",
+      "authors": "Saint-Saëns, Camille, 1835-1921",
+      "sha256": "1fb1ac7e4ed90929e86778c15bcb6885eea948236e7574bba77930dc8ddefc72"
+    },
+    {
+      "id": "20262",
+      "title": "La Princesse De Clèves par Mme de La Fayette\nEdited with Introduction and Notes",
+      "authors": "La Fayette, Madame de (Marie-Madeleine Pioche de La Vergne), 1634-1693; Gorrell, Hendren J. [Editor]; Sledd, Benjamin Franklin, 1864-1940 [Editor]",
+      "sha256": "fce409278d64b95135b510d7ff85715286304ff4cc3bc428ff4aef288139b64b"
+    },
+    {
+      "id": "20490",
+      "title": "L'A. B. C. du libertaire",
+      "authors": "Lermina, Jules, 1839-1915",
+      "sha256": "063edbc67b2d409b854a46b9cb526b0ea2cc5376baf557b33553898ef6af9ab8"
+    },
+    {
+      "id": "20568",
+      "title": "Hombres (Hommes)",
+      "authors": "Verlaine, Paul, 1844-1896",
+      "sha256": "83de0e146fad10925379b916ceeec403c54f2f16508a9908f43f5278725ca6a1"
+    },
+    {
+      "id": "20761",
+      "title": "Histoires extraordinaires",
+      "authors": "Poe, Edgar Allan, 1809-1849; Baudelaire, Charles, 1821-1867 [Translator]",
+      "sha256": "66a49c46cb7dc9171f9fc714ac75c51c23dc9a93542b22f42f00519e5d3bb5c5"
+    },
+    {
+      "id": "21013",
+      "title": "Histoire de la magie",
+      "authors": "Lévi, Éliphas, 1810-1875",
+      "sha256": "193fd63ab39b6603fef046d81faf6f0cb3155ad8fe0d64fa601fe7274a1b93f0"
+    },
+    {
+      "id": "21124",
+      "title": "Le fils du Soleil (1879)",
+      "authors": "Aimard, Gustave, 1818-1883",
+      "sha256": "429c4bf43f92bec19759d456cf3f3cd796a28ce16a8e17e8a10b66a6c47b4915"
+    },
+    {
+      "id": "21343",
+      "title": "La canne de M. de Balzac",
+      "authors": "Girardin, Emile de, Mme, 1804-1855",
+      "sha256": "e097e2481f3124d282dd1d3d2d423cb73354848e32f38255cbc52dd4170cb13c"
+    },
+    {
+      "id": "21804",
+      "title": "Aventures d'un Gentilhomme Breton aux îles Philippines",
+      "authors": "La Gironière, Paul P. de, 1797-1862",
+      "sha256": "a15746b3ac60af15792159cb024602eef7bdc538d31da1720f0e92c98f4a5d05"
+    },
+    {
+      "id": "21825",
+      "title": "L'automne d'une femme",
+      "authors": "Prévost, Marcel, 1862-1941",
+      "sha256": "13fbbd048a05b44500fcaed99acfb710f60bbb75ae19a47087c37514fc9d3370"
+    },
+    {
+      "id": "21912",
+      "title": "Le possédé: étude passionnelle",
+      "authors": "Lemonnier, Camille, 1844-1913",
+      "sha256": "244273caaca357c0c997843aed3536b79227c28db818a5354e6e6de6fc3166bb"
+    },
+    {
+      "id": "22111",
+      "title": "Pour cause de fin de bail\nOEuvres anthumes",
+      "authors": "Allais, Alphonse, 1854-1905",
+      "sha256": "c32eaff903f55395345f1d066233d3fec167d1abaa0d09fd70acf1408b7dd750"
+    },
+    {
+      "id": "22618",
+      "title": "Cours familier de Littérature - Volume 01",
+      "authors": "Lamartine, Alphonse de, 1790-1869",
+      "sha256": "f912379070e98c46d37511a99817d2f9eb9091d61398eda92fb5cdb8a2741b6d"
+    },
+    {
+      "id": "23508",
+      "title": "Les Contemporains, 7ème Série\nÉtudes et Portraits Littéraires",
+      "authors": "Lemaître, Jules, 1853-1914",
+      "sha256": "38d6c12fb1eb93a99599016272c1200c9b1f0e43f89153077467cdac44130faa"
+    },
+    {
+      "id": "23567",
+      "title": "Œuvres complètes de Alfred de Musset — Tome 5",
+      "authors": "Musset, Alfred de, 1810-1857",
+      "sha256": "5d26f551cbd91ecab4c3011484192c95a6ed097b21c5b694aeefdd4cf21c006c"
+    },
+    {
+      "id": "23589",
+      "title": "La cité des eaux",
+      "authors": "Régnier, Henri de, 1864-1936",
+      "sha256": "6e8a92d71376df52228cac0283971f37a3f644338f2d8295e5856078ecb51706"
+    },
+    {
+      "id": "24243",
+      "title": "Six mois dans les Montagnes-Rocheuses",
+      "authors": "Beaugrand, Honoré, 1849-1906",
+      "sha256": "e5dbcfdffff11addb8d02411aab2902edf58ffd04bbde780799497b8308de948"
+    },
+    {
+      "id": "24257",
+      "title": "Antoinette de Mirecourt, ou, Mariage secret et Chagrins cachés",
+      "authors": "Leprohon, Mrs. (Rosanna Eleanor), 1832?-1879; Genand, J. A. (Joseph Auguste), 1839- [Translator]",
+      "sha256": "81a7063fabe69168b05a4cdecdce2b59725c44ac287092595ba1500e6ea3936b"
+    },
+    {
+      "id": "24424",
+      "title": "La Renaissance de la littérature hébraïque (1743-1885)",
+      "authors": "Slouschz, Nahum, 1872-1966",
+      "sha256": "da052d707fe7252fc0744a076521e7906598d9bcc7fa105989659be8140a2352"
+    },
+    {
+      "id": "24850",
+      "title": "Lourdes",
+      "authors": "Zola, Émile, 1840-1902",
+      "sha256": "f4ee6467e2d37abbd6a36a4b3981ce84664a7d132511303ddcf6e709098e4ba3"
+    },
+    {
+      "id": "25227",
+      "title": "Sur quelques applications des fonctions elliptiques",
+      "authors": "Hermite, Charles, 1822-1901",
+      "sha256": null
+    },
+    {
+      "id": "25575",
+      "title": "Mémoires d'Outre-Tombe, Tome 4",
+      "authors": "Chateaubriand, François-René, vicomte de, 1768-1848; Biré, Edmond, 1829-1907 [Editor]",
+      "sha256": "a7de61fd92803262a35c131ab6e7e95b67c33774ee4dada6c1c4f4e9e945a4c1"
+    },
+    {
+      "id": "26091",
+      "title": "Les enfants des Tuileries",
+      "authors": "Pitray, Olga de, 1835-1920?; Bayard, Émile Antoine, 1837-1891 [Illustrator]",
+      "sha256": "6042b463e2870909043991043c74e921068b7fc13d4f1941b0703e5a2fb8a11c"
+    },
+    {
+      "id": "26362",
+      "title": "Le théâtre japonais",
+      "authors": "Lequeux, André, 1852-1902; Leroux, Ernest, 1845-1917 [Editor]",
+      "sha256": "9047336e6af8af3ff743ca929f54fa2cbc60d62e95723671f5dea37dd33f4901"
+    },
+    {
+      "id": "26681",
+      "title": "L'Ève future",
+      "authors": "Villiers de L'Isle-Adam, Auguste, comte de, 1838-1889",
+      "sha256": "bea14bc47c41a0ec9c66a5aabe8903fdbbdf22db0a7545da9dd0d6ee322809b7"
+    },
+    {
+      "id": "26710",
+      "title": "Les épaves de Charles Baudelaire",
+      "authors": "Baudelaire, Charles, 1821-1867; Poulet-Malassis, Auguste, 1825-1878 [Editor]; Rops, Félicien, 1833-1898 [Illustrator]",
+      "sha256": "81c812a423c8dfeff4ee3502a6ee12a021b6337c8c969692f833a66cbb50c355"
+    },
+    {
+      "id": "26817",
+      "title": "Julia de Trécoeur",
+      "authors": "Feuillet, Octave, 1821-1890",
+      "sha256": "63afec0169cf0a79f743c169af4a4d414ccfb2356bcc9d7721f50278565ddb9f"
+    },
+    {
+      "id": "26821",
+      "title": "La petite comtesse",
+      "authors": "Feuillet, Octave, 1821-1890",
+      "sha256": "951e20f53055c20705e32113b670c59c057d71b9604a8a1bc6eeee77157e40b3"
+    },
+    {
+      "id": "26823",
+      "title": "Michel Strogoff: Pièce à grand spectacle en 5 actes et 16 tableaux",
+      "authors": "Ennery, Adolphe d', 1811-1899; Verne, Jules, 1828-1905",
+      "sha256": "e2601857bc4e5e76116e2f55fa67c7aab234cf149840d1b1e6b98b3caa3f0413"
+    },
+    {
+      "id": "26827",
+      "title": "Petite Mère",
+      "authors": "Pressensé, E. de, Mme., 1826-1901",
+      "sha256": "e9a5ece5ef68097f6bdbdd86769f238b2c5786880e64eeddfd67427c5239c389"
+    },
+    {
+      "id": "26894",
+      "title": "A fond de cale",
+      "authors": "Reid, Mayne, 1818-1883; Loreau, H. (Henriette), 1815- [Translator]",
+      "sha256": "695216f1ec7820012d4e3cd0c3223d9cc03cda4573fe836ca3cc77f19317819b"
+    },
+    {
+      "id": "28286",
+      "title": "Les Contemporains, 6ème Série\nÉtudes et Portraits Littéraires",
+      "authors": "Lemaître, Jules, 1853-1914",
+      "sha256": "40b127cbf120719c39917d96739d37322da489404fb566169c7360bca85d6f97"
+    },
+    {
+      "id": "28605",
+      "title": "L'oiseau blanc: conte bleu",
+      "authors": "Diderot, Denis, 1713-1784; Assézat, Jules, 1832-1876 [Editor]",
+      "sha256": "3ff572d6ef9542b4882971cfb357180d302c819c83113ad3a6bf8ff3017ebaf8"
+    },
+    {
+      "id": "28702",
+      "title": "Avicenne",
+      "authors": "Carra de Vaux, Bernard, 1867-1953",
+      "sha256": "ccb69b47deef9c0a5a8ca1d84fcb9615e137d7eebd4b74ce5e314c9a82d3ab6e"
+    },
+    {
+      "id": "28788",
+      "title": "Jeux et exercices des jeunes filles",
+      "authors": "Du Parquet, Marguerite, active 19th century; Fath, Georges, 1818-1900 [Illustrator]",
+      "sha256": "e22d4284b927375e4827ec5a373ab7cf7d2d2ffb3773e9abd14ef28e7264ec80"
+    },
+    {
+      "id": "28827",
+      "title": "La religieuse",
+      "authors": "Diderot, Denis, 1713-1784; Assézat, Jules, 1832-1876 [Editor]",
+      "sha256": "72e51093c918632dbd2a0927b8455671a4cb7446fc697ea8dd81874fb13d4d34"
+    },
+    {
+      "id": "29169",
+      "title": "Dictionnaire des calembours et des jeux de mots, lazzis, coqs-à-l'âne, quolibets, quiproquos, amphigouris, etc.",
+      "authors": "Le Gai, Eugène, 1817-; Gratet-Duplessis, Pierre-Alexandre, 1792-1853",
+      "sha256": "290634bb2e6b8401f1d891e363105f4fb9216721deab4142fe32f45c656509cd"
+    },
+    {
+      "id": "29332",
+      "title": "Histoire de France 1715-1723 (Volume 17/19)",
+      "authors": "Michelet, Jules, 1798-1874",
+      "sha256": "f5c98cf73f3da52b43f95fd152a522f5b1423d03273b9d56b6e95a48eb2ce1b1"
+    },
+    {
+      "id": "29536",
+      "title": "Le Tour du Monde; Kachmir\nJournal des voyages et des voyageurs; 2e Sem. 1905",
+      "authors": "Various; Charton, Édouard, 1807-1890 [Editor]",
+      "sha256": "c82fbb4e70df5aa6e255559e26fd0b083090f4c45c9cd1f10c2fabe89dfd325e"
+    },
+    {
+      "id": "29986",
+      "title": "Le Tour du Monde; En Roumanie\nJournal des voyages et des voyageurs; 2e Sem. 1905",
+      "authors": "Various; Charton, Édouard, 1807-1890 [Editor]",
+      "sha256": "182f11f3eca4d057f2b6749bb7f64226cc01519b52cd008af9d2eb9ffcec400b"
+    },
+    {
+      "id": "30008",
+      "title": "Le féminisme français I: L'émancipation individuelle et sociale de la femme",
+      "authors": "Turgeon, Charles Marie Joseph, 1855-1934",
+      "sha256": "3fbd3b268b10dc87659c7aeacf50a25c1933b40fa75413ce245ccfe410f172cb"
+    },
+    {
+      "id": "30587",
+      "title": "La Femme de Paul",
+      "authors": "Maupassant, Guy de, 1850-1893",
+      "sha256": "e966d1899ea8ca200bc256a8c832848a284f317e12a42778e94f2f2146da171e"
+    },
+    {
+      "id": "30783",
+      "title": "Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 3 - (C suite)",
+      "authors": "Viollet-le-Duc, Eugène-Emmanuel, 1814-1879",
+      "sha256": "fc354aac61008e215fbd5dd11ff0cb69b6c44e746827954badbfb038ba9750b7"
+    },
+    {
+      "id": "30784",
+      "title": "Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 4 - (C suite)",
+      "authors": "Viollet-le-Duc, Eugène-Emmanuel, 1814-1879",
+      "sha256": "e2bceb2ed165f4dfbd7a8fb0afd8e29426ebd9e44b851796cba7990fc8335253"
+    },
+    {
+      "id": "30786",
+      "title": "Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 6 - (G - H - I - J - K - L - M - N - O)",
+      "authors": "Viollet-le-Duc, Eugène-Emmanuel, 1814-1879",
+      "sha256": "5ecbb302a85daf6dd6d486b34d8d9644b01d2f024914889186ca71764b38f02d"
+    },
+    {
+      "id": "30787",
+      "title": "Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 7 - (P)",
+      "authors": "Viollet-le-Duc, Eugène-Emmanuel, 1814-1879",
+      "sha256": "cb69b22d6b1aaacb18e79564d63ccf563a23687fe50e91e8ce889d11fe5cc389"
+    },
+    {
+      "id": "30788",
+      "title": "Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 8 - (Q suite - R - S)",
+      "authors": "Viollet-le-Duc, Eugène-Emmanuel, 1814-1879",
+      "sha256": "3e423f17737f1d39fe0f18762876c22131bb08b03bb368c205a82dbda818d9db"
+    },
+    {
+      "id": "30789",
+      "title": "Dictionnaire raisonné de l'architecture française du XIe au XVIe siècle - Tome 9 - (T - U - V - Y - Z)",
+      "authors": "Viollet-le-Duc, Eugène-Emmanuel, 1814-1879",
+      "sha256": "045135bb964da19ee565cefab85189aa224b5a44940c3c785851662c72a52c34"
+    },
+    {
+      "id": "31983",
+      "title": "Les mystères du peuple,  Tome IV\nHistoire d'une famille de prolétaires à travers les âges",
+      "authors": "Sue, Eugène, 1804-1857",
+      "sha256": "ba680facf8372be039a6de5c8f550b899046a389ed74d4a2b2793ddb6625c832"
+    },
+    {
+      "id": "32244",
+      "title": "Un p'tit homme",
+      "authors": "Jacob, P. L., 1806-1884; Ferdinandus, A., 1850-1888 [Illustrator]",
+      "sha256": "f982f673b46429cfd4dad502ed58b5cfd6aae387aae72e01e9e3089595d81db6"
+    },
+    {
+      "id": "32297",
+      "title": "La philosophie zoologique avant Darwin",
+      "authors": "Perrier, Edmond, 1844-1921",
+      "sha256": "9d179690e5719739ca505bddfa8112bea338366adb730ff3a5831843558eaf9b"
+    },
+    {
+      "id": "33205",
+      "title": "Les grandes chroniques de France (1/6)\nselon que elles sont conservées en l'Eglise de Saint-Denis en France",
+      "authors": "Paris, Paulin, 1800-1881 [Editor]",
+      "sha256": "92f58a57945a62e5341bd4d16102759f63e44207fbf4d7a86d01ea01c9d4792c"
+    },
+    {
+      "id": "33316",
+      "title": "Jérusalem",
+      "authors": "Loti, Pierre, 1850-1923",
+      "sha256": "686f02a6d5b991604116e0c847823bb779348ef2cf361e9c10ef6e65c00e6d61"
+    },
+    {
+      "id": "33339",
+      "title": "Les enfants des bois",
+      "authors": "Reid, Mayne, 1818-1883; La Bédollière, Emile de, 1812-1883 [Translator]",
+      "sha256": "4e4135484a9ac5b4fa37ce22d425d1f6aa9bde85de90b1fcf37645fdf4a8174d"
+    },
+    {
+      "id": "33734",
+      "title": "Barnave",
+      "authors": "Janin, Jules Gabriel, 1804-1874",
+      "sha256": "4b5bb3339225240ca95303b046527a4600a1013d9136d246ad08cb1aef5af07e"
+    },
+    {
+      "id": "33893",
+      "title": "Mémoires de madame de Rémusat (1/3)\npubliées par son petit-fils, Paul de Rémusat",
+      "authors": "Rémusat, Madame de (Claire Elisabeth Jeanne Gravier de Vergennes), 1780-1824; Rémusat, Paul de, 1831-1897 [Editor]",
+      "sha256": "945e9b0c0ed205d29053105c89af015dfbf63a3eda26c6106ec23ba6437f30d9"
+    },
+    {
+      "id": "34204",
+      "title": "La petite Fadette",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "50747df361895097ffa81f7fc215058928c9ec2e8df1fc0f9d8aee66820c61d8"
+    },
+    {
+      "id": "34354",
+      "title": "Le Bossu: Aventures de Cape et d'Épée. Volume 4",
+      "authors": "Féval, Paul, 1817-1887",
+      "sha256": "bb1ffd88d9c6b2dc9b53665e0d0423ca43ff04629fec1248aa51dafeb90e7fab"
+    },
+    {
+      "id": "35089",
+      "title": "Curiosités historiques sur Louis XIII, Louis XIV, Louis XV, Mme de Maintenon, Mme de Pompadour, Mme du Barry, etc.",
+      "authors": "Le Roi, J.-A. (Joseph-Adrien), 1797-1873",
+      "sha256": "6fe190e40a5e9286a714688ddb00e3bf5df142ddf6a218bd0fd0383b212ab1d7"
+    },
+    {
+      "id": "35103",
+      "title": "Le Vingtième Siècle: La Vie Électrique",
+      "authors": "Robida, Albert, 1848-1926",
+      "sha256": "5a183d800ca4753be2bcb6f256d124538af9999bae17983ab8754f9a07df80bb"
+    },
+    {
+      "id": "35319",
+      "title": "Le transporté (1/4)",
+      "authors": "Méry, Joseph, 1798-1865",
+      "sha256": "59a8ca18d0638b5a255901cb48e7a3bec2688d51ab43240c21c66fe51fd3723f"
+    },
+    {
+      "id": "35445",
+      "title": "Les abeilles",
+      "authors": "Pérez, Jean M., 1833-1914",
+      "sha256": "38ff450ce7da74bfb4ba4bf7f27c2c6400472c40eb088e2b747445eb1914c9ec"
+    },
+    {
+      "id": "35525",
+      "title": "Charlotte de Bourbon, princesse d'Orange",
+      "authors": "Delaborde, Jules, comte, 1806-1889",
+      "sha256": "ea5e094f0ace39726ac174df947de8bbb9a55de8f0f80ed255f0dfd3e84b8b72"
+    },
+    {
+      "id": "35854",
+      "title": "Un Pélerin d'Angkor",
+      "authors": "Loti, Pierre, 1850-1923",
+      "sha256": "6bc2b4f8465bef4aa9a0ab19fcc0bd0b2ddab51c844d2badc19e207133a39882"
+    },
+    {
+      "id": "36528",
+      "title": "Monsieur Vénus",
+      "authors": "Rachilde, 1860-1953",
+      "sha256": "d85de4834449887d8eb62099bf7ad446269c5476f3f7b699e2a7f3c6220a496d"
+    },
+    {
+      "id": "36900",
+      "title": "Archipel",
+      "authors": "Louÿs, Pierre, 1870-1925",
+      "sha256": "ab994876ff77576ea6cd85518524cf64c011197eb9ab193d1e8451ad9a87d9ab"
+    },
+    {
+      "id": "36938",
+      "title": "Œuvres complètes de lord Byron, Tome 13\nComprenant ses mémoires publiés par Thomas Moore",
+      "authors": "Byron, George Gordon Byron, Baron, 1788-1824; Moore, Thomas, 1779-1852 [Annotator]; Paris, Paulin, 1800-1881 [Translator]",
+      "sha256": "6f8b7a7b1b4b3df35c7874066869d84eaad2549457a2cc1a8ea4cdce0dceaab2"
+    },
+    {
+      "id": "36947",
+      "title": "Les primitifs: Études d'ethnologie comparée",
+      "authors": "Reclus, Élie, 1827-1904",
+      "sha256": "137ab44207e5358539a0e852e24cc8147843a556f40aa6d4c59fd8059965157f"
+    },
+    {
+      "id": "36978",
+      "title": "Le chef d'orchestre: théorie de son art",
+      "authors": "Berlioz, Hector, 1803-1869",
+      "sha256": "866b5aab7be6d09bcfa23d958a165c8b02e7fcdbc39061c475f2cfaf9c1a7788"
+    },
+    {
+      "id": "37011",
+      "title": "Les musiciens et la musique",
+      "authors": "Berlioz, Hector, 1803-1869; Hallays, André, 1859-1930 [Author of introduction, etc.]",
+      "sha256": "8b421e23a4c1ef27bd325d13361dee28af8392b0acb6d765b38fbe92e6276d25"
+    },
+    {
+      "id": "37052",
+      "title": "L'Instruction Publique en France et en Italie au dix-neuvième siècle",
+      "authors": "Dejob, Charles, 1847-1916",
+      "sha256": "1de40946bb6e9b6ecb969dd873ad1929ee853f4bb34c6f67ae3e03fbbafca178"
+    },
+    {
+      "id": "37604",
+      "title": "Cours familier de Littérature - Volume 10",
+      "authors": "Lamartine, Alphonse de, 1790-1869",
+      "sha256": "749e29350a9b5574bf22935fac7868894611a45223ed7974f4aaad5314a17282"
+    },
+    {
+      "id": "37805",
+      "title": "Les Nuits chaudes du Cap français",
+      "authors": "Rebell, Hugues, 1867-1905",
+      "sha256": "5ee0e5b5e060a828d98914ab6efc4d9eb6926aa8d2485f7f60b100ff2d1a85f3"
+    },
+    {
+      "id": "37989",
+      "title": "Lettres d'un voyageur",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "567577b0f69e1ea026ca443e5e0ab994862c4587061d72ac2e19c597523a11c9"
+    },
+    {
+      "id": "38034",
+      "title": "Paul Appell: Biographie, Bibliographie Analytique des Écrits",
+      "authors": "Lebon, Ernest, 1846-1922",
+      "sha256": "6b3aa702bf4fdf61124ea25bc4b3b301529de96281f440645621c5c35692d5b2"
+    },
+    {
+      "id": "38362",
+      "title": "Les amours d'une empoisonneuse",
+      "authors": "Gaboriau, Emile, 1832-1873",
+      "sha256": "c90f1318fd6d498095f43fe68b606104d60964b1334d4b39ce2a73561679fc40"
+    },
+    {
+      "id": "38548",
+      "title": "L'abbé Sicard\ncélèbre instituteur des sourds-muets, successeur immédiat de l'abbé de l'Épée",
+      "authors": "Berthier, Ferdinand, 1803-1886",
+      "sha256": "28033592c65c686cad3d2b5345123eacd660c0bc795ba268f17b8a7e9ca31771"
+    },
+    {
+      "id": "38643",
+      "title": "Bourdonnements",
+      "authors": "Karr, Alphonse, 1808-1890",
+      "sha256": "155787a82bd34ddb9dfc280c72c27e322724a865c420f8264445edf0d9dcf96b"
+    },
+    {
+      "id": "38925",
+      "title": "Les énigmes de l'Univers",
+      "authors": "Haeckel, Ernst, 1834-1919",
+      "sha256": "90b0af2a38c7943a76ae60f785d62d6eea61bdbec7d724afcc95eb74ed2fe083"
+    },
+    {
+      "id": "39449",
+      "title": "Les Mystères du Louvre",
+      "authors": "Féré, Octave, 1815-1875",
+      "sha256": "238a22386919cade5ecd221538a7dd4d645274013a1bafbb21a3ca031cf343a5"
+    },
+    {
+      "id": "39555",
+      "title": "Un Cadet de Famille, v. 3/3",
+      "authors": "Trelawny, Edward John, 1792-1881; Dumas, Alexandre, 1802-1870 [Editor]; Perceval, Victor, 1835-1887 [Translator]",
+      "sha256": "f1088d6dc14785b70ffa58d91429536e4f4d83264a22570498d35d63e16e8c39"
+    },
+    {
+      "id": "39679",
+      "title": "André le Savoyard",
+      "authors": "Kock, Paul de, 1793-1871",
+      "sha256": "dc7105633246e860eaa5b3e85feaf30462a2f4dbf3c0fe0907ebb26bdaa12e6f"
+    },
+    {
+      "id": "39877",
+      "title": "Histoire de France 1661-1690 (Volume 15/19)",
+      "authors": "Michelet, Jules, 1798-1874",
+      "sha256": "ecfd95beb998cb63e50dc61a94e8f3746b2096e93908e010448bce81c273eccd"
+    },
+    {
+      "id": "40085",
+      "title": "Le Bilan du Divorce",
+      "authors": "Le Roux, Hugues, 1860-1925",
+      "sha256": null
+    },
+    {
+      "id": "40272",
+      "title": "L'élite: écrivains, orateurs sacrés, peintres, sculpteurs",
+      "authors": "Rodenbach, Georges, 1855-1898",
+      "sha256": "e5db9d66e9f1c43037acaa1d6753791774ada4a3dda33cf5b068fbc08e80242f"
+    },
+    {
+      "id": "40374",
+      "title": "De l'origine et de l'institution du notariat\nPrécis historique lu à  l'Academie des Sciences, belles-lettres et arts de Clermont-Ferrand",
+      "authors": "Fabre, Euryale, 1809-1891",
+      "sha256": "45e04ec4f44a54c1230dc97299dac25eebf36a67760c359c7a730cff772a1398"
+    },
+    {
+      "id": "40413",
+      "title": "Voyages loin de ma chambre t.1",
+      "authors": "Dondel Du Faouëdic, Noémie, 1834-1915",
+      "sha256": "b814e776519b4295f58ceed14d7ace552ef00804b7b7b0f01e78b5f6e67c56ab"
+    },
+    {
+      "id": "40496",
+      "title": "Histoire amoureuse des Gaules; suivie des Romans historico-satiriques du XVIIe siècle, Tome III",
+      "authors": "Bussy, Roger de Rabutin, comte de, 1618-1693; Livet, Charles-Louis, 1828-1897 [Contributor]; Boiteau d'Ambly, Paul, 1830-1886 [Editor]",
+      "sha256": "459ee73cb39adf6ba0a4ae261df5653c2f51165ee059e6d2cb472f9387450738"
+    },
+    {
+      "id": "40625",
+      "title": "Soliloques sceptiques",
+      "authors": "La Mothe Le Vayer, François de, 1588-1672; Liseux, Isidore, 1835-1894 [Editor]",
+      "sha256": "b20547979e2bc892aedf042253f13c06e357d765b9cd21b7d0f4e08c04533e07"
+    },
+    {
+      "id": "40694",
+      "title": "Philosophes et Écrivains Religieux",
+      "authors": "Barbey d'Aurevilly, J. (Jules), 1808-1889",
+      "sha256": "2618053ca963b7f32ed6d69c8f953828c9434f5518498b84d58facecac4e8d39"
+    },
+    {
+      "id": "40750",
+      "title": "Les grands explorateurs: La Mission Marchand (Congo-Nil)",
+      "authors": "Ivoi, Paul d', 1856-1915",
+      "sha256": "8bf5fbabc9a20616743ad265aea5e53f1cbad698bf05a185ed8d0aa7c607cfbc"
+    },
+    {
+      "id": "40877",
+      "title": "Caprices d'un Bibliophile",
+      "authors": "Uzanne, Octave, 1851-1931",
+      "sha256": "d6353e138b22c42eb078bde6b811e6597fcd7ec2b82a00e9bdc896d87c833a4e"
+    },
+    {
+      "id": "40916",
+      "title": "Au Maroc",
+      "authors": "Loti, Pierre, 1850-1923",
+      "sha256": "16c49eac375cde4dfbe97b8bf22e5d8fe7f92c91500efb31fe0ee5f73412e962"
+    },
+    {
+      "id": "41065",
+      "title": "Les Femmes de proie. Mademoiselle Cachemire",
+      "authors": "Claretie, Jules, 1840-1913",
+      "sha256": "c4801fffd3aa71d506a4134bc64c450ac5af0211f844e2b79c766be1719b0a11"
+    },
+    {
+      "id": "41385",
+      "title": "Histoire de la Guerre de Trente Ans",
+      "authors": "Schiller, Friedrich, 1759-1805; Schmidt, Henri [Commentator]; Regnier, Adolphe, 1804-1884 [Translator]",
+      "sha256": "3baf314a8fbf163093085f113d98e758bb2b0600133b8efabd184de4ef3351b5"
+    },
+    {
+      "id": "41692",
+      "title": "Histoire des Musulmans d'Espagne, t. 4/4\njusqu'à la conquête de l'Andalouisie par les Almoravides (711-1100)",
+      "authors": "Dozy, Reinhart Pieter Anne, 1820-1883",
+      "sha256": "b10295f1756519d06c42d249caa3d66419547dd7bfcdc48738ae83ba28bf40c6"
+    },
+    {
+      "id": "42063",
+      "title": "Paul Cézanne",
+      "authors": "Coquiot, Gustave, 1865-1926",
+      "sha256": "377874737295aadcc2715a92922f4311cbad726dff04004afcfadda3ba32a794"
+    },
+    {
+      "id": "42300",
+      "title": "Œuvres Complètes de Frédéric Bastiat, tome 2\nmises en ordre, revues et annotées d'après les manuscrits de l'auteur",
+      "authors": "Bastiat, Frédéric, 1801-1850; Paillottet, Prosper, 1804-1878 [Editor]",
+      "sha256": "a8518496a8b55e8ab806d3044e2d641c01e5f2e31bed5ce8d1d9a38191d2e11d"
+    },
+    {
+      "id": "42554",
+      "title": "Monsieur de Talleyrand",
+      "authors": "Sainte-Beuve, Charles Augustin, 1804-1869",
+      "sha256": "d0e1f429abfafd028bfef5f55622cb40be6b42b495de1e7cbc5655bd0b8f7855"
+    },
+    {
+      "id": "42624",
+      "title": "L'Anticléricalisme",
+      "authors": "Faguet, Émile, 1847-1916",
+      "sha256": "f7277a755f1e1450bd69c92787360bdcd9e18d5e38afc99737e7c438db94ad90"
+    },
+    {
+      "id": "42924",
+      "title": "Les réprouvés et les élus (t.1)",
+      "authors": "Souvestre, Émile, 1806-1854",
+      "sha256": "ad5596b1987660e68e4d6cd5a5679da605330792379de03bc77b5b5c3ff02197"
+    },
+    {
+      "id": "42986",
+      "title": "La Cour de Lunéville au XVIIIe siècle\nLes marquises de Boufflers et du Châtelet, Voltaire, Devau, Saint-Lambert, etc.",
+      "authors": "Maugras, Gaston, 1850-1927",
+      "sha256": "7a96ef3fc5ff4c1c0b2b04b307bc2a1d21245285d4bcf3e89ab740b011122b17"
+    },
+    {
+      "id": "43047",
+      "title": "Mademoiselle de Bressier",
+      "authors": "Delpit, Albert, 1849-1893",
+      "sha256": "c11f22ea4c9386994504f0f2e3cb83840598950c8a5f83db7d5bacd2c5e4c8eb"
+    },
+    {
+      "id": "43233",
+      "title": "Recherches sur les substances radioactives",
+      "authors": "Curie, Marie, 1867-1934",
+      "sha256": "9b0e708cdf7c0e8c14d5ec2072bb0fd0d408c785b89a4b2df1fdc34bcfa24c0e"
+    },
+    {
+      "id": "43306",
+      "title": "Invasions des Sarrazins en France\net de France en Savoie, en Piémont et dans la Suisse, pendant les 8e, 9e et 10e siècles de notre ère",
+      "authors": "Reinaud, Joseph Toussaint, 1795-1867",
+      "sha256": "d678414412b958648c8109e71344b6551f4bc793fc1dca614049d7838de02980"
+    },
+    {
+      "id": "43315",
+      "title": "Œuvres Complètes de Frédéric Bastiat, tome 3\nmises en ordre, revues et annotées d'après les manuscrits de l'auteur",
+      "authors": "Bastiat, Frédéric, 1801-1850; Paillottet, Prosper, 1804-1878 [Editor]",
+      "sha256": "b04c8b6b6cff448dc9b3ea02454358a03efb823367a041acc19523bff09b92ae"
+    },
+    {
+      "id": "43851",
+      "title": "La Comédie humaine - Volume 02",
+      "authors": "Balzac, Honoré de, 1799-1850",
+      "sha256": "0194aea1d0a99890c8098c40d1ec2176f7b8328539d257ba39edd5d360afdf7d"
+    },
+    {
+      "id": "43889",
+      "title": "La Coupe; Lupo Liverani; Le Toast; Garnier; Le Contrebandier; La Rêverie à Paris",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "a35b32b84c61bef928b9eac8db0a46c424d297809e9014e88e1e6bc133a19fc4"
+    },
+    {
+      "id": "44160",
+      "title": "Émaux et camées",
+      "authors": "Gautier, Théophile, 1811-1872; Jacquemart, Jules-Ferdinand, 1837-1880 [Illustrator]",
+      "sha256": "9a1467858ada59b8c590eaca4337c2bd6bfacb235cbcb860436321d6126cd8a3"
+    },
+    {
+      "id": "44242",
+      "title": "Note sur l'invasion des Sarrasins dans le Lyonnais",
+      "authors": "Vingtrinier, Aimé, 1812-1903",
+      "sha256": "cb59a721abb68aa84fc14642d4a71c40f5d1c7d05b43ec0c770d624abf23a296"
+    },
+    {
+      "id": "44255",
+      "title": "Histoires naturelles",
+      "authors": "Renard, Jules, 1864-1910",
+      "sha256": "2a9c28430c0ac82ac49935d9fbbd3d429076469520a89921c84fb5ad614302d9"
+    },
+    {
+      "id": "44613",
+      "title": "Les belles-de-nuit; ou, les anges de la famille. tome 2",
+      "authors": "Féval, Paul, 1817-1887",
+      "sha256": "2322c994de8ed21ed80eebfb317174c8644e389a7b364d8ce37b1a547f1516bb"
+    },
+    {
+      "id": "44906",
+      "title": "L'Histoire de France racontée par les Contemporains (Tome 3/4))\nExtraits des Chroniques, des Mémoires et des Documents originaux, avec des sommaires et des résumés chronologiques",
+      "authors": "Dussieux, L. (Louis), 1815-1894 [Compiler]",
+      "sha256": "39e07fd398a4fa85b04d6f9de0593cfe6838937982e6f8a6fc74e5bed1dee2ac"
+    },
+    {
+      "id": "45468",
+      "title": "Les Heures du Soir - Précédées de les Heures claires, Les Heures d'après-midi",
+      "authors": "Verhaeren, Emile, 1855-1916",
+      "sha256": "32f64c091fad1b6335ed8b93d32f6d14cc0d686c378b323a4bfa57c0d2f51841"
+    },
+    {
+      "id": "45513",
+      "title": "Les historiettes de Tallemant des Réaux, tome sixième\nMémoires pour servir à l'histoire du XVIIe siècle",
+      "authors": "Tallemant des Réaux, 1619-1690; Chateaugiron, H. de (René-Charles-Hippolyte Le Prestre de Lézonnet), marquis de, 1774-1848 [Editor]; Monmerqué, L.-J.-N. (Louis-Jean-Nicolas), 1780-1860 [Editor]; Taschereau, Jules-Antoine, 1801-1874 [Editor]",
+      "sha256": "7d62484d94861239307632d6c0d0a2f2ad39a3735850291c09584440f04c3920"
+    },
+    {
+      "id": "45970",
+      "title": "L'âme enchantée I: Annette et Sylvie",
+      "authors": "Rolland, Romain, 1866-1944",
+      "sha256": "3013ea043ffb0ea6064e929485ffb2840c1f71e08ca3a9fc7c34f3108ce2ec96"
+    },
+    {
+      "id": "46033",
+      "title": "La Flandre pendant des trois derniers siècles",
+      "authors": "Kervyn de Lettenhove, Joseph Marie Bruno Constantin, Baron, 1817-1891",
+      "sha256": "1c11a34d71bc393530841f0e1f85e703b7d015c812d51da0a3093e622e6abb26"
+    },
+    {
+      "id": "46470",
+      "title": "Œuvres complètes de Guy de Maupassant - volume 04",
+      "authors": "Maupassant, Guy de, 1850-1893",
+      "sha256": "57dc92dc1a8a75c78a8922bf646513e889afd70efd44bbd642d088ac0080cbc3"
+    },
+    {
+      "id": "46891",
+      "title": "Les chats: Histoire; Moeurs; Observations; Anecdotes.",
+      "authors": "Champfleury, 1821-1889",
+      "sha256": "9400cc0c6bf3a5bb94f0a47f61335e2bdadb95becae97a301de13651a93513c0"
+    },
+    {
+      "id": "47062",
+      "title": "La fille du ciel: Drame Chinois",
+      "authors": "Gautier, Judith, 1845-1917; Loti, Pierre, 1850-1923",
+      "sha256": "a65b171e7d6b7f22e5f51637ed959bf636030f442d738f4b0f32755f6f52931c"
+    },
+    {
+      "id": "47324",
+      "title": "Poésies de Daniel Lesueur",
+      "authors": "Lesueur, Daniel, 1860-1921",
+      "sha256": "5475dcb82ab8c3ec263ad8b8a1e858a72de6ac65b6a08d6a2f5f361ce63e9939"
+    },
+    {
+      "id": "47717",
+      "title": "Carnet d'une femme",
+      "authors": "Lano, Pierre de, 1859-1904",
+      "sha256": "e05bfcb33eb1346cba01fda657a31e342811872e5f0a5806b00631efe8e039d4"
+    },
+    {
+      "id": "47743",
+      "title": "Les origines de la Renaissance en Italie",
+      "authors": "Gebhart, Emile, 1839-1908",
+      "sha256": "b4d416600a3440b8772b9c0d7ae4b45381c8980b6c56d408a3b8f7708a2de95a"
+    },
+    {
+      "id": "47963",
+      "title": "La doctrine de l'Islam",
+      "authors": "Carra de Vaux, Bernard, 1867-1953",
+      "sha256": "86b610e111e5d26934771e9f47ab9ee1c603dda2cb3c30dba6d5900e56b5ae9f"
+    },
+    {
+      "id": "48082",
+      "title": "La Comédie humaine - Volume 04",
+      "authors": "Balzac, Honoré de, 1799-1850",
+      "sha256": "0126c34bfce74c255a6708e9edcfbc22585d74a6621b4dfdc09ba211dbded3d8"
+    },
+    {
+      "id": "48852",
+      "title": "Le parler populaire des Canadiens français\nou, Lexique des canadianismes, acadianismes, anglicismes, américanismes, mots anglais les plus en usage au sein des familles canadiennes et acadiennes françaises",
+      "authors": "Dionne, N.-E. (Narcisse-Eutrope), 1848-1917",
+      "sha256": "970ea45190df3eee5e70f49c63d1abb848ac37c4a507a62b34cd84f02a1d9283"
+    },
+    {
+      "id": "49712",
+      "title": "Vies imaginaires",
+      "authors": "Schwob, Marcel, 1867-1905",
+      "sha256": "7a8d8f05db196dfd151e5900436970164e341c86fd0bd1da2bda68c8167b9e0d"
+    },
+    {
+      "id": "49743",
+      "title": "La mère et l'enfant",
+      "authors": "Philippe, Charles-Louis, 1874-1909",
+      "sha256": "8d3ba88503bb3e503aa43258b5befc5c874bf902e10a89eed1217115c8f98b91"
+    },
+    {
+      "id": "49773",
+      "title": "Œuvres complètes de Gustave Flaubert, tome 3: L'éducation sentimentale, v. 1",
+      "authors": "Flaubert, Gustave, 1821-1880",
+      "sha256": "826c60f3a837bc05f5fc8bd14367c048142473cf1bd96227333d8e6d3c0d8da9"
+    },
+    {
+      "id": "50154",
+      "title": "Contes de lundi",
+      "authors": "Daudet, Alphonse, 1840-1897",
+      "sha256": "7b710d16ecdbcfd0f13e040bd6725f4f41164c937f1e1f791f1b3b9bcb7abe01"
+    },
+    {
+      "id": "50211",
+      "title": "La chambre obscure",
+      "authors": "Hildebrand, 1814-1903; Wocquier, Léon, 1821-1864 [Translator]",
+      "sha256": "96f076489c3e1e24f8f4e1826dbb0f4b88795b19251a543d71c1e40e1b91d970"
+    },
+    {
+      "id": "50398",
+      "title": "Aventures de Baron de Münchausen",
+      "authors": "Raspe, Rudolf Erich, 1737-1794; Bürger, Gottfried August, 1747-1794; Doré, Gustave, 1832-1883 [Illustrator]; Gautier, Théophile, 1836-1904 [Translator]",
+      "sha256": "fc1b99b7e79e730d3fd0abe2bee2cea6e00e07d08c21114a7cbd4332dff00226"
+    },
+    {
+      "id": "50580",
+      "title": "Sérénissime: roman contemporain",
+      "authors": "La Jeunesse, Ernest, 1874-1917",
+      "sha256": "e7ed3ea3b339195685604f436ff963049108753490122a931b13db37abc04752"
+    },
+    {
+      "id": "51084",
+      "title": "Le chevalier Sarti",
+      "authors": "Scudo, Paul, 1806-1864",
+      "sha256": "e5e4ce53cff83dec25c973419fb4898152f8064ab28a519a5006a90cdfb607f4"
+    },
+    {
+      "id": "51144",
+      "title": "Le Montonéro",
+      "authors": "Aimard, Gustave, 1818-1883",
+      "sha256": "f89f274223d85b9da4df90ad013a3da43fea9d955812d9bd327e6784b3217e0d"
+    },
+    {
+      "id": "51162",
+      "title": "Picrate et Siméon",
+      "authors": "Beaunier, André, 1869-1925",
+      "sha256": "a5595581b31836bc21fff7616d89da823a8576e96c30f312eaa67f830fdb7f33"
+    },
+    {
+      "id": "51837",
+      "title": "Les questions esthétiques contemporaines",
+      "authors": "La Sizeranne, Robert de, 1866-1932",
+      "sha256": "32daedf52345ddf181c6d2192972e6a64af3bad2de4a18f424aef076f9275893"
+    },
+    {
+      "id": "52331",
+      "title": "Fer et feu au Soudan, vol. 1 of 2",
+      "authors": "Slatin, Rudolf Carl, Freiherr von, 1857-1932; Bettex, Gustave, 1868-1921 [Translator]",
+      "sha256": "fc8c38a2e010e02ab2b6ad72ce24166d4baed674088b1c927782690ac5dc90a6"
+    },
+    {
+      "id": "52379",
+      "title": "Ames dormantes",
+      "authors": "Melegari, Dora, 1849-1924",
+      "sha256": "5975ce920d01cddad204f71c5316b2e26b3c3ec9a74d8d0b86046f0325b41ebc"
+    },
+    {
+      "id": "53082",
+      "title": "Les apôtres",
+      "authors": "Renan, Ernest, 1823-1892",
+      "sha256": "485a4253c214cbd1650b946ed063f9489a14df63d6ac97e32c9b3c1a684343fe"
+    },
+    {
+      "id": "53247",
+      "title": "Œuvres complètes de Guy de Maupassant - volume 09",
+      "authors": "Maupassant, Guy de, 1850-1893",
+      "sha256": "b8793376f2d37b8b488e89f5ac38f8e442d050baf55c40f335d08a3cd2ceac49"
+    },
+    {
+      "id": "53502",
+      "title": "Histoire de Marie-Antoinette, Volume 1 (of 2)",
+      "authors": "La Rocheterie, Maxime de, 1837-1917",
+      "sha256": "978a7da4c3c8c14c522b5287a8f478a09e25ccc9a44d8dc6185a4653e8c7da78"
+    },
+    {
+      "id": "53523",
+      "title": "Chronique de 1831 à 1862, Tome 4 (de 4)",
+      "authors": "Dino, Dorothée, duchesse de, 1793-1862; Radziwill, Marie Dorothea Elisabeth de Castellane, Fürstin, 1840-1915 [Editor]",
+      "sha256": "ec7b65f52ba5d72305821266bb2dd2eb2e534c5be9cef34ae09c7550f4a8f690"
+    },
+    {
+      "id": "53694",
+      "title": "Bouquiniana: notes et notules d'un bibliologue",
+      "authors": "Gausseron, Bernard Henri, 1845-1913",
+      "sha256": "c35e47c9c2bbb4a5468bee86cd1b7803bcb6ebba31039df2f1bc8559414eca33"
+    },
+    {
+      "id": "54020",
+      "title": "Journal de Eugène Delacroix, Tome 1 (de 3)\n1823-1850",
+      "authors": "Delacroix, Eugène, 1798-1863; Flat, Paul, 1865-1918 [Editor]; Piot, René, 1866-1934 [Editor]",
+      "sha256": "4575d2a98a6dae2c974fe45d9ab22a6682b03c7c95984ae8186344c7c60c1c8b"
+    },
+    {
+      "id": "54035",
+      "title": "Aventures de l'abbé de Choisy habillé en femme",
+      "authors": "Choisy, abbé de, 1644-1724; Montifaud, Marc de, 1850- [Editor]; Hanriot, J. (Jules), 1853-1930 [Illustrator]",
+      "sha256": null
+    },
+    {
+      "id": "54419",
+      "title": "La Légende des sexes: Poëmes hystériques",
+      "authors": "Haraucourt, Edmond, 1856-1941",
+      "sha256": "2b1ce776c604c2fae04d9c4eaca5c016f3bb7a777e7cc7616ed5ba783b2947b8"
+    },
+    {
+      "id": "54835",
+      "title": "Le musée du Louvre, tome 2 (of 2)",
+      "authors": "Dayot, Armand, 1851-1934",
+      "sha256": "eb07eb301cd3121ef3da7880e8fcaa31077833a46068b6f4ce7c72bcab051dbf"
+    },
+    {
+      "id": "55517",
+      "title": "Correspondance: Lettres de jeunesse",
+      "authors": "Zola, Émile, 1840-1902",
+      "sha256": "e89dc48d0a931407048d8fd785a18252d81015e9dd8ea53bf3a8a7ccca2af3a0"
+    },
+    {
+      "id": "55640",
+      "title": "Atlas de poche des mammifères de la France, de la Suisse romane et de la Belgique\navec leur description, moeurs et organisation",
+      "authors": "Martin, René, 1846-1925",
+      "sha256": "4446219e26103965e099a2261db18f35f8b322ae92bbb7023d09d374e312cb99"
+    },
+    {
+      "id": "57360",
+      "title": "Machado de Assis, Son Oeuvre Littéraire",
+      "authors": "Lima, Oliveira, 1867-1928; Machado de Assis, 1839-1908; Orban, Victor, 1868-1946; France, Anatole, 1844-1924 [Author of introduction, etc.]",
+      "sha256": "c377e11dda1ad3e2feb37dfe693a3819d09347a198f707b3822c9ff0ea42e136"
+    },
+    {
+      "id": "57373",
+      "title": "Œuvres complètes de Gustave Flaubert, tome 5: La tentation de saint Antoine",
+      "authors": "Flaubert, Gustave, 1821-1880",
+      "sha256": "6012680a55882c5971c8551ec84e01d76c8e6f40ad96a3f989eca78901c19988"
+    },
+    {
+      "id": "57687",
+      "title": "La Mort de la Terre, roman, suivi de contes",
+      "authors": "Rosny, J.-H., aîné, 1856-1940",
+      "sha256": "7af6d6d5d09a47062bb835fe80ef925bbf94332da066393954ace249a9368490"
+    },
+    {
+      "id": "57775",
+      "title": "Le jardin des supplices",
+      "authors": "Mirbeau, Octave, 1848-1917",
+      "sha256": "2bfc1c4d733d6f8790d50e665169b1b1dd16a73dbf649c80a87c6b9992613c25"
+    },
+    {
+      "id": "57856",
+      "title": "La fabrique de mariages, Vol. 6",
+      "authors": "Féval, Paul, 1817-1887",
+      "sha256": "25eccae7a7dea598ef4b589634905e207c2796caf1667f2f295fcbef6abf79e1"
+    },
+    {
+      "id": "58084",
+      "title": "Cardenio: Scènes de la Vie Mexicaine",
+      "authors": "Aimard, Gustave, 1818-1883",
+      "sha256": "fd765775a64d0d4035e4b4cee18a959a93db880e578f5354481c5b3925c9fe34"
+    },
+    {
+      "id": "58260",
+      "title": "La Samaritaine, évangile en trois tableaux, en vers",
+      "authors": "Rostand, Edmond, 1868-1918",
+      "sha256": "b00986fa4f9cc5dd6a179bd3b9d37fdb72327b63b27b6867c138716bf13bc6fc"
+    },
+    {
+      "id": "58299",
+      "title": "Evenor et Leucippe: Les amours de l'Âge d'Or; Légende antidéluvienne",
+      "authors": "Sand, George, 1804-1876",
+      "sha256": "91a90cae049d51a003c2ab82162c82882bcf644a3465d443c970a59db984b4ea"
+    },
+    {
+      "id": "58309",
+      "title": "Lettres d'un satyre",
+      "authors": "Gourmont, Remy de, 1858-1915; Vibert, P.-E. (Pierre-Eugène), 1875-1937 [Illustrator]",
+      "sha256": "42f68f47d848b436980a909f01b815bb1af6217edaf2003212f393908314b4f6"
+    },
+    {
+      "id": "58317",
+      "title": "Connaissance de la Déesse",
+      "authors": "Fabre, Lucien, 1889-1952; Valéry, Paul, 1871-1945 [Author of introduction, etc.]",
+      "sha256": "0b500ee43d7b9beb445721fbef7ddbf816ef5a5704f36a4247ec3c81f087f3ba"
+    },
+    {
+      "id": "58501",
+      "title": "L'Atelier de Marie-Claire",
+      "authors": "Audoux, Marguerite, 1863-1937",
+      "sha256": "a3ed24f9edae3f7b335f69c79b8b488172204483a8672cf19204f927060cba76"
+    },
+    {
+      "id": "58818",
+      "title": "Quelques dames du XVIe siècle et leurs peintres",
+      "authors": "Bouchot, Henri, 1849-1906",
+      "sha256": "eb5804b0e4ecc8e3b89a1fae0dbe292ec9609bbf8adc633a3df5f009a2b10d11"
+    },
+    {
+      "id": "59719",
+      "title": "Le féminisme",
+      "authors": "Faguet, Émile, 1847-1916",
+      "sha256": "1ca94cc207423c35aaa4e314409ec0fe24c2d4dd6ccda1ca8a9b05d0a5545c71"
+    },
+    {
+      "id": "59992",
+      "title": "La mandragore",
+      "authors": "Lorrain, Jean, 1855-1906; Pille, Marcel [Illustrator]",
+      "sha256": "6448fc68ae87f85e8704563e6ee45255583de4ac7ae7243e5ce603d5c4cf285e"
+    },
+    {
+      "id": "60635",
+      "title": "Les Parisiennes d'à présent",
+      "authors": "Montorgueil, Georges, 1857-1933; Boutet, Henri, 1851-1919 [Illustrator]",
+      "sha256": "275b16d35e23335620476149034b3d7608dd2c21fb65457cb9d0a2798afbdca3"
+    },
+    {
+      "id": "60666",
+      "title": "L'âme enchantée II: L'été",
+      "authors": "Rolland, Romain, 1866-1944",
+      "sha256": "4a398d2d50ed8666b368fdefcf2ffeb1bacfa455d264533544d2d3aa7f2080af"
+    },
+    {
+      "id": "60720",
+      "title": "La Prisonnière (Sodome et Gomorrhe III)",
+      "authors": "Proust, Marcel, 1871-1922",
+      "sha256": "10ae4950bd1db99c1f68664421066979b8d2e7ded7d317645db128ae3ec3c48b"
+    },
+    {
+      "id": "60821",
+      "title": "En ménage",
+      "authors": "Huysmans, J.-K. (Joris-Karl), 1848-1907",
+      "sha256": "1788f4fe082ad3dd787cbca4f9efe61e7a83b3478bc3e347d2fbf8da8c0d6ca2"
+    },
+    {
+      "id": "61039",
+      "title": "Poésies religieuses\nPréface de J. K. Huÿsmans",
+      "authors": "Verlaine, Paul, 1844-1896; Huysmans, J.-K. (Joris-Karl), 1848-1907 [Author of introduction, etc.]",
+      "sha256": "23d2a847d957ca1b7058d4754f852d874e0a4b5edd85ee4fe648c4f53238602e"
+    },
+    {
+      "id": "61134",
+      "title": "Histoire du Consulat et de l'Empire, (Vol. 12 / 20)\nfaisant suite à l'Histoire de la Révolution Française",
+      "authors": "Thiers, Adolphe, 1797-1877",
+      "sha256": "8068956b7a82dd56bebcbf142b7b60142f528ca9ab6e84c182fea48260ba9951"
+    },
+    {
+      "id": "61239",
+      "title": "Contes pour les bibliophiles",
+      "authors": "Uzanne, Octave, 1851-1931; Robida, Albert, 1848-1926 [Illustrator]",
+      "sha256": "c9ba858ed8805ad3ba33325895a3f39a45f5ab5391c346616ccafa5305d6ea7a"
+    },
+    {
+      "id": "61460",
+      "title": "Contes espagnols d'amour et de mort",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928; Ménétrier, F. [Translator]",
+      "sha256": "8861f8f6178cd471ca696bef69bf4b515d1a9169d3126178e797dae5429e3a7c"
+    },
+    {
+      "id": "61920",
+      "title": "Les amours du chevalier de Faublas, tome 1/5",
+      "authors": "Louvet de Couvray, Jean-Baptiste, 1760-1797; Fournier, Hippolyte, 1831- [Author of introduction, etc.]; Avril, Paul, 1849-1928 [Illustrator]",
+      "sha256": "bf7d4407a177e03227089ab9c6be0a035b35f28652a73b49e6fddc171307d26c"
+    },
+    {
+      "id": "62021",
+      "title": "Jean-Christophe, Volume 4\nLe Buisson Ardent, La Nouvelle Journée",
+      "authors": "Rolland, Romain, 1866-1944",
+      "sha256": "a6ed1978b74eb056738273f7e64d221c849b70ff62fa6b3853c93225aa56c329"
+    },
+    {
+      "id": "62216",
+      "title": "La Nonne Alferez",
+      "authors": "Erauso, Catalina de, 1592?-1650?; Vierge, Daniel, 1851-1904 [Illustrator]; Heredia, José-Maria de, 1842-1905 [Translator]",
+      "sha256": "1d1ecd1076f2591cc8502c3acf166b002581fdc2530d333eb76111e09771386c"
+    },
+    {
+      "id": "62281",
+      "title": "Le Martyre de Saint Sébastien",
+      "authors": "D'Annunzio, Gabriele, 1863-1938; Debussy, Claude, 1862-1918 [Composer]",
+      "sha256": "4b3628e13c861164761d1b1bfc30d747c14a1b6ac9421103bcebf4a18fadf410"
+    },
+    {
+      "id": "62581",
+      "title": "Les condamnés politiques en Nouvelle-Calédonie: Récit de deux évadés",
+      "authors": "Grousset, Paschal, 1844-1909; Jourde, François, 1846?-1893",
+      "sha256": "a0f7c61179c7d8497674f1f9d791c059da15533b32daa21019efa045b39a99c5"
+    },
+    {
+      "id": "63435",
+      "title": "La marquise de Condorcet: Sa Famille, son Salon, ses Amis, 1764-1822",
+      "authors": "Guillois, Antoine, 1855-1913",
+      "sha256": "a7173b98504fd28db9380c5764d477a63805fd44be3e4946694c4bb92e8d7313"
+    },
+    {
+      "id": "63496",
+      "title": "L'art d'aimer les livres et de les connaître: lettres à un jeune bibliophile",
+      "authors": "Le Petit, Jules, 1845-1915; Gérardin, François-Alexandre-Alfred, -1905 [Illustrator]",
+      "sha256": "34b7a08bfeb2aac2bc3f92ebebf5a9f1d181fe27c930338f987f0d489fb618e6"
+    },
+    {
+      "id": "63575",
+      "title": "Histoire du Consulat et de l'Empire, (Vol. 15 / 20)\nfaisant suite à l'Histoire de la Révolution Française",
+      "authors": "Thiers, Adolphe, 1797-1877",
+      "sha256": "db4c61fcad40ba48bf1e2f8f36f7484be91e4442d2e509af64575970396a56b5"
+    },
+    {
+      "id": "63661",
+      "title": "Au Pays du Mufle: Ballades et Quatorzains",
+      "authors": "Tailhade, Laurent, 1854-1919; Silvestre, Armand, 1837-1901 [Author of introduction, etc.]",
+      "sha256": "15bed71963b24b9ee41b7b4c3212a8428b0007331ccf910df736af6885297d4b"
+    },
+    {
+      "id": "63734",
+      "title": "Le mariage de Chiffon",
+      "authors": "Gyp, 1849-1932",
+      "sha256": "55ad071a41d45a9b014fe25127180b8c934c23fe2a3c730687ae99684f32cdbc"
+    },
+    {
+      "id": "63951",
+      "title": "Les mariages de province\nLa fille du chanoine, Mainfroi, L'album du régiment, Étienne.",
+      "authors": "About, Edmond, 1828-1885",
+      "sha256": "2b6d8b8bff93b3b9da0be89b2a2255ac86650883f2a4133d3bb3c332f98d07f4"
+    },
+    {
+      "id": "64066",
+      "title": "Le Livre des Légendes",
+      "authors": "Lagerlöf, Selma, 1858-1940; Palmér, Fritiof, 1879-1916 [Translator]",
+      "sha256": "0a9d01c3304e9b39c7a2eaabfffe08bc90c88d52142e6638ed2d37049f20f0fa"
+    },
+    {
+      "id": "64116",
+      "title": "La Mal'aria: Etude Sociale",
+      "authors": "Rochefort, Henri, 1831-1913",
+      "sha256": "8b21d6e0b1693d0bd05dc5005e32375eff1dbb59ef3d4bf550dd2b4fe73a50d4"
+    },
+    {
+      "id": "64369",
+      "title": "Le Mont Saint-Michel, son histoire et sa légende",
+      "authors": "Amory de Langerack, Joséphine, 1800-1860; Thorigny, Félix, 1824-1870 [Illustrator]",
+      "sha256": "63261c1844cbda97c458670c735d96fd29236188aefbdc7d5f9e33a05a794b71"
+    },
+    {
+      "id": "64645",
+      "title": "\"Præterita\": souvenirs de jeunesse",
+      "authors": "Ruskin, John, 1819-1900; La Sizeranne, Robert de, 1866-1932 [Author of introduction, etc.]; Paris, Marguerite, 1852-1917 [Translator]",
+      "sha256": "58741f2646777c14229cffb616ac6396f4398781f47987bced9b4e2fa382c416"
+    },
+    {
+      "id": "64867",
+      "title": "L'Architecture Gothique",
+      "authors": "Corroyer, Édouard, 1837?-1904",
+      "sha256": "bc7edb8d9d00dadf0e4b501682ef1756218c1d4607725ef1e49b51b027be820d"
+    },
+    {
+      "id": "64966",
+      "title": "Deux romanciers de Provence: Honoré d'Urfé et Émile Zola\nLe roman sentimental et le roman naturaliste",
+      "authors": "Rostand, Edmond, 1868-1918; Ripert, Emile, 1882-1948 [Editor]",
+      "sha256": "2b186dff3259659f045f6b87c8bb329b3297956d5c0e892836dcb66fdfb2a46c"
+    },
+    {
+      "id": "64983",
+      "title": "Mon amour",
+      "authors": "Boylesve, René, 1867-1926",
+      "sha256": "9d005a1238c4673e416022137e44cd6b88be10cec5e8364e412cb9479d4d549b"
+    },
+    {
+      "id": "65150",
+      "title": "Souvenirs littéraires... et autres",
+      "authors": "Willy, 1859-1931",
+      "sha256": "ec4050e5c5db839525a9b2b6da8492b538ed1b009efe3abbaf7bcd012a8d2c71"
+    },
+    {
+      "id": "65224",
+      "title": "Variété I",
+      "authors": "Valéry, Paul, 1871-1945",
+      "sha256": "6c6c08b8c863d64039744c1c89c2472869bace0ec912785a4c95c19cc93dbb9f"
+    },
+    {
+      "id": "65457",
+      "title": "Mélusine\nNouvelle édition, conforme à celle de 1478, revue et corrigée",
+      "authors": "Jean, d'Arras, active 14th century; Brunet, Charles, 1805-1878 [Author of introduction, etc.]",
+      "sha256": "37676abce46b9b07d717409f59af2847b6770f7a84900204fef9fea320269ff9"
+    },
+    {
+      "id": "65491",
+      "title": "Le poison",
+      "authors": "Haraucourt, Edmond, 1856-1941; Simon, Lucien, 1861-1945 [Illustrator]",
+      "sha256": "dc499a8f2a91144726f09f6646246f719304b8bbe94e4d9f4c0ff9513e2607b3"
+    },
+    {
+      "id": "65578",
+      "title": "Adolescence",
+      "authors": "Anet, Claude, 1868-1931",
+      "sha256": "cc86189d44b0c287ed664f817aeae96d3752aa2600484d84863886eabc6ad351"
+    },
+    {
+      "id": "65751",
+      "title": "L'Arche de Noé",
+      "authors": "Hellé, André, 1871-1945",
+      "sha256": "426c557f7b3d5c4753531a1e729bee8d85452d02b4e588f4ff8bdef2cbf5b22a"
+    },
+    {
+      "id": "66505",
+      "title": "Œuvres complètes de Gustave Flaubert, tome 7: Bouvard et Pécuchet",
+      "authors": "Flaubert, Gustave, 1821-1880",
+      "sha256": null
+    },
+    {
+      "id": "66704",
+      "title": "Jean de Kerdren",
+      "authors": "Schultz, Jeanne, 1862-1910",
+      "sha256": null
+    },
+    {
+      "id": "66985",
+      "title": "Deux contes: Le massacre des Innocents; Onirologie.",
+      "authors": "Maeterlinck, Maurice, 1862-1949",
+      "sha256": null
+    },
+    {
+      "id": "67074",
+      "title": "Œuvres complètes de Guy de Maupassant - volume 17",
+      "authors": "Maupassant, Guy de, 1850-1893",
+      "sha256": null
+    },
+    {
+      "id": "67099",
+      "title": "Arlette des Mayons: Roman de la terre et de l'école",
+      "authors": "Aicard, Jean, 1848-1921",
+      "sha256": null
+    },
+    {
+      "id": "67102",
+      "title": "Ariane, jeune fille russe",
+      "authors": "Anet, Claude, 1868-1931",
+      "sha256": null
+    },
+    {
+      "id": "67129",
+      "title": "Petit bréviaire de la Gourmandise",
+      "authors": "Tailhade, Laurent, 1854-1919",
+      "sha256": null
+    },
+    {
+      "id": "67320",
+      "title": "Les confessions de saint Augustin, évêque d'Hippone: précédées de sa vie par S. Possidius, évêque de Calame... ; traduction nouvelle par L. Moreau",
+      "authors": "Augustine, of Hippo, Saint, 354-430; Possidius, Saint, active 370-437; Moreau, Louis Ignace, 1807-1881 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "67863",
+      "title": "Le grand secret",
+      "authors": "Maeterlinck, Maurice, 1862-1949",
+      "sha256": null
+    },
+    {
+      "id": "67889",
+      "title": "Un vaincu",
+      "authors": "La Brète, Jean de, 1854-1945",
+      "sha256": null
+    },
+    {
+      "id": "67940",
+      "title": "Œuvres complètes de Guy de Maupassant - volume 19",
+      "authors": "Maupassant, Guy de, 1850-1893",
+      "sha256": null
+    },
+    {
+      "id": "67999",
+      "title": "Caen et Bayeux",
+      "authors": "Prentout, Henri, 1867-1933",
+      "sha256": null
+    },
+    {
+      "id": "68591",
+      "title": "En Pénitence chez les Jésuites: Correspondance d'un lycéen",
+      "authors": "Brucker, Pierre-Paul, 1842-1927",
+      "sha256": null
+    },
+    {
+      "id": "68636",
+      "title": "Napoléon",
+      "authors": "Faure, Élie, 1873-1937",
+      "sha256": null
+    },
+    {
+      "id": "68701",
+      "title": "La main de Sainte Modestine",
+      "authors": "Schultz, Jeanne, 1862-1910",
+      "sha256": null
+    },
+    {
+      "id": "69089",
+      "title": "Doña Perfecta",
+      "authors": "Pérez Galdós, Benito, 1843-1920; Savine, Albert, 1859-1927 [Author of introduction, etc.]; Lugol, Julien [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "69770",
+      "title": "L'Été à l'ombre",
+      "authors": "Aicard, Jean, 1848-1921",
+      "sha256": null
+    },
+    {
+      "id": "70095",
+      "title": "Le Nègre du \"Narcisse\"",
+      "authors": "Conrad, Joseph, 1857-1924; Humières, Robert d', 1868-1915 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "70126",
+      "title": "Nêne",
+      "authors": "Pérochon, Ernest, 1885-1942; Chérau, Gaston, 1872-1937 [Author of introduction, etc.]",
+      "sha256": null
+    },
+    {
+      "id": "70319",
+      "title": "Les Sources",
+      "authors": "Gratry, Alphonse, 1805-1872",
+      "sha256": null
+    },
+    {
+      "id": "70351",
+      "title": "Tante Million",
+      "authors": "Margueritte, Paul, 1860-1918",
+      "sha256": null
+    },
+    {
+      "id": "70846",
+      "title": "Expédition des dix mille",
+      "authors": "Xenophon, 432 BCE-351? BCE; Rousset, Camille, 1821-1892 [Editor]; Talbot, Eugène, 1814-1894 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "71022",
+      "title": "La Comédie humaine - Volume 13. Scènes de la vie militaire et Scènes de la vie de campagne",
+      "authors": "Balzac, Honoré de, 1799-1850",
+      "sha256": null
+    },
+    {
+      "id": "71023",
+      "title": "En croupe de Bellone",
+      "authors": "Mille, Pierre, 1864-1941",
+      "sha256": null
+    },
+    {
+      "id": "71033",
+      "title": "La bibliothèque nationale",
+      "authors": "Mortreuil, Th. (Théodore), 1850-1937",
+      "sha256": null
+    },
+    {
+      "id": "71457",
+      "title": "Histoires exotiques et merveilleuses",
+      "authors": "Mille, Pierre, 1864-1941",
+      "sha256": null
+    },
+    {
+      "id": "71473",
+      "title": "Le baptême de Pauline Ardel",
+      "authors": "Baumann, Emile, 1868-1942",
+      "sha256": null
+    },
+    {
+      "id": "71510",
+      "title": "Pauline et Pascal Bruno",
+      "authors": "Dumas, Alexandre, 1802-1870",
+      "sha256": null
+    },
+    {
+      "id": "71588",
+      "title": "Les républiques de l'Amérique du Sud",
+      "authors": "Reclus, Elisée, 1830-1905",
+      "sha256": null
+    },
+    {
+      "id": "71738",
+      "title": "Sous les déodars",
+      "authors": "Kipling, Rudyard, 1865-1936; Savine, Albert, 1859-1927 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "71820",
+      "title": "L'œuvre de Henri Poincaré",
+      "authors": "Picard, Emile, 1856-1941",
+      "sha256": null
+    },
+    {
+      "id": "72023",
+      "title": "L'enfant prodigue du Vésinet : roman",
+      "authors": "Bernard, Tristan, 1866-1947",
+      "sha256": null
+    },
+    {
+      "id": "72035",
+      "title": "A bord de la Junon",
+      "authors": "Lemay, Gaston, 1843-1933",
+      "sha256": null
+    },
+    {
+      "id": "72189",
+      "title": "Chroniques de J. Froissart, tome 11/13",
+      "authors": "Froissart, Jean, 1338?-1410?; Raynaud, Gaston, 1850-1911 [Editor]",
+      "sha256": null
+    },
+    {
+      "id": "72244",
+      "title": "Lettres de voyage (1892-1913)",
+      "authors": "Kipling, Rudyard, 1865-1936",
+      "sha256": null
+    },
+    {
+      "id": "72385",
+      "title": "Chroniques de J. Froissart, tome 03/13",
+      "authors": "Froissart, Jean, 1338?-1410?; Luce, Siméon, 1833-1892 [Editor]",
+      "sha256": null
+    },
+    {
+      "id": "72486",
+      "title": "Les Peterkins",
+      "authors": "Twain, Mark, 1835-1910; Gaïl, François de, 1874-1947 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "72605",
+      "title": "Le livre des heures héroïques et douloureuses des années 1914-1915-1916-1917-1918",
+      "authors": "Hellé, André, 1871-1945",
+      "sha256": null
+    },
+    {
+      "id": "72978",
+      "title": "La nuit tombe...",
+      "authors": "Ardel, Henri, 1863-1938",
+      "sha256": null
+    },
+    {
+      "id": "73058",
+      "title": "L'immoraliste",
+      "authors": "Gide, André, 1869-1951",
+      "sha256": null
+    },
+    {
+      "id": "73097",
+      "title": "Un printemps en Bosnie",
+      "authors": "Kohn-Abrest, Frédéric, 1850-1893",
+      "sha256": null
+    },
+    {
+      "id": "73443",
+      "title": "Chroniques de J. Froissart, tome 04/13",
+      "authors": "Froissart, Jean, 1338?-1410?; Luce, Siméon, 1833-1892 [Editor]",
+      "sha256": null
+    },
+    {
+      "id": "73732",
+      "title": "La petite Cady",
+      "authors": "Pert, Camille, 1865-1952",
+      "sha256": null
+    },
+    {
+      "id": "73912",
+      "title": "Observations sur l'orthographe ou ortografie française, suivies d'une histoire de la réforme orthographique depuis le XVe siècle jusqu'a nos jours",
+      "authors": "Firmin-Didot, Ambroise, 1790-1876",
+      "sha256": null
+    },
+    {
+      "id": "74040",
+      "title": "Les saisons & les jours",
+      "authors": "Tailhade, Laurent, 1854-1919",
+      "sha256": null
+    },
+    {
+      "id": "74093",
+      "title": "Missions au Sahara, tome 2",
+      "authors": "Chudeau, René, 1864-1921",
+      "sha256": null
+    },
+    {
+      "id": "74106",
+      "title": "Sainte Lydwine de Schiedam",
+      "authors": "Huysmans, J.-K. (Joris-Karl), 1848-1907",
+      "sha256": null
+    },
+    {
+      "id": "74131",
+      "title": "Voyages hors de ma chambre",
+      "authors": "Fournel, Victor, 1829-1894",
+      "sha256": null
+    },
+    {
+      "id": "74208",
+      "title": "Chroniques de J. Froissart, tome 08.1/13",
+      "authors": "Froissart, Jean, 1338?-1410?; Luce, Siméon, 1833-1892 [Editor]",
+      "sha256": null
+    },
+    {
+      "id": "74404",
+      "title": "Jeunesse",
+      "authors": "Wagner, Charles, 1852-1918",
+      "sha256": null
+    },
+    {
+      "id": "74513",
+      "title": "La Franc-Maçonnerie en France",
+      "authors": "Goyau, Georges, 1869-1939",
+      "sha256": null
+    },
+    {
+      "id": "74688",
+      "title": "Le Robinson des Alpes",
+      "authors": "Aimard, Gustave, 1818-1883",
+      "sha256": null
+    },
+    {
+      "id": "74832",
+      "title": "La pudique Albion",
+      "authors": "France, Hector, 1837-1908",
+      "sha256": null
+    },
+    {
+      "id": "74884",
+      "title": "Yves Kerhélo",
+      "authors": "Delorme, Marie, 1836-1905; Scott, Georges, 1873-1943 [Illustrator]",
+      "sha256": null
+    },
+    {
+      "id": "74995",
+      "title": "La gardienne de l'idole noire",
+      "authors": "Maindron, Maurice, 1857-1911",
+      "sha256": null
+    },
+    {
+      "id": "75072",
+      "title": "Note concernant les Aoulad-Daoud du Mont Aurès (Aourâs)",
+      "authors": "Masqueray, Émile, 1843-1894",
+      "sha256": null
+    },
+    {
+      "id": "75078",
+      "title": "Lettres à Françoise",
+      "authors": "Prévost, Marcel, 1862-1941; Guillaume, Albert, 1873-1942 [Illustrator]",
+      "sha256": null
+    },
+    {
+      "id": "75357",
+      "title": "L'illustre Partonneau",
+      "authors": "Mille, Pierre, 1864-1941",
+      "sha256": null
+    },
+    {
+      "id": "75549",
+      "title": "Légendes canaques",
+      "authors": "Baudoux, Georges, 1870-1949; Lévy-Bruhl, Lucien, 1857-1939 [Author of introduction, etc.]",
+      "sha256": null
+    },
+    {
+      "id": "75615",
+      "title": "Psychologie des temps nouveaux",
+      "authors": "Le Bon, Gustave, 1841-1931",
+      "sha256": null
+    },
+    {
+      "id": "75917",
+      "title": "A la pagaïe",
+      "authors": "Stevenson, Robert Louis, 1850-1894; Angellier, Auguste, 1847-1911 [Author of introduction, etc.]; Crane, Walter, 1845-1915 [Illustrator]; Lemaire, Lucien, 1862-1924 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "76605",
+      "title": "Pensées, maximes et fragments",
+      "authors": "Schopenhauer, Arthur, 1788-1860; Bourdeau, J. (Jean), 1848-1928 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "76608",
+      "title": "Figures de moines",
+      "authors": "Dimnet, Ernest, 1866-1954",
+      "sha256": null
+    },
+    {
+      "id": "76671",
+      "title": "Le Pape et l'antisémitisme",
+      "authors": "Séverine, 1855-1929",
+      "sha256": null
+    },
+    {
+      "id": "76907",
+      "title": "La Légende des siècles tome IV",
+      "authors": "Hugo, Victor, 1802-1885; Flameng, François, 1856-1923 [Illustrator]",
+      "sha256": null
+    },
+    {
+      "id": "77029",
+      "title": "Le droit à la paresse",
+      "authors": "Lafargue, Paul, 1842-1911",
+      "sha256": null
+    },
+    {
+      "id": "77062",
+      "title": "La vérité sur le prétendu Silphion de la Cyrénaïque",
+      "authors": "Hérincq, F. (François), 1820-1891",
+      "sha256": null
+    },
+    {
+      "id": "77110",
+      "title": "... Et l'horreur des responsabilités (suite au Culte de l'incompétence)",
+      "authors": "Faguet, Émile, 1847-1916",
+      "sha256": null
+    },
+    {
+      "id": "77201",
+      "title": "L'espionne",
+      "authors": "Daudet, Ernest, 1837-1921",
+      "sha256": null
+    },
+    {
+      "id": "77218",
+      "title": "La vie des vérités",
+      "authors": "Le Bon, Gustave, 1841-1931",
+      "sha256": null
+    },
+    {
+      "id": "77272",
+      "title": "La Carmélite",
+      "authors": "Daudet, Ernest, 1837-1921",
+      "sha256": null
+    },
+    {
+      "id": "77395",
+      "title": "Virginie de Leyva",
+      "authors": "Chasles, Philarète, 1798-1873",
+      "sha256": null
+    },
+    {
+      "id": "77424",
+      "title": "La genèse de l'esprit national égyptien (1863-1882)",
+      "authors": "Ṣabrī, Muḥammad, 1894-1978; ʻUrābī, Aḥmad, 1841?-1911 [Contributor]",
+      "sha256": null
+    },
+    {
+      "id": "77748",
+      "title": "Contes tendres",
+      "authors": "Theuriet, André, 1833-1907",
+      "sha256": null
+    },
+    {
+      "id": "77822",
+      "title": "Advis pour dresser une bibliothèque",
+      "authors": "Naudé, Gabriel, 1600-1653; Bonneau, Alcide, 1836-1904 [Author of introduction, etc.]",
+      "sha256": null
+    },
+    {
+      "id": "77844",
+      "title": "Haut-Sénégal-Niger (Soudan français), Tome 1 (de 3): le pays, les peuples, les langues",
+      "authors": "Delafosse, Maurice, 1870-1926; Clozel, F.-J. (François-Joseph), 1860-1918 [Contributor]",
+      "sha256": null
+    },
+    {
+      "id": "78069",
+      "title": "Deux générations",
+      "authors": "Tolstoy, Leo, graf, 1828-1910; Halpérine-Kaminsky, E. (Ely), 1858-1936 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "78135",
+      "title": "Histoire poétique des Mérovingiens",
+      "authors": "Kurth, Godefroid, 1847-1916",
+      "sha256": null
+    },
+    {
+      "id": "78250",
+      "title": "La réforme intellectuelle et morale",
+      "authors": "Renan, Ernest, 1823-1892",
+      "sha256": null
+    },
+    {
+      "id": "78275",
+      "title": "L'Égypte contemporaine de Méhémet-Ali à Saïd Pacha",
+      "authors": "Merruau, Paul, 1812-1882; Lesseps, Ferdinand de, 1805-1894 [Contributor]",
+      "sha256": null
+    },
+    {
+      "id": "78346",
+      "title": "La captive des Mohawks",
+      "authors": "Ellis, Edward Sylvester, 1840-1916; Cendrey, Camille de, 1825-1904 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "78479",
+      "title": "Sainte Thérèse",
+      "authors": "Bertrand, Louis, 1866-1941",
+      "sha256": null
+    },
+    {
+      "id": "78671",
+      "title": "Un bagne russe: l'île de Sakhaline",
+      "authors": "Labbé, Paul, 1867-1943",
+      "sha256": null
+    },
+    {
+      "id": "79078",
+      "title": "La politique comparée de Montesquieu, Rousseau et Voltaire",
+      "authors": "Faguet, Émile, 1847-1916",
+      "sha256": null
+    },
+    {
+      "id": "79447",
+      "title": "Nationalisme",
+      "authors": "Tagore, Rabindranath, 1861-1941; Georges-Bazile, Cécil, 1891-1926 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "79454",
+      "title": "Un crime étrange",
+      "authors": "Doyle, Arthur Conan, 1859-1930",
+      "sha256": null
+    },
+    {
+      "id": "79469",
+      "title": "La mer glaciale",
+      "authors": "Collins, Wilkie, 1824-1889; Cendrey, Camille de, 1825-1904 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "79519",
+      "title": "Les Russes en Extrême-Orient",
+      "authors": "Labbé, Paul, 1867-1943",
+      "sha256": null
+    },
+    {
+      "id": "79618",
+      "title": "Histoire maccaronique de Merlin Coccaie [pseud.]",
+      "authors": "Folengo, Teofilo, 1496-1544; Brunet, Gustave, 1807-1896 [Editor]; Jacob, P. L., 1806-1884 [Editor]",
+      "sha256": null
+    },
+    {
+      "id": "79721",
+      "title": "Le bienheureux Thomas More",
+      "authors": "Bremond, Henri, 1865-1933",
+      "sha256": null
+    }
+  ],
+  "extra_texts": {
+    "folder": "None",
+    "files": 0,
+    "weight": 1
+  }
+}

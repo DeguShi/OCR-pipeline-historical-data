@@ -1,0 +1,63 @@
+{
+ "raw": "outputs/e22fr/score/dev/r0_medium/p0",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "runs": {
+  "p6_pt": {
+   "path": "outputs/e22fr/score/dev/r0_medium/p6_pt",
+   "fixed": 123,
+   "broken": 467,
+   "kept_wrong": 452,
+   "kept_right": 1192,
+   "words": 2234,
+   "ins_raw": 28,
+   "ins_run": 27,
+   "fix_rate": 21.39,
+   "break_rate": 28.15,
+   "fixed_per_broken": 0.26
+  },
+  "p6_fr": {
+   "path": "outputs/e22fr/score/dev/r0_medium/p6_fr",
+   "fixed": 280,
+   "broken": 143,
+   "kept_wrong": 295,
+   "kept_right": 1516,
+   "words": 2234,
+   "ins_raw": 28,
+   "ins_run": 27,
+   "fix_rate": 48.7,
+   "break_rate": 8.62,
+   "fixed_per_broken": 1.96
+  },
+  "p6_frt": {
+   "path": "outputs/e22fr/score/dev/r0_medium/p6_frt",
+   "fixed": 280,
+   "broken": 143,
+   "kept_wrong": 295,
+   "kept_right": 1516,
+   "words": 2234,
+   "ins_raw": 28,
+   "ins_run": 27,
+   "fix_rate": 48.7,
+   "break_rate": 8.62,
+   "fixed_per_broken": 1.96
+  }
+ }
+}

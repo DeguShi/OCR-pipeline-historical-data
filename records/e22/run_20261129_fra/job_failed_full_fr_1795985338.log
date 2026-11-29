@@ -1,0 +1,80 @@
+PART setup 0s
+2026-11-29 13:04:47,014 dev: 372 rows kept from 3 shard(s)
+2026-11-29 13:04:48,676 test: 1394 rows kept from 3 shard(s)
+2026-11-29 13:05:15,002 train: 27722 rows kept from 21 shard(s)
+2026-11-29 13:06:55,681 SPLIT dev {'lines': 372, 'documents': 3, 'pages': 17, 'words': 2163, 'lines_with_markup': 39}
+2026-11-29 13:06:55,682 SPLIT test {'lines': 1394, 'documents': 3, 'pages': 57, 'words': 8453, 'lines_with_markup': 64}
+2026-11-29 13:06:55,682 SPLIT train {'text_lines': 27722, 'text_words': 155072}
+PART data 130s (dictionaries: all)
+  data 	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:10.21
+  data 	Maximum resident set size (kbytes): 1317072
+2026-11-29 13:07:27,532 3252 books in 5 shard(s) of manu/project_gutenberg (0 conflicting duplicates)
+2026-11-29 13:07:27,567 FILL selected 400 (matched 2923): written 0, already cached 304, missing 96
+75647a1d4aa79af1c34718e9f15ed7ddbcae127c2c3c4397aa1965da8385839a  models/lexicon/fr_hist_gutenberg_w1.txt
+aebef9d905b660962daf65147306a927bf468d288ea5e9558763f338a5964516  models/lexicon/fr_hist_gutenberg_w1.ngrams.npz
+d023f54304d1004a6b058fcc9e57a1afd21df95d7abacdba62b5884c5dab80df  models/lexicon/fr_hist_gutenberg_catmus8.ngrams.npz
+PART dict 33s (dictionaries: all)
+  dict 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.14
+  dict 	Maximum resident set size (kbytes): 4767884
+CHOOSE r0_medium {'baseline': 8.26} -> baseline
+CHOOSE r1_st_c1m {'baseline': 26.26} -> baseline
+CHOOSE r3_mccatmus {'baseline': 1.61} -> baseline
+PART choose 1545s (dictionaries: all)
+  choose 	Elapsed (wall clock) time (h:mm:ss or m:ss): 25:45.62
+  choose 	Maximum resident set size (kbytes): 1262724
+PART export 6882s (dictionaries: all)
+  export 	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:54:41
+  export 	Maximum resident set size (kbytes): 1584096
+DECODED dev r0_medium p6_fr 1185s
+DECODED dev r0_medium p6_pt 1298s
+DECODED dev r1_st_c1m p6_pt 805s
+DECODED dev r0_medium p6_frt 1207s
+DECODED dev r1_st_c1m p6_fr 714s
+DECODED dev r1_st_c1m p6_frt 726s
+DECODED dev r3_mccatmus p6_pt 558s
+DECODED dev r3_mccatmus p6_fr 478s
+DECODED dev r3_mccatmus p6_frt 476s
+DECODED test r0_medium p6_fr 5056s
+DECODED test r0_medium p6_pt 5520s
+DECODED test r1_st_c1m p6_pt 3298s
+DECODED test r0_medium p6_frt 5032s
+DECODED test r1_st_c1m p6_fr 2735s
+DECODED test r1_st_c1m p6_frt 2724s
+DECODED test r3_mccatmus p6_pt 2398s
+DECODED test r3_mccatmus p6_fr 2090s
+DECODED test r3_mccatmus p6_frt 1711s
+PART decode 19260s (dictionaries: all)
+  decode 	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:21:00
+  decode 	Maximum resident set size (kbytes): 745612
+PART score FAILED
+    return {'wer_strict': strict.wer, 'cer_strict': strict.cer, 'wer_norm': norm.wer, 'cer_norm': norm.cer,
+                                                                            ^^^^^^^^
+  File "/content/e22/ocr_pipeline/metrics.py", line 43, in wer
+    return self.word_edits / self.ref_words
+           ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+ZeroDivisionError: division by zero
+Command exited with non-zero status 1
+	Command being timed: "bash tools/run_e22.sh score outputs/e22fr cpu"
+	User time (seconds): 2.72
+	System time (seconds): 0.46
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 25728
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 76482
+	Voluntary context switches: 104
+	Involuntary context switches: 136
+	Swaps: 0
+	File system inputs: 384
+	File system outputs: 1072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+JOB_FAILED

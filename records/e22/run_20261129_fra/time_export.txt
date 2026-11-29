@@ -1,0 +1,266 @@
+INFO ok models/10.5281_zenodo.21788410/medium.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 13:34:03,099 page 1: 25 lines
+2026-11-29 13:34:43,200 page 2: 25 lines
+2026-11-29 13:35:25,472 page 3: 25 lines
+2026-11-29 13:36:10,129 page 4: 25 lines
+2026-11-29 13:36:52,369 page 5: 25 lines
+2026-11-29 13:37:20,188 page 6: 16 lines
+2026-11-29 13:38:00,752 page 7: 25 lines
+2026-11-29 13:38:46,367 page 8: 25 lines
+2026-11-29 13:39:34,046 page 9: 25 lines
+2026-11-29 13:40:23,330 page 10: 25 lines
+2026-11-29 13:41:11,093 page 11: 25 lines
+2026-11-29 13:41:59,460 page 12: 25 lines
+2026-11-29 13:42:49,776 page 13: 25 lines
+2026-11-29 13:43:35,142 page 14: 25 lines
+2026-11-29 13:43:42,667 page 15: 3 lines
+2026-11-29 13:44:45,058 page 16: 25 lines
+2026-11-29 13:44:53,478 page 17: 3 lines
+2026-11-29 13:44:53,478 17 pages, 372 lines (0 empty) in 691s
+2026-11-29 13:45:51,217 page 1: 25 lines
+2026-11-29 13:46:28,627 page 2: 25 lines
+2026-11-29 13:47:23,384 page 3: 25 lines
+2026-11-29 13:48:11,647 page 4: 25 lines
+2026-11-29 13:48:58,317 page 5: 25 lines
+2026-11-29 13:49:40,870 page 6: 25 lines
+2026-11-29 13:50:36,153 page 7: 25 lines
+2026-11-29 13:51:31,706 page 8: 25 lines
+2026-11-29 13:52:14,102 page 9: 25 lines
+2026-11-29 13:52:57,219 page 10: 25 lines
+2026-11-29 13:53:46,437 page 11: 25 lines
+2026-11-29 13:54:38,559 page 12: 25 lines
+2026-11-29 13:54:58,529 page 13: 13 lines
+2026-11-29 13:55:42,363 page 14: 25 lines
+2026-11-29 13:56:31,418 page 15: 25 lines
+2026-11-29 13:57:19,033 page 16: 25 lines
+2026-11-29 13:58:11,659 page 17: 25 lines
+2026-11-29 13:59:01,587 page 18: 25 lines
+2026-11-29 13:59:49,349 page 19: 25 lines
+2026-11-29 14:00:39,551 page 20: 25 lines
+2026-11-29 14:01:27,499 page 21: 25 lines
+2026-11-29 14:02:19,373 page 22: 25 lines
+2026-11-29 14:02:31,996 page 23: 6 lines
+2026-11-29 14:02:51,038 page 24: 25 lines
+2026-11-29 14:03:11,084 page 25: 25 lines
+2026-11-29 14:03:26,849 page 26: 25 lines
+2026-11-29 14:03:35,334 page 27: 25 lines
+2026-11-29 14:04:04,530 page 28: 25 lines
+2026-11-29 14:04:14,623 page 29: 25 lines
+2026-11-29 14:04:35,204 page 30: 25 lines
+2026-11-29 14:04:43,157 page 31: 25 lines
+2026-11-29 14:04:51,734 page 32: 25 lines
+2026-11-29 14:05:09,509 page 33: 25 lines
+2026-11-29 14:05:49,089 page 34: 25 lines
+2026-11-29 14:07:05,351 page 35: 25 lines
+2026-11-29 14:08:22,521 page 36: 25 lines
+2026-11-29 14:09:41,794 page 37: 25 lines
+2026-11-29 14:10:37,128 page 38: 25 lines
+2026-11-29 14:11:24,079 page 39: 25 lines
+2026-11-29 14:12:08,735 page 40: 25 lines
+2026-11-29 14:12:49,233 page 41: 25 lines
+2026-11-29 14:14:01,071 page 42: 25 lines
+2026-11-29 14:15:39,013 page 43: 25 lines
+2026-11-29 14:17:12,834 page 44: 25 lines
+2026-11-29 14:19:14,666 page 45: 25 lines
+2026-11-29 14:21:13,151 page 46: 25 lines
+2026-11-29 14:22:13,559 page 47: 25 lines
+2026-11-29 14:22:26,816 page 48: 25 lines
+2026-11-29 14:22:42,300 page 49: 25 lines
+2026-11-29 14:22:49,678 page 50: 25 lines
+2026-11-29 14:22:57,163 page 51: 25 lines
+2026-11-29 14:23:05,769 page 52: 25 lines
+2026-11-29 14:23:26,198 page 53: 25 lines
+2026-11-29 14:23:48,682 page 54: 25 lines
+2026-11-29 14:24:04,598 page 55: 25 lines
+2026-11-29 14:24:23,420 page 56: 25 lines
+2026-11-29 14:24:44,378 page 57: 25 lines
+2026-11-29 14:24:44,381 57 pages, 1394 lines (0 empty) in 2379s
+INFO ok models/finetuned/st_c1m.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 14:25:41,220 page 1: 25 lines
+2026-11-29 14:26:23,639 page 2: 25 lines
+2026-11-29 14:27:09,538 page 3: 25 lines
+2026-11-29 14:27:56,845 page 4: 25 lines
+2026-11-29 14:28:40,894 page 5: 25 lines
+2026-11-29 14:29:10,115 page 6: 16 lines
+2026-11-29 14:29:52,076 page 7: 25 lines
+2026-11-29 14:30:41,676 page 8: 25 lines
+2026-11-29 14:31:25,231 page 9: 25 lines
+2026-11-29 14:32:11,713 page 10: 25 lines
+2026-11-29 14:32:59,100 page 11: 25 lines
+2026-11-29 14:33:46,094 page 12: 25 lines
+2026-11-29 14:34:35,287 page 13: 25 lines
+2026-11-29 14:35:19,994 page 14: 25 lines
+2026-11-29 14:35:26,775 page 15: 3 lines
+2026-11-29 14:36:27,410 page 16: 25 lines
+2026-11-29 14:36:35,882 page 17: 3 lines
+2026-11-29 14:36:35,883 17 pages, 372 lines (0 empty) in 697s
+2026-11-29 14:37:32,971 page 1: 25 lines
+2026-11-29 14:38:10,423 page 2: 25 lines
+2026-11-29 14:39:06,286 page 3: 25 lines
+2026-11-29 14:39:54,314 page 4: 25 lines
+2026-11-29 14:40:41,423 page 5: 25 lines
+2026-11-29 14:41:22,806 page 6: 25 lines
+2026-11-29 14:42:14,186 page 7: 25 lines
+2026-11-29 14:43:08,117 page 8: 25 lines
+2026-11-29 14:43:47,706 page 9: 25 lines
+2026-11-29 14:44:27,248 page 10: 25 lines
+2026-11-29 14:45:15,249 page 11: 25 lines
+2026-11-29 14:46:05,628 page 12: 25 lines
+2026-11-29 14:46:25,607 page 13: 13 lines
+2026-11-29 14:47:06,659 page 14: 25 lines
+2026-11-29 14:47:53,947 page 15: 25 lines
+2026-11-29 14:48:38,844 page 16: 25 lines
+2026-11-29 14:49:31,116 page 17: 25 lines
+2026-11-29 14:50:20,028 page 18: 25 lines
+2026-11-29 14:51:06,809 page 19: 25 lines
+2026-11-29 14:51:53,128 page 20: 25 lines
+2026-11-29 14:52:38,794 page 21: 25 lines
+2026-11-29 14:53:28,908 page 22: 25 lines
+2026-11-29 14:53:41,209 page 23: 6 lines
+2026-11-29 14:53:59,347 page 24: 25 lines
+2026-11-29 14:54:19,202 page 25: 25 lines
+2026-11-29 14:54:35,287 page 26: 25 lines
+2026-11-29 14:54:43,060 page 27: 25 lines
+2026-11-29 14:55:11,250 page 28: 25 lines
+2026-11-29 14:55:21,491 page 29: 25 lines
+2026-11-29 14:55:41,339 page 30: 25 lines
+2026-11-29 14:55:49,124 page 31: 25 lines
+2026-11-29 14:55:57,608 page 32: 25 lines
+2026-11-29 14:56:15,132 page 33: 25 lines
+2026-11-29 14:56:52,228 page 34: 25 lines
+2026-11-29 14:58:06,725 page 35: 25 lines
+2026-11-29 14:59:21,284 page 36: 25 lines
+2026-11-29 15:00:41,285 page 37: 25 lines
+2026-11-29 15:01:37,549 page 38: 25 lines
+2026-11-29 15:02:26,179 page 39: 25 lines
+2026-11-29 15:03:10,465 page 40: 25 lines
+2026-11-29 15:03:50,797 page 41: 25 lines
+2026-11-29 15:05:04,944 page 42: 25 lines
+2026-11-29 15:06:42,043 page 43: 25 lines
+2026-11-29 15:08:15,876 page 44: 25 lines
+2026-11-29 15:10:18,788 page 45: 25 lines
+2026-11-29 15:12:16,969 page 46: 25 lines
+2026-11-29 15:13:16,186 page 47: 25 lines
+2026-11-29 15:13:29,931 page 48: 25 lines
+2026-11-29 15:13:44,958 page 49: 25 lines
+2026-11-29 15:13:51,545 page 50: 25 lines
+2026-11-29 15:13:59,990 page 51: 25 lines
+2026-11-29 15:14:07,647 page 52: 25 lines
+2026-11-29 15:14:28,757 page 53: 25 lines
+2026-11-29 15:14:50,631 page 54: 25 lines
+2026-11-29 15:15:07,543 page 55: 25 lines
+2026-11-29 15:15:26,315 page 56: 25 lines
+2026-11-29 15:15:42,396 page 57: 25 lines
+2026-11-29 15:15:42,397 57 pages, 1394 lines (0 empty) in 2335s
+INFO ok models/10.5281_zenodo.13788177/mccatmus.mlmodel
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 15:15:55,226 /content/venv/lib/python3.12/site-packages/kraken/models/ctc.py:99: UserWarning: Using legacy polygon extractor, as the model was not trained with the new method. Please retrain your model to get speed improvement.
+  warnings.warn('Using legacy polygon extractor, as the model was '
+
+2026-11-29 15:16:04,675 page 1: 25 lines
+2026-11-29 15:16:12,597 page 2: 25 lines
+2026-11-29 15:16:22,183 page 3: 25 lines
+2026-11-29 15:16:32,713 page 4: 25 lines
+2026-11-29 15:16:41,333 page 5: 25 lines
+2026-11-29 15:16:48,141 page 6: 16 lines
+2026-11-29 15:16:57,913 page 7: 25 lines
+2026-11-29 15:17:07,743 page 8: 25 lines
+2026-11-29 15:17:18,458 page 9: 25 lines
+2026-11-29 15:17:30,004 page 10: 25 lines
+2026-11-29 15:17:41,845 page 11: 25 lines
+2026-11-29 15:17:52,145 page 12: 25 lines
+2026-11-29 15:18:03,621 page 13: 25 lines
+2026-11-29 15:18:14,592 page 14: 25 lines
+2026-11-29 15:18:15,939 page 15: 3 lines
+2026-11-29 15:18:30,595 page 16: 25 lines
+2026-11-29 15:18:32,222 page 17: 3 lines
+2026-11-29 15:18:32,222 17 pages, 372 lines (0 empty) in 157s
+2026-11-29 15:18:43,437 /content/venv/lib/python3.12/site-packages/kraken/models/ctc.py:99: UserWarning: Using legacy polygon extractor, as the model was not trained with the new method. Please retrain your model to get speed improvement.
+  warnings.warn('Using legacy polygon extractor, as the model was '
+
+2026-11-29 15:18:54,059 page 1: 25 lines
+2026-11-29 15:19:01,827 page 2: 25 lines
+2026-11-29 15:19:14,814 page 3: 25 lines
+2026-11-29 15:19:26,059 page 4: 25 lines
+2026-11-29 15:19:37,344 page 5: 25 lines
+2026-11-29 15:19:46,844 page 6: 25 lines
+2026-11-29 15:19:58,188 page 7: 25 lines
+2026-11-29 15:20:11,022 page 8: 25 lines
+2026-11-29 15:20:20,887 page 9: 25 lines
+2026-11-29 15:20:30,653 page 10: 25 lines
+2026-11-29 15:20:40,289 page 11: 25 lines
+2026-11-29 15:20:52,310 page 12: 25 lines
+2026-11-29 15:20:57,095 page 13: 13 lines
+2026-11-29 15:21:06,725 page 14: 25 lines
+2026-11-29 15:21:18,238 page 15: 25 lines
+2026-11-29 15:21:29,722 page 16: 25 lines
+2026-11-29 15:21:42,013 page 17: 25 lines
+2026-11-29 15:21:51,589 page 18: 25 lines
+2026-11-29 15:22:02,661 page 19: 25 lines
+2026-11-29 15:22:13,736 page 20: 25 lines
+2026-11-29 15:22:24,484 page 21: 25 lines
+2026-11-29 15:22:35,268 page 22: 25 lines
+2026-11-29 15:22:38,873 page 23: 6 lines
+2026-11-29 15:22:42,403 page 24: 25 lines
+2026-11-29 15:22:46,684 page 25: 25 lines
+2026-11-29 15:22:50,638 page 26: 25 lines
+2026-11-29 15:22:52,550 page 27: 25 lines
+2026-11-29 15:22:58,361 page 28: 25 lines
+2026-11-29 15:23:00,298 page 29: 25 lines
+2026-11-29 15:23:05,629 page 30: 25 lines
+2026-11-29 15:23:07,144 page 31: 25 lines
+2026-11-29 15:23:08,971 page 32: 25 lines
+2026-11-29 15:23:12,353 page 33: 25 lines
+2026-11-29 15:23:22,337 page 34: 25 lines
+2026-11-29 15:23:41,269 page 35: 25 lines
+2026-11-29 15:24:00,800 page 36: 25 lines
+2026-11-29 15:24:21,205 page 37: 25 lines
+2026-11-29 15:24:34,930 page 38: 25 lines
+2026-11-29 15:24:46,739 page 39: 25 lines
+2026-11-29 15:24:56,073 page 40: 25 lines
+2026-11-29 15:25:05,429 page 41: 25 lines
+2026-11-29 15:25:22,228 page 42: 25 lines
+2026-11-29 15:25:46,207 page 43: 25 lines
+2026-11-29 15:26:08,900 page 44: 25 lines
+2026-11-29 15:26:37,061 page 45: 25 lines
+2026-11-29 15:27:06,366 page 46: 25 lines
+2026-11-29 15:27:20,444 page 47: 25 lines
+2026-11-29 15:27:23,215 page 48: 25 lines
+2026-11-29 15:27:26,364 page 49: 25 lines
+2026-11-29 15:27:27,874 page 50: 25 lines
+2026-11-29 15:27:29,250 page 51: 25 lines
+2026-11-29 15:27:30,824 page 52: 25 lines
+2026-11-29 15:27:36,641 page 53: 25 lines
+2026-11-29 15:27:41,156 page 54: 25 lines
+2026-11-29 15:27:44,483 page 55: 25 lines
+2026-11-29 15:27:49,948 page 56: 25 lines
+2026-11-29 15:27:53,294 page 57: 25 lines
+2026-11-29 15:27:53,294 57 pages, 1394 lines (0 empty) in 550s
+	Command being timed: "bash tools/run_e22.sh export outputs/e22fr cpu"
+	User time (seconds): 6687.44
+	System time (seconds): 115.58
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:54:41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1584096
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 83
+	Minor (reclaiming a frame) page faults: 33201622
+	Voluntary context switches: 4542
+	Involuntary context switches: 608366
+	Swaps: 0
+	File system inputs: 517064
+	File system outputs: 67176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

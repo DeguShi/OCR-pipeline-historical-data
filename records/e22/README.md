@@ -378,3 +378,65 @@ Record: `smoke_20261129_fr/`.
   the new code are compared to the ones written before the failure.
 - `..` lines inside other pages stay in, as on dev. Their hypothesis text counts as insertions against an empty
   normalized reference.
+
+## Results, French (CATMuS French 1800s handwriting; P0, P6-pt, P6-fr, P6-frt), 2026-11-29
+
+Run on the free CPU session `e22cpu` (2 vCPU). Job "full_fr data dict choose export decode score pairs".
+Record: `run_20261129_fra/` (posteriors left out: 32 MB, regenerable).
+- Code: data through decode ran at 0329344 (`git_sha.txt`, `sha_tools.txt`). Score and pairs ran at 1b8783d, after
+  the empty-page fix above. `git_sha_relaunch.txt` and `sha_tools_relaunch.txt` were rebuilt from git: the VM's
+  own copies were rewritten at the relaunch, but the pull tool skipped them because their sizes were unchanged
+  (it now also compares md5). The hashes of `run_e22.sh` and `score_lines.py` were checked on the VM before the
+  relaunch, and they equal the rebuilt ones.
+- Cost about 7.75 h of the VM: data 130 s, dictionaries 33 s, choose 1,545 s, export 6,882 s, decode 19,260 s,
+  score 8 s, pairs 28 s. Peak RSS 4.8 GB (dictionaries).
+- Dev was re-scored at 1b8783d: all 24 score files are byte-identical to the ones written before the fix.
+- Test is scored on 53 of its 57 pseudo-pages (1,294 of 1,394 lines; pages 27, 50, 51 and 52 excluded, note
+  above). The report's split header still counts all lines.
+
+Test is the primary French condition: McCATMuS did not train on it and R0 does not list it. Dev is a seen
+condition. Normalized WER / CER (%), references as given; the visible references are in `report/report.md`.
+
+| split | recognizer | P0 | P6-pt | P6-fr | P6-frt |
+|---|---|---|---|---|---|
+| test | R0 medium | 37.68 / 10.85 | 49.67 / 18.27 | 29.17 / 10.20 | 29.12 / 10.21 |
+| test | R1 st_c1m | 69.92 / 26.28 | 67.61 / 29.59 | 48.57 / 21.18 | 48.59 / 21.22 |
+| test | R3 McCATMuS | 51.07 / 17.34 | 55.89 / 23.18 | 39.22 / 16.14 | 39.17 / 16.14 |
+| dev | R0 medium | 26.99 / 8.26 | 42.35 / 15.12 | 20.81 / 7.24 | 20.81 / 7.21 |
+| dev | R1 st_c1m | 65.35 / 26.26 | 64.91 / 29.03 | 43.69 / 20.59 | 43.73 / 20.65 |
+| dev | R3 McCATMuS | 5.95 / 1.61 | 29.86 / 9.11 | 13.34 / 3.63 | 13.16 / 3.55 |
+
+Planned contrasts (ΔWER, word-block bootstrap CI95):
+
+| split | recognizer | P6-fr − P0 | P6-fr − P6-pt | P6-frt − P6-fr | P6-pt − P0 |
+|---|---|---|---|---|---|
+| test | R0 | −8.51 [−9.67, −7.35] | −20.51 [−21.60, −19.40] | −0.05 [−0.14, 0.04] | +12.00 [10.81, 13.16] |
+| test | R1 | −21.36 [−22.48, −20.18] | −19.05 [−20.08, −18.01] | +0.02 [−0.08, 0.13] | −2.31 [−3.23, −1.37] |
+| test | R3 | −11.86 [−12.95, −10.77] | −16.67 [−17.68, −15.65] | −0.05 [−0.17, 0.08] | +4.81 [3.80, 5.79] |
+| dev | R0 | −6.18 [−8.34, −4.11] | −21.53 [−23.73, −19.30] | +0.00 [−0.18, 0.18] | +15.35 [13.12, 17.54] |
+| dev | R1 | −21.67 [−23.96, −19.44] | −21.22 [−23.31, −19.13] | +0.04 [−0.14, 0.23] | −0.45 [−2.29, 1.40] |
+| dev | R3 | +7.39 [5.73, 9.06] | −16.52 [−18.52, −14.58] | −0.18 [−0.36, −0.04] | +23.90 [21.84, 26.00] |
+
+Between recognizers, R1 − R0 at P6-fr on test: +19.40 [18.00, 20.81].
+
+Reading, as written before the run:
+- On test the swap **helps all three recognizers**: both planned contrasts have CI95 below zero for R0, R1 and R3.
+  This is the first condition where R0 gains. Its P0 WER here is 37.68, against 27.56 on Spanish CATMuS.
+- "Usable first pass" (best recognizer with the French dictionary at test CER ≤ 10%) is **not reached**: R0·P6-fr
+  is at 10.20% and R0·P6-frt at 10.21%, against 10.85% at P0 (point estimates; CER was not tested).
+- Adding the CATMuS French train text to the LM (frt) is not distinguishable from fr on test, for any recognizer.
+- The Portuguese dictionary costs R0 (+12.00) and R3 (+4.81) on test. For R1 it is 2.31 WER points better than P0,
+  CI below zero. R1's P0 is the weakest reading here (69.92% WER).
+- Dev, the seen condition: R3 reads it almost perfectly at P0 (5.95 / 1.61). There, P6-fr makes R3 worse by +7.39
+  [5.73, 9.06].
+
+Description (reference words P6 fixes / breaks against the recognizer's own P0, test):
+- R0·P6-fr fixes 1,274 and breaks 545; with P6-pt it fixes 625 and breaks 1,660.
+- R1·P6-fr fixes 2,015 and breaks 148.
+- R3·P6-fr fixes 1,436 and breaks 406.
+- Lexicon coverage of the visible reference tokens on test: fr 93.80%, pt 80.96%.
+
+Across the Portuguese book, Spanish CATMuS and French, P6 with a dictionary in the right language gains where P0 errs
+most and costs where P0 is already very good. R3 on French dev, at 5.95% WER, is the clearest loss, and R0 on French
+test, at 37.68%, gains. This is an association across conditions that differ in more than P0's error rate (hand,
+language, whether the recognizer has seen the document), not a tested dependence.

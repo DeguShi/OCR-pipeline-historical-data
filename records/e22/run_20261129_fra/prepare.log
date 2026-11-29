@@ -1,0 +1,6 @@
+2026-11-29 13:04:47,014 dev: 372 rows kept from 3 shard(s)
+2026-11-29 13:04:48,676 test: 1394 rows kept from 3 shard(s)
+2026-11-29 13:05:15,002 train: 27722 rows kept from 21 shard(s)
+2026-11-29 13:06:55,681 SPLIT dev {'lines': 372, 'documents': 3, 'pages': 17, 'words': 2163, 'lines_with_markup': 39}
+2026-11-29 13:06:55,682 SPLIT test {'lines': 1394, 'documents': 3, 'pages': 57, 'words': 8453, 'lines_with_markup': 64}
+2026-11-29 13:06:55,682 SPLIT train {'text_lines': 27722, 'text_words': 155072}

@@ -1,0 +1,19 @@
+{
+  "wer_a": 39.169969689904406,
+  "wer_b": 39.216600606201915,
+  "dwer": -0.046630916297505244,
+  "ci95": [
+    -0.17,
+    0.08
+  ],
+  "p_signflip": 0.5731426857314269,
+  "blocks": 885,
+  "pages_won_tied_lost": [
+    8,
+    39,
+    6
+  ],
+  "a": "outputs/e22fr/score/test/r3_mccatmus/p6_frt",
+  "b": "outputs/e22fr/score/test/r3_mccatmus/p6_fr",
+  "block": 10
+}

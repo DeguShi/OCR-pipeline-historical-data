@@ -1,0 +1,71 @@
+WER norm 26.99% | CER norm 8.26% -> outputs/e22fr/score/dev/r0_medium/p0
+WER norm 42.35% | CER norm 15.12% -> outputs/e22fr/score/dev/r0_medium/p6_pt
+WER norm 20.81% | CER norm 7.24% -> outputs/e22fr/score/dev/r0_medium/p6_fr
+WER norm 20.81% | CER norm 7.21% -> outputs/e22fr/score/dev/r0_medium/p6_frt
+WER norm 27.13% | CER norm 8.26% -> outputs/e22fr/score_visible/dev/r0_medium/p0
+WER norm 42.59% | CER norm 15.12% -> outputs/e22fr/score_visible/dev/r0_medium/p6_pt
+WER norm 20.98% | CER norm 7.24% -> outputs/e22fr/score_visible/dev/r0_medium/p6_fr
+WER norm 20.98% | CER norm 7.21% -> outputs/e22fr/score_visible/dev/r0_medium/p6_frt
+WER norm 65.35% | CER norm 26.26% -> outputs/e22fr/score/dev/r1_st_c1m/p0
+WER norm 64.91% | CER norm 29.03% -> outputs/e22fr/score/dev/r1_st_c1m/p6_pt
+WER norm 43.69% | CER norm 20.59% -> outputs/e22fr/score/dev/r1_st_c1m/p6_fr
+WER norm 43.73% | CER norm 20.65% -> outputs/e22fr/score/dev/r1_st_c1m/p6_frt
+WER norm 65.54% | CER norm 26.27% -> outputs/e22fr/score_visible/dev/r1_st_c1m/p0
+WER norm 65.09% | CER norm 29.06% -> outputs/e22fr/score_visible/dev/r1_st_c1m/p6_pt
+WER norm 43.85% | CER norm 20.59% -> outputs/e22fr/score_visible/dev/r1_st_c1m/p6_fr
+WER norm 43.89% | CER norm 20.65% -> outputs/e22fr/score_visible/dev/r1_st_c1m/p6_frt
+WER norm 5.95% | CER norm 1.61% -> outputs/e22fr/score/dev/r3_mccatmus/p0
+WER norm 29.86% | CER norm 9.11% -> outputs/e22fr/score/dev/r3_mccatmus/p6_pt
+WER norm 13.34% | CER norm 3.63% -> outputs/e22fr/score/dev/r3_mccatmus/p6_fr
+WER norm 13.16% | CER norm 3.55% -> outputs/e22fr/score/dev/r3_mccatmus/p6_frt
+WER norm 6.47% | CER norm 1.66% -> outputs/e22fr/score_visible/dev/r3_mccatmus/p0
+WER norm 30.50% | CER norm 9.17% -> outputs/e22fr/score_visible/dev/r3_mccatmus/p6_pt
+WER norm 13.88% | CER norm 3.69% -> outputs/e22fr/score_visible/dev/r3_mccatmus/p6_fr
+WER norm 13.75% | CER norm 3.60% -> outputs/e22fr/score_visible/dev/r3_mccatmus/p6_frt
+WER norm 37.68% | CER norm 10.85% -> outputs/e22fr/score/test/r0_medium/p0
+WER norm 49.67% | CER norm 18.27% -> outputs/e22fr/score/test/r0_medium/p6_pt
+WER norm 29.17% | CER norm 10.20% -> outputs/e22fr/score/test/r0_medium/p6_fr
+WER norm 29.12% | CER norm 10.21% -> outputs/e22fr/score/test/r0_medium/p6_frt
+WER norm 37.71% | CER norm 10.83% -> outputs/e22fr/score_visible/test/r0_medium/p0
+WER norm 49.82% | CER norm 18.25% -> outputs/e22fr/score_visible/test/r0_medium/p6_pt
+WER norm 29.22% | CER norm 10.18% -> outputs/e22fr/score_visible/test/r0_medium/p6_fr
+WER norm 29.17% | CER norm 10.19% -> outputs/e22fr/score_visible/test/r0_medium/p6_frt
+WER norm 69.92% | CER norm 26.28% -> outputs/e22fr/score/test/r1_st_c1m/p0
+WER norm 67.61% | CER norm 29.59% -> outputs/e22fr/score/test/r1_st_c1m/p6_pt
+WER norm 48.57% | CER norm 21.18% -> outputs/e22fr/score/test/r1_st_c1m/p6_fr
+WER norm 48.59% | CER norm 21.22% -> outputs/e22fr/score/test/r1_st_c1m/p6_frt
+WER norm 70.37% | CER norm 26.32% -> outputs/e22fr/score_visible/test/r1_st_c1m/p0
+WER norm 68.02% | CER norm 29.63% -> outputs/e22fr/score_visible/test/r1_st_c1m/p6_pt
+WER norm 48.92% | CER norm 21.21% -> outputs/e22fr/score_visible/test/r1_st_c1m/p6_fr
+WER norm 48.94% | CER norm 21.25% -> outputs/e22fr/score_visible/test/r1_st_c1m/p6_frt
+WER norm 51.07% | CER norm 17.34% -> outputs/e22fr/score/test/r3_mccatmus/p0
+WER norm 55.89% | CER norm 23.18% -> outputs/e22fr/score/test/r3_mccatmus/p6_pt
+WER norm 39.22% | CER norm 16.14% -> outputs/e22fr/score/test/r3_mccatmus/p6_fr
+WER norm 39.17% | CER norm 16.14% -> outputs/e22fr/score/test/r3_mccatmus/p6_frt
+WER norm 51.29% | CER norm 17.35% -> outputs/e22fr/score_visible/test/r3_mccatmus/p0
+WER norm 56.08% | CER norm 23.18% -> outputs/e22fr/score_visible/test/r3_mccatmus/p6_pt
+WER norm 39.37% | CER norm 16.13% -> outputs/e22fr/score_visible/test/r3_mccatmus/p6_fr
+WER norm 39.33% | CER norm 16.13% -> outputs/e22fr/score_visible/test/r3_mccatmus/p6_frt
+	Command being timed: "bash tools/run_e22.sh score outputs/e22fr cpu"
+	User time (seconds): 6.81
+	System time (seconds): 0.97
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 26092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 155797
+	Voluntary context switches: 172
+	Involuntary context switches: 1344
+	Swaps: 0
+	File system inputs: 680
+	File system outputs: 4528
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
