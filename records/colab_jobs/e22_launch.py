@@ -42,6 +42,8 @@ esac
 # optional stage: /content/e22_stage.txt = "NAME DICTS..." restricts the dictionaries; done markers carry NAME
 STAGE=; if [ -s /content/e22_stage.txt ]; then read -r STAGE DICTS_STAGE < /content/e22_stage.txt; export E22_DICTS="$DICTS_STAGE"; fi
 MARK=${STAGE:+_$STAGE}
+# optional /content/e22_env.sh: plain `export NAME=value` lines (e.g. E22_DUMP_REVISION), copied into the output dir
+if [ -f /content/e22_env.sh ]; then . /content/e22_env.sh; cp /content/e22_env.sh $O/env$MARK.sh; fi
 mkdir -p $O; echo SHA_HERE > $O/git_sha.txt
 sha256sum tools/run_e22.sh tools/e22_prepare_catmus.py tools/export_line_posteriors.py tools/e22_report.py \
   tools/build_period_lexicon.py tools/postcorr_from_posteriors.py tools/score_lines.py tools/block_bootstrap.py \
