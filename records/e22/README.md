@@ -102,3 +102,11 @@ the reading rests on R0 and R1.
   Spanish's, and trigram counting must fit a free VM); the number matched and drawn is recorded.
 - Contrasts and reading as for Spanish (P6-fr − P0, P6-fr − P6-pt, P6-frt − P6-fr per recognizer; R1 vs R0 at P6-frt).
 - Run after the Spanish full run, on the same free VM type; cost ~1–2 h.
+
+## Note, 2026-11-29 (before any decoding): Gutenberg outage, stages, one added contrast
+- www.gutenberg.org is down for maintenance, and its PGLAF mirror serves about 6–20 KB/s. The dictionaries are built
+  from the mirror's files (`--mirror`; the catalog and every book are hashed in the manifests) once they are
+  downloaded. In the meantime the runs go in stages: stage `pt` (data, input-format choice, export, P0 and P6-pt),
+  then stage `es` (dictionaries, P6-es/est, scoring, pairs). The stages change only the order, not the protocol.
+- Added as descriptive (no reading rests on it): P6-pt − P0 per recognizer, i.e. whether the Portuguese dictionary
+  harms or helps on Spanish.

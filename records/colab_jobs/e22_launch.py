@@ -1,8 +1,10 @@
 """E22 Colab launcher, run on the VM with `colab exec -s e22 -f records/colab_jobs/e22_launch.py`. Before it, upload
 /content/code.tgz (`git archive HEAD`), /content/e22_sha.txt and /content/e22_job.txt holding "MODE PART..." (MODE
 smoke | full; PARTs of tools/run_e22.sh, run in the given order). A part whose OUT/done_PART exists is skipped, so a
-relaunch resumes at the next part. Idempotent: never relaunches a running job. Smoke = every recognizer and
-dictionary on pseudo-page 1 of dev and of train (the dictionaries it builds are reused by the full run)."""
+relaunch resumes at the next part. Idempotent: never relaunches a running job. MODE smoke / full (Spanish) or
+smoke_fr / full_fr (French). Smoke = every recognizer and dictionary on pseudo-page 1 of dev (and of train for
+Spanish); the dictionaries it builds are reused by the full run. An optional /content/e22_stage.txt ("NAME DICTS...")
+restricts the dictionaries, e.g. "pt pt" while the Spanish one cannot be built yet; markers become done_PART_NAME."""
 import subprocess
 import tarfile
 from pathlib import Path
@@ -31,22 +33,26 @@ echo "PART setup ${SECONDS}s"
 export PY=/content/venv/bin/python
 DEV=cpu; nvidia-smi >/dev/null 2>&1 && DEV=cuda:0
 N=$(nproc); export E22_JOBS=$(( N > 1 ? N : 1 ))
-if [ MODE_HERE = smoke ]; then
-  O=outputs/e22_smoke; export E22_SPLITS="dev train" E22_PAGES=1
-else
-  O=outputs/e22
-fi
+case MODE_HERE in
+  smoke) O=outputs/e22_smoke; export E22_SPLITS="dev train" E22_PAGES=1 ;;
+  full) O=outputs/e22 ;;
+  smoke_fr) O=outputs/e22fr_smoke; export E22_LANG=fr E22_SPLITS=dev E22_PAGES=1 ;;
+  full_fr) O=outputs/e22fr; export E22_LANG=fr ;;
+esac
+# optional stage: /content/e22_stage.txt = "NAME DICTS..." restricts the dictionaries; done markers carry NAME
+STAGE=; if [ -s /content/e22_stage.txt ]; then read -r STAGE DICTS_STAGE < /content/e22_stage.txt; export E22_DICTS="$DICTS_STAGE"; fi
+MARK=${STAGE:+_$STAGE}
 mkdir -p $O; echo SHA_HERE > $O/git_sha.txt
 sha256sum tools/run_e22.sh tools/e22_prepare_catmus.py tools/export_line_posteriors.py tools/e22_report.py \
   tools/build_period_lexicon.py tools/postcorr_from_posteriors.py tools/score_lines.py tools/block_bootstrap.py \
   configs/e22/*.json > $O/sha_tools.txt
 (echo "device $DEV jobs $E22_JOBS"; uv pip freeze -p /content/venv/bin/python; nvidia-smi; nproc; free -g; hostname) > $O/machine.txt 2>&1 || true
 for part in PARTS_HERE; do
-  [ -f $O/done_$part ] && { echo "SKIP $part (done)"; continue; }
-  SECONDS=0; /usr/bin/time -v bash tools/run_e22.sh $part $O $DEV 2> $O/time_$part.txt || { echo "PART $part FAILED"; tail -30 $O/time_$part.txt; exit 1; }
-  echo "PART $part ${SECONDS}s"
-  grep -E 'Elapsed|Maximum resident' $O/time_$part.txt | sed "s/^/  $part /"
-  touch $O/done_$part
+  [ -f $O/done_$part$MARK ] && { echo "SKIP $part$MARK (done)"; continue; }
+  SECONDS=0; /usr/bin/time -v bash tools/run_e22.sh $part $O $DEV 2> $O/time_$part$MARK.txt || { echo "PART $part$MARK FAILED"; tail -30 $O/time_$part$MARK.txt; exit 1; }
+  echo "PART $part$MARK ${SECONDS}s (dictionaries: ${E22_DICTS:-all})"
+  grep -E 'Elapsed|Maximum resident' $O/time_$part$MARK.txt | sed "s/^/  $part /"
+  touch $O/done_$part$MARK
 done
 '''.replace('MODE_HERE', MODE).replace('PARTS_HERE', ' '.join(PARTS)).replace('SHA_HERE', SHA)
 open(f'/content/e22_{MODE}.sh', 'w').write(JOB)

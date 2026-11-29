@@ -11,40 +11,49 @@
 #   PART decode  P0 and P6 for every dictionary (E22_JOBS parallel processes, one thread each)
 #   PART score   score every decode against the split's references (no text rules: they are off in configs/e22)
 #   PART pairs   word-block bootstrap of the planned contrasts, then tools/e22_report.py
-# Smoke: E22_SMOKE=1 runs R0 only, one dev pseudo-page, P0 and P6-pt.
+# E22_LANG=es (default: Spanish, gen_split dev/test/train) or fr (French 1800s handwriting, Hub dev/test documents;
+# README amendment 2). Dictionaries: pt, $L and ${L}t (E22_DICTS restricts them, e.g. to "pt" before the Spanish or
+# French dictionary exists). A smoke run sets E22_SPLITS and E22_PAGES=1 (records/colab_jobs/e22_launch.py).
 set -euo pipefail
 PART=$1; OUT=$2; DEV=${3:-cpu}
 PY=${PY:-python}
-D=${E22_DATA:-data_e22/catmus_spa}
+L=${E22_LANG:-es}
+case $L in
+  es) DEF_D=data_e22/catmus_spa; DEF_SPLITS="dev test train"; PREP=(); CAP=() ;;
+  fr) DEF_D=data_e22/catmus_fra; DEF_SPLITS="dev test"; CAP=(--max-books 400 --sample-seed 0)
+      PREP=(--language fra --century 18 --writing handwritten --split-col '' --splits dev test --text-split train) ;;
+  *) echo "unknown E22_LANG $L"; exit 1 ;;
+esac
+D=${E22_DATA:-$DEF_D}
 RECS=${E22_RECS:-r0_medium r1_st_c1m r3_mccatmus}
-DICTS=${E22_DICTS:-pt es est}
-SPLITS=${E22_SPLITS:-dev test train}
+DICTS=${E22_DICTS:-pt $L ${L}t}
+SPLITS=${E22_SPLITS:-$DEF_SPLITS}
 JOBS=${E22_JOBS:-2}
 PAGES=${E22_PAGES:-all}
 mkdir -p "$OUT"
 line_type() { $PY -c "import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])" "$OUT/line_type.json" "$1"; }
-# the train split is evaluated without R3 (possibly trained on it) and without est (its LM holds that text)
-runs_on() { [ "$1" != train ] || { [ "$2" != r3_mccatmus ] && [ "$2" != est ]; }; }
+# the Spanish train split is evaluated without R3 (possibly trained on it) and without est (its LM holds that text)
+runs_on() { [ "$1" != train ] || { [ "$2" != r3_mccatmus ] && [ "$2" != "${L}t" ]; }; }
 
 case $PART in
 data)
-  $PY tools/e22_prepare_catmus.py --out "$D" ${E22_PREP_ARGS:-} 2>&1 | tee "$OUT/prepare.log" | tail -8
+  $PY tools/e22_prepare_catmus.py --out "$D" "${PREP[@]}" ${E22_PREP_ARGS:-} 2>&1 | tee "$OUT/prepare.log" | tail -8
   cp "$D/manifest.json" "$OUT/data_manifest.json"
   ;;
 dict)
   # built once per VM (a smoke run builds them; the full run reuses them, the sha256 below shows they are the same)
   # www.gutenberg.org was down for maintenance on 2026-11-29; gutenberg.pglaf.org serves the same /cache/epub files
-  common=(--language es --born-min 1790 --born-max 1875 --alive-after 1850 --sources models/lexicon/sources/gutenberg_es
-          --mirror "${E22_MIRROR:-https://gutenberg.pglaf.org}")
-  [ -f models/lexicon/es_hist_gutenberg_w1.ngrams.npz ] || \
-    $PY tools/build_period_lexicon.py "${common[@]}" --out models/lexicon/es_hist_gutenberg_w1.txt 2>&1 \
-      | tee "$OUT/dict_es.log" | tail -3
-  [ -f models/lexicon/es_hist_gutenberg_catmus8.ngrams.npz ] || \
+  # a pre-filled download cache (catalog + pg<id>.txt fetched elsewhere, E22_SOURCES) is used as is
+  M=models/lexicon/${L}_hist_gutenberg
+  common=(--language $L --born-min 1790 --born-max 1875 --alive-after 1850 "${CAP[@]}"
+          --sources "${E22_SOURCES:-models/lexicon/sources/gutenberg_$L}" --mirror "${E22_MIRROR:-https://gutenberg.pglaf.org}")
+  [ -f ${M}_w1.ngrams.npz ] || \
+    $PY tools/build_period_lexicon.py "${common[@]}" --out ${M}_w1.txt 2>&1 | tee "$OUT/dict_$L.log" | tail -3
+  [ -f ${M}_catmus8.ngrams.npz ] || \
     $PY tools/build_period_lexicon.py "${common[@]}" --book-texts "$D/train_text" --book-weight 8 \
-      --out models/lexicon/es_hist_gutenberg_catmus8.txt 2>&1 | tee "$OUT/dict_est.log" | tail -3
-  cp models/lexicon/es_hist_gutenberg_w1.manifest.json models/lexicon/es_hist_gutenberg_catmus8.manifest.json "$OUT/"
-  sha256sum models/lexicon/es_hist_gutenberg_w1.txt models/lexicon/es_hist_gutenberg_w1.ngrams.npz \
-      models/lexicon/es_hist_gutenberg_catmus8.ngrams.npz | tee "$OUT/dict.sha256"
+      --out ${M}_catmus8.txt 2>&1 | tee "$OUT/dict_${L}t.log" | tail -3
+  cp ${M}_w1.manifest.json ${M}_catmus8.manifest.json "$OUT/"
+  sha256sum ${M}_w1.txt ${M}_w1.ngrams.npz ${M}_catmus8.ngrams.npz | tee "$OUT/dict.sha256"
   ;;
 choose)
   for r in $RECS; do
@@ -120,9 +129,10 @@ pairs)
     pages=$($PY -c "import json,sys; print(','.join(sorted(json.load(open(sys.argv[1])), key=int)))" "$D/$s/pages.json")
     {
       for r in $RECS; do
-        echo "$r/p6_es $r/p0"; echo "$r/p6_es $r/p6_pt"; echo "$r/p6_est $r/p6_es"; echo "$r/p6_est $r/p0"
+        echo "$r/p6_$L $r/p0"; echo "$r/p6_$L $r/p6_pt"; echo "$r/p6_${L}t $r/p6_$L"; echo "$r/p6_${L}t $r/p0"
+        echo "$r/p6_pt $r/p0"
       done
-      echo "r1_st_c1m/p6_est r0_medium/p6_est"; echo "r1_st_c1m/p6_es r0_medium/p6_es"
+      echo "r1_st_c1m/p6_${L}t r0_medium/p6_${L}t"; echo "r1_st_c1m/p6_$L r0_medium/p6_$L"
     } | while read -r a b; do
       [ -f "$OUT/score/$s/$a/result.json" ] && [ -f "$OUT/score/$s/$b/result.json" ] || continue
       name="${a//\//.}__${b//\//.}"

@@ -1,9 +1,11 @@
 """E22: the Spanish handwritten lines of CATMuS Modern (Hugging Face `CATMuS/modern`, CC BY 4.0) as line images,
 references and pseudo-pages that the existing tools read (records/e22/README.md, amendment of 2026-11-29).
 
-All Spanish lines sit in the Hub's `train` split (one document); the `gen_split` column (train/dev/test, 90/5/5 within
-each manuscript) gives E22's splits. Only shards whose file name says L<language> are downloaded
-(data/<split>/L<lang>.C<NN>.T<type>.<document>.H<hash>.Part<n>.parquet), and only rows passing every --filter are kept.
+Spanish: all lines sit in the Hub's `train` split (one document); the `gen_split` column (train/dev/test, 90/5/5
+within each manuscript) gives E22's splits (the default). French (--split-col ''): each split is the Hub folder of the
+same name, so dev and test are documents absent from train. Only shards whose file name matches L<language> (and
+C<century>, T<writing> if given) are downloaded (data/<split>/L<lang>.C<NN>.T<type>.<document>.H<hash>.Part<n>.parquet),
+and only rows passing every --filter are kept.
 
 For every split in --splits it writes:
   <out>/<split>/lines/<id>.png             the line image as stored
@@ -40,14 +42,16 @@ _SHARD = re.compile(r'^data/(?P<split>[^/]+)/L<(?P<lang>[^>]*)>\.C<(?P<century>[
 _MARKUP = str.maketrans('', '', '^~[]⟦⟧')
 
 
-def shards(repo: str, revision: str, hub_split: str, language: str) -> list[tuple[str, str]]:
-    """(file, document) of every shard of `hub_split` whose file name says L<language>."""
-    files = HfApi().list_repo_files(repo, repo_type='dataset', revision=revision)
+def shards(args: argparse.Namespace, hub_split: str) -> list[tuple[str, str]]:
+    """(file, document) of every shard of `hub_split` whose file name says L<language> (and C<century>, T<writing>
+    when those are given)."""
+    files = HfApi().list_repo_files(args.repo, repo_type='dataset', revision=args.revision)
     chosen = [(name, m['doc']) for name, m in ((f, _SHARD.match(f)) for f in sorted(files))
-              if m and m['split'] == hub_split and m['lang'] == language]
+              if m and m['split'] == hub_split and m['lang'] == args.language
+              and args.century in ('', m['century']) and args.writing in ('', m['type'])]
     if not chosen:
-        seen = sorted({(m['split'], m['lang']) for m in map(_SHARD.match, files) if m})
-        raise SystemExit(f'no shard L<{language}> in {hub_split} of {repo}@{revision}; (split, language) seen: {seen}')
+        raise SystemExit(f'no shard L<{args.language}> C<{args.century or "*"}> T<{args.writing or "*"}> in '
+                         f'{hub_split} of {args.repo}@{args.revision}')
     return chosen
 
 
@@ -76,21 +80,21 @@ def image_bytes(cell: object) -> bytes:
     raise SystemExit(f'unexpected image cell type {type(cell)}')
 
 
-def read_rows(args: argparse.Namespace) -> tuple[list[dict], list[dict]]:
+def read_rows(args: argparse.Namespace, hub_split: str, with_images: bool = True) -> tuple[list[dict], list[dict]]:
     rows, files = [], []
-    for name, doc in shards(args.repo, args.revision, args.hub_split, args.language):
+    for name, doc in shards(args, hub_split):
         path = Path(hf_hub_download(args.repo, name, repo_type='dataset', revision=args.revision))
         files.append({'file': name, 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
         schema = pq.read_schema(path)
-        needed = {args.text_col, args.split_col, *(c for c, _ in args.filters)}
+        needed = {args.text_col, *([args.split_col] if args.split_col else []), *(c for c, _ in args.filters)}
         if needed - set(schema.names):
             raise SystemExit(f'columns {sorted(needed - set(schema.names))} missing in {name}: {schema.names}')
-        image = image_column(schema, args.image_col)
+        image = image_column(schema, args.image_col) if with_images else None
         columns = [c for c in schema.names if c in needed | {image, *args.meta_cols}]
         for row in filtered(pq.read_table(path, columns=columns), args.filters).to_pylist():
-            row['_image'], row['_document'] = row.pop(image), doc
+            row['_image'], row['_document'] = row.pop(image) if image else None, doc
             rows.append(row)
-    logger.info('%d rows kept from %d shard(s)', len(rows), len(files))
+    logger.info('%s: %d rows kept from %d shard(s)', hub_split, len(rows), len(files))
     return rows, files
 
 
@@ -169,9 +173,12 @@ def arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--repo', default='CATMuS/modern')
     parser.add_argument('--revision', default='a23ea5136db7512c1d9ef08698aac8335c3e3be0')
-    parser.add_argument('--hub-split', default='train', help='folder under data/ holding the language')
+    parser.add_argument('--hub-split', default='train', help='folder under data/ holding the language (with --split-col)')
     parser.add_argument('--language', default='spa', help='L<...> in the shard file names')
-    parser.add_argument('--split-col', default='gen_split')
+    parser.add_argument('--century', default='', help="C<...> in the shard file names ('' = any)")
+    parser.add_argument('--writing', default='', help="T<...> in the shard file names ('' = any)")
+    parser.add_argument('--split-col', default='gen_split',
+                        help="column giving the splits; '' = every split is the Hub folder of the same name")
     parser.add_argument('--splits', nargs='+', default=['dev', 'test', 'train'])
     parser.add_argument('--text-split', default='train', help="split whose visible text is written ('' to skip)")
     parser.add_argument('--filter', dest='filters', type=parse_filter, action='append', default=None,
@@ -193,13 +200,20 @@ def main() -> None:
     logging.basicConfig(level=logging.INFO, format='%(asctime)s %(message)s')
     revision = HfApi().dataset_info(args.repo, revision=args.revision).sha
     manifest = {'repo': args.repo, 'revision_asked': args.revision, 'revision': revision, 'hub_split': args.hub_split,
-                'language': args.language, 'split_col': args.split_col, 'page_lines': args.page_lines,
+                'language': args.language, 'century': args.century, 'writing': args.writing,
+                'split_col': args.split_col, 'page_lines': args.page_lines,
                 'filters': [f'{c}={v}' for c, v in args.filters], 'normalization': 'NFC; visible = minus ^ ~ [ ] ⟦ ⟧'}
     args.revision = revision
-    rows, manifest['shards'] = read_rows(args)
     by_split: dict[str, list[dict]] = {}
-    for row in rows:
-        by_split.setdefault(str(row[args.split_col]), []).append(row)
+    if args.split_col:  # one Hub folder, splits from a column
+        rows, manifest['shards'] = read_rows(args, args.hub_split)
+        for row in rows:
+            by_split.setdefault(str(row[args.split_col]), []).append(row)
+    else:  # every split is a Hub folder; the text split is read without images
+        manifest['shards'] = []
+        for split in dict.fromkeys([*args.splits, *([args.text_split] if args.text_split else [])]):
+            by_split[split], files = read_rows(args, split, with_images=split in args.splits)
+            manifest['shards'] += files
     manifest['rows_per_split'] = {k: len(v) for k, v in sorted(by_split.items())}
     manifest['splits'] = {}
     for split in args.splits:

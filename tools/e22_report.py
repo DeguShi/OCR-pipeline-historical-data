@@ -43,7 +43,8 @@ def split_sizes(data: Path) -> dict[str, dict[str, int]]:
 
 
 def table(title: str, rows: dict, sizes: dict) -> list[str]:
-    decs = ['p0', 'p6_pt', 'p6_es', 'p6_est']
+    found = {d for recs in rows.values() for cells in recs.values() for d in cells}
+    decs = [d for d in ('p0', 'p6_pt') if d in found] + sorted(found - {'p0', 'p6_pt'}, key=lambda d: (len(d), d))
     out = [f'# {title}', '']
     for split, recs in rows.items():
         size = sizes.get(split, {})
