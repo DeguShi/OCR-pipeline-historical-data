@@ -55,6 +55,9 @@ def read_line(recognizer: Any, rec_config: Any, path: Path, line_type: str, base
     records = list(recognizer.predict(image, segmentation, rec_config))
     if not records or records[0].logits is None:  # extraction failed: keep the line, empty, as the page path does
         return empty_line()
+    if not hasattr(records[0].logits, 'float'):  # kraken's BBoxOCRRecord gives per-character tuples, not the matrix
+        raise SystemExit(f'{line_type} records carry {type(records[0].logits).__name__} logits, not the CTC matrix; '
+                         'use --line-type baseline')
     return LineLogits(records[0].prediction, *compress(records[0].logits))
 
 

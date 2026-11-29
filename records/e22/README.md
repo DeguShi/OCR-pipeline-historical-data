@@ -110,3 +110,7 @@ the reading rests on R0 and R1.
   then stage `es` (dictionaries, P6-es/est, scoring, pairs). The stages change only the order, not the protocol.
 - Added as descriptive (no reading rests on it): P6-pt − P0 per recognizer, i.e. whether the Portuguese dictionary
   harms or helps on Spanish.
+- Input format (2026-11-29, smoke, one dev line, no score seen): with `bbox` lines, kraken 6's `BBoxOCRRecord.logits` is
+  a list of per-character tuples, not the CTC matrix P6 needs; `baseline` lines give the full matrix (same greedy text
+  on that line). The bbox option is dropped and every recognizer reads `baseline` lines (0.75 of the height); the
+  `choose` part remains as a P0 check on dev.

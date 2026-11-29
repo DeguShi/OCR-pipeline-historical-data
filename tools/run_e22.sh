@@ -59,7 +59,7 @@ choose)
   for r in $RECS; do
     c=configs/e22/${r}_pt.json
     $PY setup_pipeline.py --skip-install --config "$c"
-    for lt in bbox baseline; do
+    for lt in ${E22_FORMATS:-baseline}; do  # bbox: kraken gives no CTC matrix for it (README note 2026-11-29)
       W=$OUT/choose/$r/$lt
       $PY tools/export_line_posteriors.py --config "$c" --data "$D/dev" --pages "$PAGES" --line-type $lt \
           --device "$DEV" --out "$W/post"
@@ -73,7 +73,7 @@ import json, sys
 from pathlib import Path
 out, recs = Path(sys.argv[1]), sys.argv[2:]
 cer = {r: {lt: json.loads((out / 'choose' / r / lt / 'score/result.json').read_text())['corpus']['cer_norm']
-           for lt in ('bbox', 'baseline')} for r in recs}
+           for lt in sorted(p.name for p in (out / 'choose' / r).iterdir())} for r in recs}
 choice = {r: min(c, key=c.get) for r, c in cer.items()}
 (out / 'line_type.json').write_text(json.dumps(choice, indent=1))
 (out / 'line_type_cer.json').write_text(json.dumps(cer, indent=1))
