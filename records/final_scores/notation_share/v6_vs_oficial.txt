@@ -1,0 +1,7 @@
+palavras no GT oficial: 2407
+palavra diferente                               241  (10.0% das palavras)
+junção/separação                                134  (5.6% das palavras)
+grafia (modernização)                            45  (1.9% das palavras)
+só num dos dois (palavra ou linha a mais)        28  (1.2% das palavras)
+acento                                           13  (0.5% das palavras)
+abreviatura/número                                9  (0.4% das palavras)
