@@ -147,3 +147,30 @@ recognizers have probably been trained on this hand and on most of these lines.*
   8c06ec1c46751dc184b640b8a8ed5842c873ae3b621d575f8e76837f12f33eb6, 79,769 rows, none malformed. The unchanged rule
   (authors born 1790–1875, alive after 1850) matches 631 Spanish and 2,923 French books (cap 400, seed 0). Dump
   revision: 164853d214065df26a630ee1ab91a0c39e461caf.
+
+## Amendment 4, 2026-11-29: which conditions are unseen (provenance traced before any French or GERMANA line is decoded)
+Source: vault note `sources/e22_data_provenance.md` (R0's full training table read from Zenodo 21788410; CATMuS
+`project` column; McCATMuS release notes). Statuses: **seen** = the document or its source dataset is in the model's
+training data; **not listed** = absent from the published list, but R0 also trains on private datasets and names
+"CATMuS" in prose without a split, so not listed is not proof of unseen.
+
+| set | R0 / R1 | R3 McCATMuS |
+|---|---|---|
+| Spanish CATMuS (Araucanía), all splits | seen (listed) | probably seen (CATMuS source; split not stated) |
+| French dev: BAnQ P1 S3 SS1 P19, BnF GE EE 7706 (1) (CREMMA-MSS-19) | not listed | seen (released model trained on train + validation) |
+| French dev: BnF NAF 12303 (1) (HTRomance Modern) | seen (listed) | seen |
+| French test: BnF NAF 18192, NAF 24228 (CREMMA-MSS-19), Smithsonian MSS 001705 B (CREMMA-MSS-18) | not listed | unseen (test split left out of training) |
+| GERMANA (1891, Spanish, one hand) | not listed | not listed |
+
+Consequences for the reading:
+- The French **test** documents are the primary French condition; French dev is reported as a seen condition (it
+  selects nothing: the line format is fixed to baseline).
+- **Stage A2, GERMANA**, is added as the cleanest Spanish condition, if its COPYING terms allow research use (read
+  before any use; the archive is public, no registration). It is the closest public set to our book: one hand, a
+  bound 1891 volume (764 pages, ~21K lines, mostly Spanish with notes and appended documents in Catalan, French and
+  Latin, all kept and scored as they are). Plan, fixed now: every 10th page (pages 10, 20, …; about 2,000 lines),
+  R0 and R1 × P0 / P6-pt / P6-es / P6-est, scored and tested as above (blocks within real pages). R3 is dropped there
+  for cost. Same reading: the swap helps if P6-es − P0 and P6-es − P6-pt have CI95 below zero; CER ≤ 10% is the
+  reading aid. Cost: ~2–3 h of the free T4 VM's 2 CPUs, after the Spanish and before the French full run.
+- Not pursued: CODEA+ (no bulk download, page-level, CC BY-NC-ND forbids derived line GT); the Tenerife AGI dossier
+  (images not distributed, before 1830).
