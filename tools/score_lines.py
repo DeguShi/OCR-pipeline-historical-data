@@ -31,6 +31,7 @@ def main() -> None:
     parser.add_argument('--images', type=Path, default=Path('data/images'))
     parser.add_argument('--references', type=Path, default=Path('data/ground_truth'))
     parser.add_argument('--no-rules', action='store_true', help='score the lines as given')
+    parser.add_argument('--pages', default='all', help='comma-separated page numbers to score (default: every page)')
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format='%(message)s')
@@ -38,8 +39,11 @@ def main() -> None:
     if args.no_rules:
         post = replace(post, conventions=False, ordinals=False, dehyphenate=False)
     pages = {p.number: p for p in discover(args.images, args.references)}
+    keep = None if args.pages == 'all' else {int(n) for n in args.pages.split(',')}
     rows = []
     for number, lines in sorted(json.loads(args.lines.read_text()).items(), key=lambda kv: int(kv[0])):
+        if keep is not None and int(number) not in keep:
+            continue
         page = pages[int(number)]
         text = '\n'.join(correct(lines, post))
         rows.append({'page': page.number, 'lines': len(lines), 'pred_words': len(text.split()), 'text': text,

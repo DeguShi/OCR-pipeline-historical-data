@@ -41,6 +41,27 @@ line_type() { if [ "$SET" = germana ]; then echo baseline; return; fi
               $PY -c "import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])" "$OUT/line_type.json" "$1"; }
 # the Spanish train split is evaluated without R3 (possibly trained on it) and without est (its LM holds that text)
 runs_on() { [ "$1" != train ] || { [ "$2" != r3_mccatmus ] && [ "$2" != "${L}t" ]; }; }
+# pages whose normalized reference holds at least one word in both reference sets. The others cannot be scored at
+# the normalized level (WER divides by zero, the block bootstrap misaligns); French test has four pseudo-pages made
+# only of ".." lines (README note 2026-11-29). They are listed in $OUT/excluded_pages_SPLIT.json, for every system.
+scored_pages() {
+  $PY - "$D/$1" "$OUT/excluded_pages_$1.json" <<'EOF'
+import json, sys
+from pathlib import Path
+sys.path.insert(0, '.')
+from ocr_pipeline.data import discover
+from ocr_pipeline.metrics import normalize
+base, out = Path(sys.argv[1]), Path(sys.argv[2])
+empty = {}
+for refs in ('references', 'references_visible'):
+    for page in discover(base / 'images', base / refs):
+        if not normalize(page.reference_text(), False).split():
+            empty.setdefault(page.number, []).append(refs)
+keep = [n for n in sorted(int(k) for k in json.loads((base / 'pages.json').read_text())) if n not in empty]
+out.write_text(json.dumps({'excluded': {str(k): v for k, v in sorted(empty.items())}, 'scored': keep}, indent=1))
+print(','.join(map(str, keep)))
+EOF
+}
 
 case $PART in
 data)
@@ -132,15 +153,16 @@ decode)
   ;;
 score)
   # primary: references as given (NFC); secondary: visible references (markup ^ ~ [ ] ⟦ ⟧ deleted), no pairs
-  for s in $SPLITS; do for r in $RECS; do
+  for s in $SPLITS; do sp=$(scored_pages "$s"); for r in $RECS; do
     runs_on "$s" "$r" || continue
     for ref in references:score references_visible:score_visible; do
       $PY tools/score_lines.py --lines "$OUT/dec/$s/$r/p0/lines.json" --config "configs/e22/${r}_pt.json" \
-          --images "$D/$s/images" --references "$D/$s/${ref%%:*}" --out "$OUT/${ref##*:}/$s/$r/p0"
+          --pages "$sp" --images "$D/$s/images" --references "$D/$s/${ref%%:*}" --out "$OUT/${ref##*:}/$s/$r/p0"
       for d in $DICTS; do
         [ -f "$OUT/dec/$s/$r/p6_$d/lines.json" ] || continue
         $PY tools/score_lines.py --lines "$OUT/dec/$s/$r/p6_$d/lines.json" --config "configs/e22/${r}_$d.json" \
-            --no-rules --images "$D/$s/images" --references "$D/$s/${ref%%:*}" --out "$OUT/${ref##*:}/$s/$r/p6_$d"
+            --no-rules --pages "$sp" --images "$D/$s/images" --references "$D/$s/${ref%%:*}" \
+            --out "$OUT/${ref##*:}/$s/$r/p6_$d"
       done
     done
   done; done
@@ -148,7 +170,7 @@ score)
 pairs)
   for s in $SPLITS; do
     pages=$PAGES  # a smoke run decodes a page subset
-    [ "$pages" = all ] && pages=$($PY -c "import json,sys; print(','.join(sorted(json.load(open(sys.argv[1])), key=int)))" "$D/$s/pages.json")
+    [ "$pages" = all ] && pages=$(scored_pages "$s")
     {
       for r in $RECS; do
         echo "$r/p6_$L $r/p0"; echo "$r/p6_$L $r/p6_pt"; echo "$r/p6_${L}t $r/p6_$L"; echo "$r/p6_${L}t $r/p0"
