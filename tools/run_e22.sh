@@ -11,6 +11,7 @@
 #   PART decode  P0 and P6 for every dictionary (E22_JOBS parallel processes, one thread each)
 #   PART score   score every decode against the split's references (no text rules: they are off in configs/e22)
 #   PART pairs   word-block bootstrap of the planned contrasts, then tools/e22_report.py
+#   PART lang    description: WER / CER per line language (tools/e22_by_language.py; GERMANA tags its lines)
 # E22_LANG=es (default: Spanish, gen_split dev/test/train) or fr (French 1800s handwriting, Hub dev/test documents;
 # README amendment 2). Dictionaries: pt, $L and ${L}t (E22_DICTS restricts them, e.g. to "pt" before the Spanish or
 # French dictionary exists). A smoke run sets E22_SPLITS and E22_PAGES=1 (records/colab_jobs/e22_launch.py).
@@ -174,6 +175,18 @@ pairs)
     done
   done
   $PY tools/e22_report.py --run "$OUT" --data "$D"
+  ;;
+lang)
+  # description: WER / CER per line language (GERMANA's tags; one group "all" where lines carry none)
+  for s in $SPLITS; do for r in $RECS; do
+    runs=(); labels=()
+    for d in p0 p6_pt p6_$L p6_${L}t; do
+      [ -f "$OUT/dec/$s/$r/$d/lines.json" ] && { runs+=("$OUT/dec/$s/$r/$d"); labels+=("$d"); }
+    done
+    [ ${#runs[@]} -gt 0 ] || continue
+    $PY tools/e22_by_language.py --data "$D/$s" --runs "${runs[@]}" --labels "${labels[@]}" \
+        --out "$OUT/by_language/$s/$r.json"
+  done; done
   ;;
 *) echo "unknown part $PART"; exit 1 ;;
 esac

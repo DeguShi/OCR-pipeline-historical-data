@@ -261,3 +261,7 @@ The smoke numbers (one pseudo-page per split) are a pipeline check only and are 
   re-prepares CATMuS and its dictionary part rebuilds the Spanish dictionaries from the same catalog (sha256
   8c06ec1c…) and dump revision. Before anything is read, both are checked against stage pt's data manifest and
   the smoke's `dict.sha256`.
+- Added before any full GERMANA result is read, description only: WER / CER per line language (GERMANA tags each
+  line SP, CA, LA, FR or IT; 1,635 of 1,941 lines are SP) for P0 and each P6 dictionary, per recognizer
+  (`tools/e22_by_language.py`, part `lang`). It shows whether the Spanish dictionary costs on the non-Spanish
+  notes. Errors are counted line by line, so the totals can differ slightly from the page-level scores. No test.
