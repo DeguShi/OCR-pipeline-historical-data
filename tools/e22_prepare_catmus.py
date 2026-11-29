@@ -1,17 +1,19 @@
-"""E22: Spanish handwritten lines of CATMuS Modern (Hugging Face `CATMuS/modern`, CC BY 4.0) as line images, references
-and pseudo-pages that the existing tools read.
+"""E22: the Spanish handwritten lines of CATMuS Modern (Hugging Face `CATMuS/modern`, CC BY 4.0) as line images,
+references and pseudo-pages that the existing tools read (records/e22/README.md, amendment of 2026-11-29).
 
-For every split asked for (default validation and test) it writes:
-  <out>/<split>/lines/<id>.png           the line image as stored in the dataset
-  <out>/<split>/lines.jsonl              id, text, document, and the kept metadata columns
-  <out>/<split>/pages.json               {"<page>": [line ids]}: at most --page-lines consecutive lines of one document
-  <out>/<split>/references/NN.p.txt      the page's transcriptions, one line per line image
-  <out>/<split>/images/NN.p.jpg          a 1x1 placeholder: tools/score_lines.py pairs references with page images
-and, for the train split, only text: <out>/train_text/<document>.txt (no image is written or read later). The
-manifest records the dataset revision, the sha256 of every parquet shard read, the filters and the counts.
+All Spanish lines sit in the Hub's `train` split (one document); the `gen_split` column (train/dev/test, 90/5/5 within
+each manuscript) gives E22's splits. Only shards whose file name says L<language> are downloaded
+(data/<split>/L<lang>.C<NN>.T<type>.<document>.H<hash>.Part<n>.parquet), and only rows passing every --filter are kept.
 
-Rows are kept when every --filter COLUMN=VALUE holds (exact string match). Columns are named by flags so that a
-schema change fails loudly instead of selecting the wrong rows.
+For every split in --splits it writes:
+  <out>/<split>/lines/<id>.png             the line image as stored
+  <out>/<split>/lines.jsonl                id, reference (NFC), visible reference, raw text, document, metadata
+  <out>/<split>/pages.json                 {"<page>": [line ids]}: at most --page-lines lines of one document, in order
+  <out>/<split>/references/NN.p.txt        the page's references (NFC), one line per line image
+  <out>/<split>/references_visible/NN.p.txt  the same with the markup characters ^ ~ [ ] ⟦ ⟧ deleted
+  <out>/<split>/images/NN.p.jpg            a 1x1 placeholder: tools/score_lines.py pairs references with page images
+and <out>/<text-split>_text/doc_NNNN.txt: the visible text of --text-split, one file per document (the `est` LM).
+The manifest records the dataset revision, the sha256 of every shard read, the rule and the counts.
 
   python tools/e22_prepare_catmus.py --out data_e22/catmus_spa
 """
@@ -21,6 +23,7 @@ import io
 import json
 import logging
 import re
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -32,13 +35,19 @@ from PIL import Image
 
 logger = logging.getLogger(__name__)
 
+_SHARD = re.compile(r'^data/(?P<split>[^/]+)/L<(?P<lang>[^>]*)>\.C<(?P<century>[^>]*)>\.T<(?P<type>[^>]*)>\.'
+                    r'(?P<doc>.+)\.H<[^>]*>\.Part<\d+>\.parquet$')
+_MARKUP = str.maketrans('', '', '^~[]⟦⟧')
 
-def shards(repo: str, revision: str, split: str) -> list[str]:
+
+def shards(repo: str, revision: str, hub_split: str, language: str) -> list[tuple[str, str]]:
+    """(file, document) of every shard of `hub_split` whose file name says L<language>."""
     files = HfApi().list_repo_files(repo, repo_type='dataset', revision=revision)
-    pattern = re.compile(rf'(^|/)({split})[-_./]')
-    chosen = sorted(f for f in files if f.endswith('.parquet') and pattern.search(f))
+    chosen = [(name, m['doc']) for name, m in ((f, _SHARD.match(f)) for f in sorted(files))
+              if m and m['split'] == hub_split and m['lang'] == language]
     if not chosen:
-        raise SystemExit(f'no parquet shard for split {split!r} in {repo}@{revision}: {sorted(files)[:20]}')
+        seen = sorted({(m['split'], m['lang']) for m in map(_SHARD.match, files) if m})
+        raise SystemExit(f'no shard L<{language}> in {hub_split} of {repo}@{revision}; (split, language) seen: {seen}')
     return chosen
 
 
@@ -50,75 +59,103 @@ def filtered(table: pa.Table, filters: list[tuple[str, str]]) -> pa.Table:
     return table.filter(pc.fill_null(mask, False)) if mask is not None else table
 
 
+def image_column(schema: pa.Schema, asked: str) -> str:
+    if asked in schema.names:
+        return asked
+    for field in schema:  # a datasets Image feature is stored as struct<bytes, path>
+        if pa.types.is_struct(field.type) and field.type.get_field_index('bytes') >= 0:
+            return field.name
+    raise SystemExit(f'no image column ({asked!r} absent, no struct<bytes>) in {schema.names}')
+
+
 def image_bytes(cell: object) -> bytes:
     if isinstance(cell, dict) and cell.get('bytes'):
         return cell['bytes']
     if isinstance(cell, (bytes, bytearray)):
         return bytes(cell)
-    raise SystemExit(f'unexpected image cell type {type(cell)}; set --image-col to the image column')
+    raise SystemExit(f'unexpected image cell type {type(cell)}')
 
 
-def read_split(args: argparse.Namespace, split: str, with_images: bool) -> tuple[list[dict], list[dict]]:
+def read_rows(args: argparse.Namespace) -> tuple[list[dict], list[dict]]:
     rows, files = [], []
-    for name in shards(args.repo, args.revision, split):
+    for name, doc in shards(args.repo, args.revision, args.hub_split, args.language):
         path = Path(hf_hub_download(args.repo, name, repo_type='dataset', revision=args.revision))
         files.append({'file': name, 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
-        names = pq.read_schema(path).names
-        wanted = {args.text_col, args.doc_col, *(c for c, _ in args.filters)} | ({args.image_col} if with_images else set())
-        if wanted - set(names):
-            raise SystemExit(f'columns {sorted(wanted - set(names))} not in {name}: {names}')
-        columns = [c for c in names if c in wanted or c in args.meta_cols]
-        rows.extend(filtered(pq.read_table(path, columns=columns), args.filters).to_pylist())
-    logger.info('%s: %d rows kept from %d shard(s)', split, len(rows), len(files))
+        schema = pq.read_schema(path)
+        needed = {args.text_col, args.split_col, *(c for c, _ in args.filters)}
+        if needed - set(schema.names):
+            raise SystemExit(f'columns {sorted(needed - set(schema.names))} missing in {name}: {schema.names}')
+        image = image_column(schema, args.image_col)
+        columns = [c for c in schema.names if c in needed | {image, *args.meta_cols}]
+        for row in filtered(pq.read_table(path, columns=columns), args.filters).to_pylist():
+            row['_image'], row['_document'] = row.pop(image), doc
+            rows.append(row)
+    logger.info('%d rows kept from %d shard(s)', len(rows), len(files))
     return rows, files
 
 
+def reference(raw: str) -> str:
+    return ' '.join(unicodedata.normalize('NFC', raw).split())
+
+
+def visible(ref: str) -> str:
+    return ' '.join(ref.translate(_MARKUP).split())
+
+
 def paginate(ids_by_doc: dict[str, list[str]], page_lines: int) -> dict[str, list[str]]:
-    pages, number = {}, 1
-    for doc in ids_by_doc:
-        ids = ids_by_doc[doc]
+    pages = {}
+    for ids in ids_by_doc.values():
         for start in range(0, len(ids), page_lines):
-            pages[str(number)] = ids[start:start + page_lines]
-            number += 1
+            pages[str(len(pages) + 1)] = ids[start:start + page_lines]
     return pages
+
+
+def write_pages(base: Path, pages: dict[str, list[str]], refs: dict[str, str], seen: dict[str, str]) -> None:
+    for sub in ('references', 'references_visible', 'images'):
+        (base / sub).mkdir(parents=True, exist_ok=True)
+    for number, ids in pages.items():
+        stem = f'{int(number):02d}.p'
+        (base / 'references' / f'{stem}.txt').write_text('\n'.join(refs[i] for i in ids) + '\n', encoding='utf-8')
+        (base / 'references_visible' / f'{stem}.txt').write_text('\n'.join(seen[i] for i in ids) + '\n',
+                                                                 encoding='utf-8')
+        Image.new('L', (1, 1), 255).save(base / 'images' / f'{stem}.jpg')
+    (base / 'pages.json').write_text(json.dumps(pages, indent=1))
 
 
 def write_split(args: argparse.Namespace, split: str, rows: list[dict]) -> dict:
     base = args.out / split
-    for sub in ('lines', 'references', 'images'):
-        (base / sub).mkdir(parents=True, exist_ok=True)
+    (base / 'lines').mkdir(parents=True, exist_ok=True)
     ids_by_doc: dict[str, list[str]] = {}
-    texts: dict[str, str] = {}
+    refs: dict[str, str] = {}
+    seen: dict[str, str] = {}
     with (base / 'lines.jsonl').open('w', encoding='utf-8') as meta:
         for i, row in enumerate(rows):
             line_id = f'{split}_{i:05d}'
-            Image.open(io.BytesIO(image_bytes(row[args.image_col]))).save(base / 'lines' / f'{line_id}.png')
-            texts[line_id] = ' '.join(str(row[args.text_col]).split())
-            doc = str(row[args.doc_col])
-            ids_by_doc.setdefault(doc, []).append(line_id)
+            Image.open(io.BytesIO(image_bytes(row['_image']))).save(base / 'lines' / f'{line_id}.png')
+            refs[line_id] = reference(str(row[args.text_col]))
+            seen[line_id] = visible(refs[line_id])
+            ids_by_doc.setdefault(row['_document'], []).append(line_id)
             kept = {c: row.get(c) for c in args.meta_cols if c in row}
-            meta.write(json.dumps({'id': line_id, 'text': texts[line_id], 'document': doc, **kept},
+            meta.write(json.dumps({'id': line_id, 'reference': refs[line_id], 'visible': seen[line_id],
+                                   'raw': row[args.text_col], 'document': row['_document'], **kept},
                                   ensure_ascii=False, default=str) + '\n')
     pages = paginate(ids_by_doc, args.page_lines)
-    for number, ids in pages.items():
-        (base / 'references' / f'{int(number):02d}.p.txt').write_text('\n'.join(texts[i] for i in ids) + '\n',
-                                                                       encoding='utf-8')
-        Image.new('L', (1, 1), 255).save(base / 'images' / f'{int(number):02d}.p.jpg')
-    (base / 'pages.json').write_text(json.dumps(pages, indent=1))
+    write_pages(base, pages, refs, seen)
     return {'lines': len(rows), 'documents': len(ids_by_doc), 'pages': len(pages),
-            'words': sum(len(t.split()) for t in texts.values()),
-            'chars': dict(Counter(c for t in texts.values() for c in t).most_common())}
+            'words': sum(len(t.split()) for t in refs.values()),
+            'lines_with_markup': sum(refs[i] != seen[i] for i in refs),
+            'chars': dict(Counter(c for t in refs.values() for c in t).most_common())}
 
 
-def write_train_text(args: argparse.Namespace, rows: list[dict]) -> dict:
-    folder = args.out / 'train_text'
+def write_text(args: argparse.Namespace, split: str, rows: list[dict]) -> dict:
+    folder = args.out / f'{split}_text'
     folder.mkdir(parents=True, exist_ok=True)
     by_doc: dict[str, list[str]] = {}
     for row in rows:
-        by_doc.setdefault(str(row[args.doc_col]), []).append(' '.join(str(row[args.text_col]).split()))
-    for n, (doc, lines) in enumerate(by_doc.items()):
+        by_doc.setdefault(row['_document'], []).append(visible(reference(str(row[args.text_col]))))
+    for n, lines in enumerate(by_doc.values()):
         (folder / f'doc_{n:04d}.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
-    return {'lines': len(rows), 'documents': len(by_doc), 'words': sum(len(t.split()) for l in by_doc.values() for t in l)}
+    return {'text_lines': len(rows), 'text_words': sum(len(t.split()) for v in by_doc.values() for t in v)}
 
 
 def parse_filter(text: str) -> tuple[str, str]:
@@ -128,40 +165,53 @@ def parse_filter(text: str) -> tuple[str, str]:
     return column, value
 
 
-def main() -> None:
+def arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--repo', default='CATMuS/modern')
-    parser.add_argument('--revision', default='main', help='pin a commit sha for a reproducible selection')
-    parser.add_argument('--splits', nargs='+', default=['validation', 'test'])
-    parser.add_argument('--train-split', default='train', help="split written as text only ('' to skip)")
-    parser.add_argument('--filter', dest='filters', type=parse_filter, action='append',
-                        default=None, help='COLUMN=VALUE, repeatable (default: language=spa)')
-    parser.add_argument('--image-col', default='im')
+    parser.add_argument('--revision', default='a23ea5136db7512c1d9ef08698aac8335c3e3be0')
+    parser.add_argument('--hub-split', default='train', help='folder under data/ holding the language')
+    parser.add_argument('--language', default='spa', help='L<...> in the shard file names')
+    parser.add_argument('--split-col', default='gen_split')
+    parser.add_argument('--splits', nargs='+', default=['dev', 'test', 'train'])
+    parser.add_argument('--text-split', default='train', help="split whose visible text is written ('' to skip)")
+    parser.add_argument('--filter', dest='filters', type=parse_filter, action='append', default=None,
+                        help='COLUMN=VALUE row filter, repeatable (default: writing_type=handwritten)')
+    parser.add_argument('--image-col', default='im', help='falls back to the first struct<bytes> column')
     parser.add_argument('--text-col', default='text')
-    parser.add_argument('--doc-col', default='shelfmark')
-    parser.add_argument('--meta-cols', nargs='*', default=['century', 'language', 'script_type', 'writing_type',
-                                                           'project', 'genre', 'shelfmark'])
+    parser.add_argument('--meta-cols', nargs='*', default=['language', 'writing_type', 'not_before', 'not_after',
+                                                           'project', 'genre', 'shelfmark', 'line_type',
+                                                           'region_type', 'gen_split'])
     parser.add_argument('--page-lines', type=int, default=25)
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
-    args.filters = args.filters or [('language', 'spa')]
+    args.filters = args.filters or [('writing_type', 'handwritten')]
+    return args
+
+
+def main() -> None:
+    args = arguments()
     logging.basicConfig(level=logging.INFO, format='%(asctime)s %(message)s')
     revision = HfApi().dataset_info(args.repo, revision=args.revision).sha
-    manifest = {'repo': args.repo, 'revision_asked': args.revision, 'revision': revision,
-                'filters': [f'{c}={v}' for c, v in args.filters], 'page_lines': args.page_lines, 'splits': {}}
+    manifest = {'repo': args.repo, 'revision_asked': args.revision, 'revision': revision, 'hub_split': args.hub_split,
+                'language': args.language, 'split_col': args.split_col, 'page_lines': args.page_lines,
+                'filters': [f'{c}={v}' for c, v in args.filters], 'normalization': 'NFC; visible = minus ^ ~ [ ] ⟦ ⟧'}
     args.revision = revision
+    rows, manifest['shards'] = read_rows(args)
+    by_split: dict[str, list[dict]] = {}
+    for row in rows:
+        by_split.setdefault(str(row[args.split_col]), []).append(row)
+    manifest['rows_per_split'] = {k: len(v) for k, v in sorted(by_split.items())}
+    manifest['splits'] = {}
     for split in args.splits:
-        rows, files = read_split(args, split, with_images=True)
-        if not rows:
-            raise SystemExit(f'no row of {split} passes {manifest["filters"]}')
-        manifest['splits'][split] = {'shards': files, **write_split(args, split, rows)}
-    if args.train_split:
-        rows, files = read_split(args, args.train_split, with_images=False)
-        manifest['splits'][args.train_split] = {'shards': files, 'text_only': True, **write_train_text(args, rows)}
-    args.out.mkdir(parents=True, exist_ok=True)
+        if not by_split.get(split):
+            raise SystemExit(f'no kept row has {args.split_col}={split}: {manifest["rows_per_split"]}')
+        manifest['splits'][split] = write_split(args, split, by_split[split])
+    if args.text_split:
+        manifest['splits'].setdefault(args.text_split, {}).update(write_text(args, args.text_split,
+                                                                             by_split[args.text_split]))
     (args.out / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
     for split, info in manifest['splits'].items():
-        logger.info('SPLIT %s lines %d documents %d words %d', split, info['lines'], info['documents'], info['words'])
+        logger.info('SPLIT %s %s', split, {k: v for k, v in info.items() if k != 'chars'})
 
 
 if __name__ == '__main__':

@@ -6,23 +6,25 @@
 #   PART dict    build the Spanish lexicon + trigram LM by the Portuguese rule (Gutenberg es, authors born
 #                1790-1875, alive after 1850): es_hist_gutenberg_w1 and, with the train transcriptions at weight 8,
 #                es_hist_gutenberg_catmus8 (its LM only is used)
-#   PART choose  input format per recognizer (bbox / baseline) by P0 CER on the validation split only
-#   PART export  posteriors of validation and test with the chosen format
+#   PART choose  input format per recognizer (bbox / baseline) by P0 CER on the dev (validation) split only
+#   PART export  posteriors of dev and test with the chosen format
 #   PART decode  P0 and P6 for every dictionary (E22_JOBS parallel processes, one thread each)
 #   PART score   score every decode against the split's references (no text rules: they are off in configs/e22)
 #   PART pairs   word-block bootstrap of the planned contrasts, then tools/e22_report.py
-# Smoke: E22_SMOKE=1 runs R0 only, one validation pseudo-page, P0 and P6-pt.
+# Smoke: E22_SMOKE=1 runs R0 only, one dev pseudo-page, P0 and P6-pt.
 set -euo pipefail
 PART=$1; OUT=$2; DEV=${3:-cpu}
 PY=${PY:-python}
 D=${E22_DATA:-data_e22/catmus_spa}
 RECS=${E22_RECS:-r0_medium r1_st_c1m r3_mccatmus}
 DICTS=${E22_DICTS:-pt es est}
-SPLITS=${E22_SPLITS:-validation test}
+SPLITS=${E22_SPLITS:-dev test train}
 JOBS=${E22_JOBS:-2}
 PAGES=${E22_PAGES:-all}
 mkdir -p "$OUT"
 line_type() { $PY -c "import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])" "$OUT/line_type.json" "$1"; }
+# the train split is evaluated without R3 (possibly trained on it) and without est (its LM holds that text)
+runs_on() { [ "$1" != train ] || { [ "$2" != r3_mccatmus ] && [ "$2" != est ]; }; }
 
 case $PART in
 data)
@@ -30,10 +32,13 @@ data)
   cp "$D/manifest.json" "$OUT/data_manifest.json"
   ;;
 dict)
+  # built once per VM (a smoke run builds them; the full run reuses them, the sha256 below shows they are the same)
   common=(--language es --born-min 1790 --born-max 1875 --alive-after 1850 --sources models/lexicon/sources/gutenberg_es)
-  $PY tools/build_period_lexicon.py "${common[@]}" --out models/lexicon/es_hist_gutenberg_w1.txt 2>&1 \
+  [ -f models/lexicon/es_hist_gutenberg_w1.ngrams.npz ] || \
+    $PY tools/build_period_lexicon.py "${common[@]}" --out models/lexicon/es_hist_gutenberg_w1.txt 2>&1 \
       | tee "$OUT/dict_es.log" | tail -3
-  $PY tools/build_period_lexicon.py "${common[@]}" --book-texts "$D/train_text" --book-weight 8 \
+  [ -f models/lexicon/es_hist_gutenberg_catmus8.ngrams.npz ] || \
+    $PY tools/build_period_lexicon.py "${common[@]}" --book-texts "$D/train_text" --book-weight 8 \
       --out models/lexicon/es_hist_gutenberg_catmus8.txt 2>&1 | tee "$OUT/dict_est.log" | tail -3
   cp models/lexicon/es_hist_gutenberg_w1.manifest.json models/lexicon/es_hist_gutenberg_catmus8.manifest.json "$OUT/"
   sha256sum models/lexicon/es_hist_gutenberg_w1.txt models/lexicon/es_hist_gutenberg_w1.ngrams.npz \
@@ -45,11 +50,11 @@ choose)
     $PY setup_pipeline.py --skip-install --config "$c"
     for lt in bbox baseline; do
       W=$OUT/choose/$r/$lt
-      $PY tools/export_line_posteriors.py --config "$c" --data "$D/validation" --pages "$PAGES" --line-type $lt \
+      $PY tools/export_line_posteriors.py --config "$c" --data "$D/dev" --pages "$PAGES" --line-type $lt \
           --device "$DEV" --out "$W/post"
       $PY tools/greedy_lines.py --posteriors "$W/post" --out "$W/p0"
-      $PY tools/score_lines.py --lines "$W/p0/lines.json" --config "$c" --images "$D/validation/images" \
-          --references "$D/validation/references" --out "$W/score"
+      $PY tools/score_lines.py --lines "$W/p0/lines.json" --config "$c" --images "$D/dev/images" \
+          --references "$D/dev/references" --out "$W/score"
     done
   done
   $PY - "$OUT" $RECS <<'EOF'
@@ -70,6 +75,7 @@ export)
     c=configs/e22/${r}_pt.json; lt=$(line_type "$r")
     $PY setup_pipeline.py --skip-install --config "$c"
     for s in $SPLITS; do
+      runs_on "$s" "$r" || continue
       $PY tools/export_line_posteriors.py --config "$c" --data "$D/$s" --pages "$PAGES" --line-type "$lt" \
           --device "$DEV" --out "$OUT/post/$s/$r"
     done
@@ -78,9 +84,12 @@ export)
 decode)
   export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
   for s in $SPLITS; do for r in $RECS; do
+    runs_on "$s" "$r" || continue
     $PY tools/greedy_lines.py --posteriors "$OUT/post/$s/$r" --out "$OUT/dec/$s/$r/p0"
   done; done
-  for s in $SPLITS; do for r in $RECS; do for d in $DICTS; do echo "$s $r $d"; done; done; done \
+  for s in $SPLITS; do for r in $RECS; do for d in $DICTS; do
+    if runs_on "$s" "$r" && runs_on "$s" "$d"; then echo "$s $r $d"; fi
+  done; done; done \
     | xargs -P "$JOBS" -L1 bash -c '
       s=$0; r=$1; d=$2; W='"$OUT"'/dec/$s/$r/p6_$d
       [ -f "$W/lines.json" ] && exit 0
@@ -90,13 +99,17 @@ decode)
       echo "DECODED $s $r p6_$d ${SECONDS}s"'
   ;;
 score)
+  # primary: references as given (NFC); secondary: visible references (markup ^ ~ [ ] ⟦ ⟧ deleted), no pairs
   for s in $SPLITS; do for r in $RECS; do
-    $PY tools/score_lines.py --lines "$OUT/dec/$s/$r/p0/lines.json" --config "configs/e22/${r}_pt.json" \
-        --images "$D/$s/images" --references "$D/$s/references" --out "$OUT/score/$s/$r/p0"
-    for d in $DICTS; do
-      [ -f "$OUT/dec/$s/$r/p6_$d/lines.json" ] || continue
-      $PY tools/score_lines.py --lines "$OUT/dec/$s/$r/p6_$d/lines.json" --config "configs/e22/${r}_$d.json" \
-          --no-rules --images "$D/$s/images" --references "$D/$s/references" --out "$OUT/score/$s/$r/p6_$d"
+    runs_on "$s" "$r" || continue
+    for ref in references:score references_visible:score_visible; do
+      $PY tools/score_lines.py --lines "$OUT/dec/$s/$r/p0/lines.json" --config "configs/e22/${r}_pt.json" \
+          --images "$D/$s/images" --references "$D/$s/${ref%%:*}" --out "$OUT/${ref##*:}/$s/$r/p0"
+      for d in $DICTS; do
+        [ -f "$OUT/dec/$s/$r/p6_$d/lines.json" ] || continue
+        $PY tools/score_lines.py --lines "$OUT/dec/$s/$r/p6_$d/lines.json" --config "configs/e22/${r}_$d.json" \
+            --no-rules --images "$D/$s/images" --references "$D/$s/${ref%%:*}" --out "$OUT/${ref##*:}/$s/$r/p6_$d"
+      done
     done
   done; done
   ;;
@@ -107,8 +120,7 @@ pairs)
       for r in $RECS; do
         echo "$r/p6_es $r/p0"; echo "$r/p6_es $r/p6_pt"; echo "$r/p6_est $r/p6_es"; echo "$r/p6_est $r/p0"
       done
-      echo "r3_mccatmus/p6_est r0_medium/p6_est"; echo "r0_medium/p6_est r1_st_c1m/p6_est"
-      echo "r3_mccatmus/p6_est r1_st_c1m/p6_est"
+      echo "r1_st_c1m/p6_est r0_medium/p6_est"; echo "r1_st_c1m/p6_es r0_medium/p6_es"
     } | while read -r a b; do
       [ -f "$OUT/score/$s/$a/result.json" ] && [ -f "$OUT/score/$s/$b/result.json" ] || continue
       name="${a//\//.}__${b//\//.}"

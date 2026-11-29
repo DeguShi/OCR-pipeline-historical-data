@@ -56,3 +56,30 @@ export ~10 min, decoding ~1 h on 2 cores. Smoke first: 1 validation pseudo-page,
 **Where outputs go.** Logs, scores, lines, manifests: here (`records/e22/run_YYYYMMDD/`). Spanish lexicon/LM files: the
 HF model repo under `e22/` (with sha256 in `setup_pipeline.py`), not git. Posteriors: kept in the run's output dir on
 Drive if large.
+
+## Amendment, 2026-11-29 (before any Spanish line was decoded; the first smoke failed at data download)
+
+**What the data actually is** (dataset card plus viewer checks, revision `a23ea51`): CATMuS Modern holds **one** Spanish
+document, `nobs_Araucania` (Proyecto Ocupación Araucanía, UChile; letters, Chile, 1859–1877), 3,230 lines, all in the
+Hub's main `train` split. The main `validation`/`test` splits hold no Spanish. The dataset's `gen_split` column (a
+90/5/5 split of lines within each manuscript) gives Spanish train 2,924 / dev 153 / test 153. 65 rows are printed
+archive numbers. Changes:
+- Splits come from `gen_split`: **dev** is the tuning split (the input-format choice only), **test** the evaluation
+  split; printed rows are dropped (`writing_type = handwritten`), leaving about 3,165 lines. dev/test lines are spread
+  through the document, so a pseudo-page groups up to 25 lines in dataset order, not consecutive lines.
+- **Second evaluation set, `train`.** With R0 and R1 frozen, P6 frozen and the dictionaries `pt`/`es` built from no
+  CATMuS text, the gen_split train lines are untouched by every choice too. They are evaluated for R0 and R1 with P0,
+  P6-pt and P6-es (about 2,860 lines against about 150 in test), with the same contrasts. `est` is not run on them (its
+  LM contains them), nor R3 (below). The "helps" reading applies to each set; if test and train disagree, both are
+  reported.
+- **R3 is possibly trained on these lines.** McCATMuS was trained on CATMuS data; the Hub's train split contains every
+  Spanish line, dev and test included, and the model card does not state which split it used. R3 rows are reported
+  as an in-domain reference, not as transfer, and the R3-vs-R0/R1 contrasts are dropped from the reading.
+- **Transcription conventions.** Lines are stored in NFD; references are NFC-normalized (canonical equivalence, no
+  letter changes). The transcriptions mark superscripts with `^` (Comand^a, 383×), abbreviations with `~` (17×),
+  supplied text with `[ ]` (38 pairs) and corrections with `⟦ ⟧` (15 pairs). The normalized metric turns these into
+  spaces (Comand^a → "comand a"). **Primary** scores use the references as given (NFC). A **secondary** "visible"
+  reference deletes the characters `^ ~ [ ] ⟦ ⟧` (content kept, Comand^a → comanda) and is applied identically to every
+  system; pairs are run on the primary only. The `est` LM is built from the visible train text, because the
+  recognizers output letters, not markup.
+- Cost estimate revised: decoding the train set (~115 pseudo-pages × 4 P6 runs) adds ~1–1.5 h on 2 cores.

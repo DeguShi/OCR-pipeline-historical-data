@@ -1,8 +1,8 @@
 """E22 Colab launcher, run on the VM with `colab exec -s e22 -f records/colab_jobs/e22_launch.py`. Before it, upload
 /content/code.tgz (`git archive HEAD`), /content/e22_sha.txt and /content/e22_job.txt holding "MODE PART..." (MODE
 smoke | full; PARTs of tools/run_e22.sh, run in the given order). A part whose OUT/done_PART exists is skipped, so a
-relaunch resumes at the next part. Idempotent: never relaunches a running job. Smoke = R0 only, validation
-pseudo-page 1, dictionary pt (P0 and P6)."""
+relaunch resumes at the next part. Idempotent: never relaunches a running job. Smoke = every recognizer and
+dictionary on pseudo-page 1 of dev and of train (the dictionaries it builds are reused by the full run)."""
 import subprocess
 import tarfile
 from pathlib import Path
@@ -13,9 +13,10 @@ LOG = W / f'outputs/job_{MODE}.log'
 if LOG.exists() and 'JOB_' not in LOG.read_text(errors='replace'):
     print(f'e22 {MODE} already running, not relaunched')
     raise SystemExit(0)
-if not (W / 'tools/run_e22.sh').exists():
-    W.mkdir(exist_ok=True)
-    tarfile.open('/content/code.tgz').extractall(W, filter='data')
+if LOG.exists() and 'JOB_FAILED' in LOG.read_text(errors='replace'):  # failures keep their logs
+    LOG.rename(LOG.with_name(f'job_failed_{MODE}_{int(LOG.stat().st_mtime)}.log'))
+W.mkdir(exist_ok=True)
+tarfile.open('/content/code.tgz').extractall(W, filter='data')  # the uploaded commit, over any older one
 SHA = Path('/content/e22_sha.txt').read_text().strip()
 JOB = r'''#!/bin/bash
 set -euo pipefail
@@ -31,7 +32,7 @@ export PY=/content/venv/bin/python
 DEV=cpu; nvidia-smi >/dev/null 2>&1 && DEV=cuda:0
 N=$(nproc); export E22_JOBS=$(( N > 1 ? N : 1 ))
 if [ MODE_HERE = smoke ]; then
-  O=outputs/e22_smoke; export E22_RECS=r0_medium E22_DICTS=pt E22_SPLITS=validation E22_PAGES=1
+  O=outputs/e22_smoke; export E22_SPLITS="dev train" E22_PAGES=1
 else
   O=outputs/e22
 fi

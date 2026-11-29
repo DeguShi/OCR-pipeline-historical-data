@@ -11,9 +11,9 @@ from pathlib import Path
 logger = logging.getLogger(__name__)
 
 
-def grid(run: Path) -> dict[str, dict[str, dict[str, dict[str, float]]]]:
+def grid(run: Path, folder: str = 'score') -> dict[str, dict[str, dict[str, dict[str, float]]]]:
     rows: dict[str, dict[str, dict[str, dict[str, float]]]] = {}
-    for result in sorted((run / 'score').glob('*/*/*/result.json')):
+    for result in sorted((run / folder).glob('*/*/*/result.json')):
         split, rec, dec = result.parts[-4:-1]
         corpus = json.loads(result.read_text())['corpus']
         rows.setdefault(split, {}).setdefault(rec, {})[dec] = {
@@ -42,9 +42,9 @@ def split_sizes(data: Path) -> dict[str, dict[str, int]]:
     return sizes
 
 
-def markdown(rows: dict, pairs: list[dict], sizes: dict) -> str:
+def table(title: str, rows: dict, sizes: dict) -> list[str]:
     decs = ['p0', 'p6_pt', 'p6_es', 'p6_est']
-    out = ['# E22 report (normalized WER / CER, %)', '']
+    out = [f'# {title}', '']
     for split, recs in rows.items():
         size = sizes.get(split, {})
         out += [f'## {split} ({size.get("lines", "?")} lines, {size.get("words", "?")} raw reference words)', '',
@@ -53,6 +53,12 @@ def markdown(rows: dict, pairs: list[dict], sizes: dict) -> str:
             out.append(f'| {rec} | ' + ' | '.join(
                 f'{cells[d]["wer"]:.2f} / {cells[d]["cer"]:.2f}' if d in cells else '—' for d in decs) + ' |')
         out.append('')
+    return out
+
+
+def markdown(rows: dict, visible: dict, pairs: list[dict], sizes: dict) -> str:
+    out = table('E22: normalized WER / CER (%), references as given (NFC)', rows, sizes)
+    out += table('Secondary: visible references (markup ^ ~ [ ] ⟦ ⟧ deleted)', visible, sizes)
     out += ['## Paired contrasts (A minus B, word-block bootstrap CI95; pages A won/tied/lost)', '',
             '| set | A | B | WER A | WER B | ΔWER | CI95 | p | pages |', '|---|---|---|---|---|---|---|---|---|']
     for p in pairs:
@@ -68,12 +74,13 @@ def main() -> None:
     parser.add_argument('--data', type=Path, required=True)
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format='%(message)s')
-    rows, pairs, sizes = grid(args.run), paired(args.run), split_sizes(args.data)
+    rows, visible = grid(args.run), grid(args.run, 'score_visible')
+    pairs, sizes = paired(args.run), split_sizes(args.data)
     out = args.run / 'report'
     out.mkdir(parents=True, exist_ok=True)
-    (out / 'grid.json').write_text(json.dumps(rows, indent=1))
+    (out / 'grid.json').write_text(json.dumps({'given': rows, 'visible': visible}, indent=1))
     (out / 'paired.json').write_text(json.dumps(pairs, indent=1, ensure_ascii=False))
-    (out / 'report.md').write_text(markdown(rows, pairs, sizes), encoding='utf-8')
+    (out / 'report.md').write_text(markdown(rows, visible, pairs, sizes), encoding='utf-8')
     for split, recs in rows.items():
         for rec, cells in recs.items():
             logger.info('GRID %s %s %s', split, rec, json.dumps(cells))
