@@ -339,6 +339,11 @@ Record: `smoke_20261129_fr/`.
 - Line format: baseline for all three (the only option).
 - Lexicon coverage of the visible reference tokens on test: `fr` 93.80%, `pt` 80.96%.
 - Smoke numbers (one dev pseudo-page) are a pipeline check only. Full French run launched right after, on `e22cpu`.
+- French dictionary files on the HF model repo, `e22/` (HF commit 773c164): `fr_hist_gutenberg_w1.txt`,
+  `fr_hist_gutenberg_w1.ngrams.npz`, `fr_hist_gutenberg_catmus8.ngrams.npz` and both build manifests. Uploaded at
+  16:55 UTC, while the French test was still decoding; the dictionary part was already done. The sha256 values are
+  registered in `setup_pipeline.py` and equal `dict.sha256` of the run. A re-download of the lexicon matched, and the
+  LFS etags of both LMs matched.
 
 ## Note, 2026-11-29 (full GERMANA lost before any number; rerun planned)
 
@@ -354,8 +359,3 @@ Record: `smoke_20261129_fr/`.
   second CPU session and a T4 were both refused. Insurance pulls happen after `export` and then about every 90 min
   during `decode`. `decode` skips any decode whose `lines.json` exists, so a lost VM resumes from the last pull.
   Estimate: ~1.5 h export on CPU, plus a 4–5 h decode.
-- French dictionary files on the HF model repo, `e22/` (HF commit 773c164): `fr_hist_gutenberg_w1.txt`,
-  `fr_hist_gutenberg_w1.ngrams.npz`, `fr_hist_gutenberg_catmus8.ngrams.npz` and both build manifests. Uploaded at
-  16:55 UTC, while the French test was still decoding; the dictionary part was already done. The sha256 values are
-  registered in `setup_pipeline.py` and equal `dict.sha256` of the run. A re-download of the lexicon matched, and the
-  LFS etags of both LMs matched.
