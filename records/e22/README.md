@@ -253,3 +253,11 @@ The smoke numbers (one pseudo-page per split) are a pipeline check only and are 
   skips pages without lines and lists them in the manifest (`pages_without_lines`). Page numbers stay the position
   in the sample (1 = Im0010; `page_map` in the manifest). The evaluation set is therefore 67 pages, 1,941 lines,
   19,279 words, the same lines as before the change.
+- Full GERMANA (code 48b2b0e) runs on the T4 VM (`e22`). The full CATMuS stage es runs at the same time on a second
+  free Colab session, a CPU runtime with 2 vCPU (`e22cpu`, code 48b2b0e, stage file "es pt es est"). Decoding is
+  CPU-bound, and the first VM will reach Colab's session limit before both runs could finish one after the other.
+  `e22cpu` is seeded with stage pt's posteriors and decoded lines, pulled earlier and checked against the release
+  manifest, so P0 and P6-pt are not recomputed (the decoder skips runs whose `lines.json` exists). Its data part
+  re-prepares CATMuS and its dictionary part rebuilds the Spanish dictionaries from the same catalog (sha256
+  8c06ec1c…) and dump revision. Before anything is read, both are checked against stage pt's data manifest and
+  the smoke's `dict.sha256`.
