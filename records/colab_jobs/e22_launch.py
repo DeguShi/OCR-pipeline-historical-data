@@ -4,7 +4,7 @@ smoke | full; PARTs of tools/run_e22.sh, run in the given order). A part whose O
 relaunch resumes at the next part. Idempotent: never relaunches a running job. MODE smoke / full (Spanish) or
 smoke_fr / full_fr (French). Smoke = every recognizer and dictionary on pseudo-page 1 of dev (and of train for
 Spanish); the dictionaries it builds are reused by the full run. smoke_gm / full_gm: GERMANA (stage A2) with the Spanish
-dictionaries (smoke = page 10, the first sampled page); needs /content/germana_dl/germana.tar.gz. An optional /content/e22_stage.txt ("NAME DICTS...")
+dictionaries (smoke = sample page 10, source page Im0100); needs /content/germana_dl/germana.tar.gz. An optional /content/e22_stage.txt ("NAME DICTS...")
 restricts the dictionaries, e.g. "pt pt" while the Spanish one cannot be built yet; markers become done_PART_NAME."""
 import subprocess
 import tarfile
@@ -39,7 +39,7 @@ case MODE_HERE in
   full) O=outputs/e22 ;;
   smoke_fr) O=outputs/e22fr_smoke; export E22_LANG=fr E22_SPLITS=dev E22_PAGES=1 ;;
   full_fr) O=outputs/e22fr; export E22_LANG=fr ;;
-  smoke_gm) O=outputs/e22gm_smoke; export E22_SET=germana E22_GERMANA=/content/germana_dl/germana.tar.gz E22_PAGES=10 ;;  # GERMANA pages keep their real numbers (10, 20, ...)
+  smoke_gm) O=outputs/e22gm_smoke; export E22_SET=germana E22_GERMANA=/content/germana_dl/germana.tar.gz E22_PAGES=10 ;;  # pseudo-page 10 = source page Im0100 (pages are numbered by position in the sample)
   full_gm) O=outputs/e22gm; export E22_SET=germana E22_GERMANA=/content/germana_dl/germana.tar.gz ;;
 esac
 # optional stage: /content/e22_stage.txt = "NAME DICTS..." restricts the dictionaries; done markers carry NAME

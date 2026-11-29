@@ -232,12 +232,18 @@ def main() -> None:
     xcfs = stream_members(args.archive, re.compile(r'GERMANA\.[1-7]\.tgz'), wanted, 'xcf')
     txts = stream_members(args.archive, re.compile(r'GERMANA\.0\.tgz'), wanted, 'txt')
     base = args.out / args.split
+    if (base / 'pages.json').exists():  # stale page files would be picked up by the scorer's page discovery
+        raise SystemExit(f'{base} already holds a prepared split; remove it first')
     for sub in ('lines', 'references', 'references_visible', 'images'):
         (base / sub).mkdir(parents=True, exist_ok=True)
-    pages, checks, all_rows = {}, {}, []
-    for number, source in enumerate(sorted(xcfs), 1):
+    pages, checks, all_rows, page_map, empty = {}, {}, [], {}, []
+    for number, source in enumerate(sorted(xcfs), 1):  # page number = position in the sample (1 = Im0010)
         rows, crops, checks[f'Mss-95_Im{source:04d}'] = page_lines(args, source, xcfs[source], txts.get(source),
                                                                    len(all_rows))
+        if not rows:  # blank page or no baselines: nothing to score (an empty reference breaks the block bootstrap)
+            empty.append(f'Mss-95_Im{source:04d}')
+            continue
+        page_map[str(number)] = f'Mss-95_Im{source:04d}'
         write_page(base, number, rows, crops)
         pages[str(number)] = [r['id'] for r in rows]
         all_rows += rows
@@ -246,7 +252,8 @@ def main() -> None:
     (base / 'pages.json').write_text(json.dumps(pages, indent=1))
     manifest = {'archive_sha256': digest, 'license': 'CC BY-NC 3.0 (COPYING in the archive)', 'params': {
         k: (str(v) if isinstance(v, Path) else v) for k, v in vars(args).items()}, 'pages_wanted': len(wanted),
-        'pages_found': len(xcfs), 'missing': sorted(wanted - set(xcfs)), 'page_checks': checks,
+        'pages_found': len(xcfs), 'missing': sorted(wanted - set(xcfs)), 'pages_without_lines': empty,
+        'page_map': page_map, 'page_checks': checks,
         'splits': {args.split: {'lines': len(all_rows), 'pages': len(pages),
                                 'words': sum(len(r['reference'].split()) for r in all_rows),
                                 'languages': dict(Counter(r['language'] for r in all_rows)),

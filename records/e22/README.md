@@ -242,3 +242,14 @@ Record: `smoke_20261129_es/` (fill and build logs, manifests with per-book sha25
   weight 8 (34,641,090 tokens; 2,069,808 bigrams, 3,250,874 trigrams). Full hashes in `smoke_20261129_es/dict.sha256`.
 - Lexicon coverage of the visible reference tokens: `es` 93.31% on test (94.16 dev, 94.19 train), `pt` 81.64%.
 The smoke numbers (one pseudo-page per split) are a pipeline check only and are not reported as results.
+
+## Note, 2026-11-29 (GERMANA smoke; before the full GERMANA decode)
+
+- Smoke (code 0da1402, sample page 10 = source page Im0100): data 42 s for all 76 sampled pages (peak RSS 1.15 GB),
+  export 22 s, decode 242 s for the six P6 runs on one page. Full decode estimate: 4–5 h on the VM's 2 cores.
+- Nine sampled pages have no transcribed lines: eight blank pages (Im0160, 0180, 0310, 0540, 0570, 0730, 0750,
+  0760) and Im0740, whose plain-text transcription has text but whose xcf holds no baselines (it cannot be cropped).
+  An empty reference makes `block_bootstrap.py` produce an error block with no length block, so the preparer now
+  skips pages without lines and lists them in the manifest (`pages_without_lines`). Page numbers stay the position
+  in the sample (1 = Im0010; `page_map` in the manifest). The evaluation set is therefore 67 pages, 1,941 lines,
+  19,279 words, the same lines as before the change.
