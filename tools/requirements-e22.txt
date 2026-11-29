@@ -1,0 +1,4 @@
+# E22 data preparation (tools/e22_prepare_catmus.py): read the CATMuS Modern parquet shards from the Hugging Face Hub.
+# Installed on top of requirements.txt (transformers 4.57.1 accepts huggingface-hub >=0.34,<1.0).
+pyarrow==21.0.0
+huggingface_hub==0.35.3

@@ -1,0 +1,122 @@
+#!/bin/bash
+# E22 (records/e22/README.md): Spanish handwriting (CATMuS Modern, Spanish handwritten lines) read by recognizers and
+# P6 frozen on the Portuguese book, with only the dictionary swapped (configs/e22/<rec>_<dict>.json).
+#   bash tools/run_e22.sh PART OUT [DEVICE]
+#   PART data    download CATMuS Modern, keep Spanish handwritten lines, pseudo-pages (tools/e22_prepare_catmus.py)
+#   PART dict    build the Spanish lexicon + trigram LM by the Portuguese rule (Gutenberg es, authors born
+#                1790-1875, alive after 1850): es_hist_gutenberg_w1 and, with the train transcriptions at weight 8,
+#                es_hist_gutenberg_catmus8 (its LM only is used)
+#   PART choose  input format per recognizer (bbox / baseline) by P0 CER on the validation split only
+#   PART export  posteriors of validation and test with the chosen format
+#   PART decode  P0 and P6 for every dictionary (E22_JOBS parallel processes, one thread each)
+#   PART score   score every decode against the split's references (no text rules: they are off in configs/e22)
+#   PART pairs   word-block bootstrap of the planned contrasts, then tools/e22_report.py
+# Smoke: E22_SMOKE=1 runs R0 only, one validation pseudo-page, P0 and P6-pt.
+set -euo pipefail
+PART=$1; OUT=$2; DEV=${3:-cpu}
+PY=${PY:-python}
+D=${E22_DATA:-data_e22/catmus_spa}
+RECS=${E22_RECS:-r0_medium r1_st_c1m r3_mccatmus}
+DICTS=${E22_DICTS:-pt es est}
+SPLITS=${E22_SPLITS:-validation test}
+JOBS=${E22_JOBS:-2}
+PAGES=${E22_PAGES:-all}
+mkdir -p "$OUT"
+line_type() { $PY -c "import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])" "$OUT/line_type.json" "$1"; }
+
+case $PART in
+data)
+  $PY tools/e22_prepare_catmus.py --out "$D" ${E22_PREP_ARGS:-} 2>&1 | tee "$OUT/prepare.log" | tail -8
+  cp "$D/manifest.json" "$OUT/data_manifest.json"
+  ;;
+dict)
+  common=(--language es --born-min 1790 --born-max 1875 --alive-after 1850 --sources models/lexicon/sources/gutenberg_es)
+  $PY tools/build_period_lexicon.py "${common[@]}" --out models/lexicon/es_hist_gutenberg_w1.txt 2>&1 \
+      | tee "$OUT/dict_es.log" | tail -3
+  $PY tools/build_period_lexicon.py "${common[@]}" --book-texts "$D/train_text" --book-weight 8 \
+      --out models/lexicon/es_hist_gutenberg_catmus8.txt 2>&1 | tee "$OUT/dict_est.log" | tail -3
+  cp models/lexicon/es_hist_gutenberg_w1.manifest.json models/lexicon/es_hist_gutenberg_catmus8.manifest.json "$OUT/"
+  sha256sum models/lexicon/es_hist_gutenberg_w1.txt models/lexicon/es_hist_gutenberg_w1.ngrams.npz \
+      models/lexicon/es_hist_gutenberg_catmus8.ngrams.npz | tee "$OUT/dict.sha256"
+  ;;
+choose)
+  for r in $RECS; do
+    c=configs/e22/${r}_pt.json
+    $PY setup_pipeline.py --skip-install --config "$c"
+    for lt in bbox baseline; do
+      W=$OUT/choose/$r/$lt
+      $PY tools/export_line_posteriors.py --config "$c" --data "$D/validation" --pages "$PAGES" --line-type $lt \
+          --device "$DEV" --out "$W/post"
+      $PY tools/greedy_lines.py --posteriors "$W/post" --out "$W/p0"
+      $PY tools/score_lines.py --lines "$W/p0/lines.json" --config "$c" --images "$D/validation/images" \
+          --references "$D/validation/references" --out "$W/score"
+    done
+  done
+  $PY - "$OUT" $RECS <<'EOF'
+import json, sys
+from pathlib import Path
+out, recs = Path(sys.argv[1]), sys.argv[2:]
+cer = {r: {lt: json.loads((out / 'choose' / r / lt / 'score/result.json').read_text())['corpus']['cer_norm']
+           for lt in ('bbox', 'baseline')} for r in recs}
+choice = {r: min(c, key=c.get) for r, c in cer.items()}
+(out / 'line_type.json').write_text(json.dumps(choice, indent=1))
+(out / 'line_type_cer.json').write_text(json.dumps(cer, indent=1))
+for r in recs:
+    print('CHOOSE', r, {k: round(100 * v, 2) for k, v in cer[r].items()}, '->', choice[r])
+EOF
+  ;;
+export)
+  for r in $RECS; do
+    c=configs/e22/${r}_pt.json; lt=$(line_type "$r")
+    $PY setup_pipeline.py --skip-install --config "$c"
+    for s in $SPLITS; do
+      $PY tools/export_line_posteriors.py --config "$c" --data "$D/$s" --pages "$PAGES" --line-type "$lt" \
+          --device "$DEV" --out "$OUT/post/$s/$r"
+    done
+  done
+  ;;
+decode)
+  export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+  for s in $SPLITS; do for r in $RECS; do
+    $PY tools/greedy_lines.py --posteriors "$OUT/post/$s/$r" --out "$OUT/dec/$s/$r/p0"
+  done; done
+  for s in $SPLITS; do for r in $RECS; do for d in $DICTS; do echo "$s $r $d"; done; done; done \
+    | xargs -P "$JOBS" -L1 bash -c '
+      s=$0; r=$1; d=$2; W='"$OUT"'/dec/$s/$r/p6_$d
+      [ -f "$W/lines.json" ] && exit 0
+      SECONDS=0
+      '"$PY"' tools/postcorr_from_posteriors.py --config configs/e22/${r}_$d.json --posteriors '"$OUT"'/post/$s/$r \
+          --out "$W" > "$W.log" 2>&1 || { echo "FAILED $s $r $d"; tail -5 "$W.log"; exit 1; }
+      echo "DECODED $s $r p6_$d ${SECONDS}s"'
+  ;;
+score)
+  for s in $SPLITS; do for r in $RECS; do
+    $PY tools/score_lines.py --lines "$OUT/dec/$s/$r/p0/lines.json" --config "configs/e22/${r}_pt.json" \
+        --images "$D/$s/images" --references "$D/$s/references" --out "$OUT/score/$s/$r/p0"
+    for d in $DICTS; do
+      [ -f "$OUT/dec/$s/$r/p6_$d/lines.json" ] || continue
+      $PY tools/score_lines.py --lines "$OUT/dec/$s/$r/p6_$d/lines.json" --config "configs/e22/${r}_$d.json" \
+          --no-rules --images "$D/$s/images" --references "$D/$s/references" --out "$OUT/score/$s/$r/p6_$d"
+    done
+  done; done
+  ;;
+pairs)
+  for s in $SPLITS; do
+    pages=$($PY -c "import json,sys; print(','.join(sorted(json.load(open(sys.argv[1])), key=int)))" "$D/$s/pages.json")
+    {
+      for r in $RECS; do
+        echo "$r/p6_es $r/p0"; echo "$r/p6_es $r/p6_pt"; echo "$r/p6_est $r/p6_es"; echo "$r/p6_est $r/p0"
+      done
+      echo "r3_mccatmus/p6_est r0_medium/p6_est"; echo "r0_medium/p6_est r1_st_c1m/p6_est"
+      echo "r3_mccatmus/p6_est r1_st_c1m/p6_est"
+    } | while read -r a b; do
+      [ -f "$OUT/score/$s/$a/result.json" ] && [ -f "$OUT/score/$s/$b/result.json" ] || continue
+      name="${a//\//.}__${b//\//.}"
+      $PY tools/block_bootstrap.py --a "$OUT/score/$s/$a" --b "$OUT/score/$s/$b" --pages "$pages" \
+          --images "$D/$s/images" --references "$D/$s/references" --out "$OUT/pairs/$s/$name.json"
+    done
+  done
+  $PY tools/e22_report.py --run "$OUT" --data "$D"
+  ;;
+*) echo "unknown part $PART"; exit 1 ;;
+esac
