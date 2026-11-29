@@ -324,3 +324,18 @@ document, not a tested dependence. GERMANA, the unseen-hand condition, is the te
   `es_hist_gutenberg_w1.ngrams.npz`, `es_hist_gutenberg_catmus8.ngrams.npz` and both build manifests. Their sha256
   values are registered in `setup_pipeline.py`. A rebuild from the catalog and dump revision gives the same bytes:
   two builds on two VMs matched.
+
+## French dictionaries and data (smoke, 2026-11-29; code 0329344 on `e22cpu`)
+
+Record: `smoke_20261129_fr/`.
+- Data: dev 372 lines (3 documents, 17 pseudo-pages, 2,163 words); test 1,394 lines (3 documents, 57 pseudo-pages,
+  8,453 words); train text 27,722 lines (155,072 words), used only in the `frt` LM.
+- Books: the rule matches 2,923 French books and the cap draws 400 (seed 0). The HF dump holds 304 of the 400; the
+  other 96 are absent from its French shards, and no book was drawn in their place. The draw stays as written, and
+  the plan says "at most 400". Peak RSS of the dictionary part 5.4 GB (five dump shards).
+- `fr` lexicon sha256 75647a1d…839a (122,444 words, 23,112,434 tokens); LM `fr_hist_gutenberg_w1.ngrams.npz`
+  aebef9d9…4516; `frt` LM `fr_hist_gutenberg_catmus8.ngrams.npz` d023f543…80df (24,214,402 tokens). Full hashes in
+  `dict.sha256`.
+- Line format: baseline for all three (the only option).
+- Lexicon coverage of the visible reference tokens on test: `fr` 93.80%, `pt` 80.96%.
+- Smoke numbers (one dev pseudo-page) are a pipeline check only. Full French run launched right after, on `e22cpu`.

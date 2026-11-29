@@ -1,0 +1,19 @@
+{
+  "wer_a": 17.346938775510203,
+  "wer_b": 33.673469387755105,
+  "dwer": -16.3265306122449,
+  "ci95": [
+    -24.0,
+    -9.18
+  ],
+  "p_signflip": 0.0086991300869913,
+  "blocks": 10,
+  "pages_won_tied_lost": [
+    1,
+    0,
+    0
+  ],
+  "a": "outputs/e22fr_smoke/score/dev/r3_mccatmus/p6_fr",
+  "b": "outputs/e22fr_smoke/score/dev/r3_mccatmus/p6_pt",
+  "block": 10
+}

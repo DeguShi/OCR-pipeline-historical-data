@@ -1,0 +1,50 @@
+INFO downloading models/10.5281_zenodo.21788410/medium.safetensors
+INFO ok models/10.5281_zenodo.21788410/medium.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 12:54:32,919 page 1: 25 lines
+2026-11-29 12:54:32,920 1 pages, 25 lines (0 empty) in 44s
+2026-11-29 12:54:35,424 1 pages, 25 lines
+WER norm 55.10% | CER norm 18.27% -> outputs/e22fr_smoke/choose/r0_medium/baseline/score
+INFO downloading models/finetuned/st_c1m.safetensors
+INFO ok models/finetuned/st_c1m.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 12:55:30,260 page 1: 25 lines
+2026-11-29 12:55:30,260 1 pages, 25 lines (0 empty) in 43s
+2026-11-29 12:55:32,577 1 pages, 25 lines
+WER norm 84.69% | CER norm 44.04% -> outputs/e22fr_smoke/choose/r1_st_c1m/baseline/score
+INFO downloading models/10.5281_zenodo.13788177/mccatmus.mlmodel
+INFO ok models/10.5281_zenodo.13788177/mccatmus.mlmodel
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 12:56:02,891 /content/venv/lib/python3.12/site-packages/kraken/models/ctc.py:99: UserWarning: Using legacy polygon extractor, as the model was not trained with the new method. Please retrain your model to get speed improvement.
+  warnings.warn('Using legacy polygon extractor, as the model was '
+
+2026-11-29 12:56:12,348 page 1: 25 lines
+2026-11-29 12:56:12,349 1 pages, 25 lines (0 empty) in 10s
+2026-11-29 12:56:14,369 1 pages, 25 lines
+WER norm 16.33% | CER norm 7.12% -> outputs/e22fr_smoke/choose/r3_mccatmus/baseline/score
+	Command being timed: "bash tools/run_e22.sh choose outputs/e22fr_smoke cpu"
+	User time (seconds): 139.62
+	System time (seconds): 8.03
+	Percent of CPU this job got: 76%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:13.84
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1150140
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1817
+	Minor (reclaiming a frame) page faults: 1482158
+	Voluntary context switches: 7541
+	Involuntary context switches: 16928
+	Swaps: 0
+	File system inputs: 555152
+	File system outputs: 417600
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,338 @@
+{
+ "repo": "CATMuS/modern",
+ "revision_asked": "a23ea5136db7512c1d9ef08698aac8335c3e3be0",
+ "revision": "a23ea5136db7512c1d9ef08698aac8335c3e3be0",
+ "hub_split": "train",
+ "language": "fra",
+ "century": "18",
+ "writing": "handwritten",
+ "split_col": "",
+ "page_lines": 25,
+ "filters": [
+  "writing_type=handwritten"
+ ],
+ "normalization": "NFC; visible = minus ^ ~ [ ] ⟦ ⟧",
+ "shards": [
+  {
+   "file": "data/dev/L<fra>.C<18>.T<handwritten>.Montreal__BAnQ_P1_S3_SS1_P19.H<19a98>.Part<0>.parquet",
+   "sha256": "0b8af25cd7457e7ea9d17d83d4413280f5ced759192cdda26fac707930ac5d02"
+  },
+  {
+   "file": "data/dev/L<fra>.C<18>.T<handwritten>.Paris__BnF__GE_EE_7706__1_.H<58c16>.Part<0>.parquet",
+   "sha256": "987d60783ff5239ace167e4f92f0f813deaeab5e0790c2504977d5fa1aeee42f"
+  },
+  {
+   "file": "data/dev/L<fra>.C<18>.T<handwritten>.Paris__BnF__NAF_12303_1.H<c8d44>.Part<0>.parquet",
+   "sha256": "f7515b737af3c6479fb5314453eb640c8ebf81dcdb31c33144f9e183edded65e"
+  },
+  {
+   "file": "data/test/L<fra>.C<18>.T<handwritten>.Paris__BnF__NAF_18192.H<fa838>.Part<0>.parquet",
+   "sha256": "8a3ce2cffba2840c4e28f6d6fc85d988bc47da987385c0b03ceaa1db085230af"
+  },
+  {
+   "file": "data/test/L<fra>.C<18>.T<handwritten>.Paris__BnF__NAF_24228.H<d5ac6>.Part<0>.parquet",
+   "sha256": "016152494129d3943319a27f6df000f9f957f0a4167300c6515d560dadc614a8"
+  },
+  {
+   "file": "data/test/L<fra>.C<18>.T<handwritten>.Washington_D_C___Smithsonian_Inst___MSS_001705_B.H<2375f>.Part<0>.parquet",
+   "sha256": "059cc801efc1e72960ab3a1a2f736830107bf969c43d4393cd5f2cd5224a98d9"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Montreal__BAnQ_P1_S3_SS2_P118.H<ae604>.Part<0>.parquet",
+   "sha256": "0d7c4ce86073c1fa4025120757348ae86620a4110bf13525b828361c7cf57072"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Montreal__BAnQ_P1_S3_SS2_P150.H<20d8e>.Part<0>.parquet",
+   "sha256": "acfc0b62995103abf7ccc40ea6ae940f08f7d578f3f991df5299cd1773f9e503"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Montreal__BAnQ_P1_S8_P1.H<475d9>.Part<0>.parquet",
+   "sha256": "8c8372c94b8cc6361b6ed714357bf5d2aff89ff5f1b99d6292cd485ce0c7c168"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AD75__D1U10_386.H<d4c8f>.Part<0>.parquet",
+   "sha256": "31d4a2499dcdaf9ceda8fcd18619f57a51f20832cea5c890728452efafef76f6"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AD75__D1U10_386.H<d4c8f>.Part<1>.parquet",
+   "sha256": "fd57a6ef9577e32ecf6a7f1c5072b3ecf10e920669ec04391fdbaffe023cd553"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AD75__D1U10_405.H<cff1d>.Part<0>.parquet",
+   "sha256": "deec2fd2763557c7eb8a896665655abe7b5099ead4e964c0bf11c8dc1ec1206d"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AD75__D1U10_405.H<cff1d>.Part<1>.parquet",
+   "sha256": "31ba14f690352ee0f55a6956e9b033bb095efbc4ca924bef4d0328d2dbf40285"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_CM_MC_SD_nobs_random_sample_1.H<4f34b>.Part<0>.parquet",
+   "sha256": "7dba2896f1e3d41e43e610ef2dac1ee1a17b53bdf07855405d69430c8e1385f4"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_CM_MC_SD_nobs_random_sample_1.H<4f34b>.Part<1>.parquet",
+   "sha256": "3f57c3561b780babc0eb96ebf472aa3c69c0e6da9e5efa9d1a21495ff330ffae"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_CM_MC_SD_nobs_random_sample_1.H<4f34b>.Part<2>.parquet",
+   "sha256": "96a7734bff6501a36e54b8bf5281f59b44960f4718e3f277af9fa26a3cd808db"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_CM_nobs_random_sample_1.H<096ec>.Part<0>.parquet",
+   "sha256": "b5ac7d0fc0ef42eb49a3c5ad1da6b7a38204f6015135fb55869b48459af5c009"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_CM_nobs_random_sample_1.H<096ec>.Part<1>.parquet",
+   "sha256": "6f46e17a704efc8e0c62ea56da08dc899f28fdc34a09aa7d823fb48528b8ebd1"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_CM_nobs_random_sample_1.H<096ec>.Part<2>.parquet",
+   "sha256": "b907c3ea36555a4aa8ff63dbde4e19ae9058f0d6a8b751efd30a8a6fe2b9311e"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_CM_nobs_random_sample_3.H<d96a9>.Part<0>.parquet",
+   "sha256": "e38646132af44e1a9f555ea4638540b703db373a7154e5ec4e22e8fcae341796"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_CM_nobs_random_sample_3.H<d96a9>.Part<1>.parquet",
+   "sha256": "f64fa3c9638ee15e8037334e21470920e40a55df3b687ec0fa1b6178b5cdee99"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_CM_nobs_random_sample_3.H<d96a9>.Part<2>.parquet",
+   "sha256": "274a07072557ba30e17a8db299aec081452b7354e3b53e0f455c75d1c0cbdc03"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_RE_XLVIII_19.H<66163>.Part<0>.parquet",
+   "sha256": "0d939d536cb51550dc2672f0545d148b0d6cf3e0f8596c61496abcb221dfd9c3"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__AN__MC_RE_XLVIII_22.H<dccfa>.Part<0>.parquet",
+   "sha256": "45bcd9702f8876a96138cdad82b701cfef3fbac991686ecdb8904e9e16f79c3f"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__BnF__NAF_10308.H<20729>.Part<0>.parquet",
+   "sha256": "0b1bccb35558698b569722669e039e33fa298b68db259dbf13f872b844d566a5"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Paris__BnF__NAF_13508.H<a4127>.Part<0>.parquet",
+   "sha256": "c896e51fefa129ff3183b823de5c012414ddd4d1c080ffc57c4c1079af71e286"
+  },
+  {
+   "file": "data/train/L<fra>.C<18>.T<handwritten>.Vincennes__SHD__CHA_GR_8_J_221.H<e5e0a>.Part<0>.parquet",
+   "sha256": "83857637a69a566ea01d3216fc4ebccf4ae4b3f3e0b7451535e38209b0de7b0d"
+  }
+ ],
+ "rows_per_split": {
+  "dev": 372,
+  "test": 1394,
+  "train": 27722
+ },
+ "splits": {
+  "dev": {
+   "lines": 372,
+   "documents": 3,
+   "pages": 17,
+   "words": 2163,
+   "lines_with_markup": 39,
+   "chars": {
+    " ": 1791,
+    "e": 1598,
+    "s": 827,
+    "a": 769,
+    "n": 687,
+    "t": 683,
+    "i": 683,
+    "r": 638,
+    "u": 629,
+    "l": 595,
+    "o": 522,
+    "d": 333,
+    "m": 287,
+    "p": 270,
+    "c": 265,
+    "v": 176,
+    ",": 160,
+    "é": 153,
+    "'": 108,
+    "q": 105,
+    "f": 104,
+    "h": 103,
+    "b": 94,
+    "g": 91,
+    ".": 65,
+    "j": 51,
+    "à": 39,
+    "x": 37,
+    "⟦": 35,
+    "⟧": 35,
+    "N": 27,
+    "C": 27,
+    "-": 27,
+    "J": 25,
+    "M": 23,
+    "y": 22,
+    "P": 13,
+    "L": 12,
+    ":": 12,
+    "A": 12,
+    ";": 12,
+    "1": 12,
+    "B": 11,
+    "ê": 11,
+    "2": 9,
+    "è": 9,
+    "z": 8,
+    "H": 8,
+    "T": 7,
+    "S": 7,
+    "D": 7,
+    "^": 7,
+    "E": 7,
+    "8": 6,
+    "4": 6,
+    "â": 6,
+    "Q": 5,
+    "ç": 5,
+    "5": 5,
+    "6": 5,
+    "R": 4,
+    "3": 4,
+    "?": 4,
+    "O": 4,
+    "I": 4,
+    "7": 4,
+    "û": 3,
+    "V": 3,
+    "0": 3,
+    "U": 3,
+    "F": 3,
+    "&": 2,
+    "!": 2,
+    "\"": 2,
+    "9": 2,
+    "w": 2,
+    "G": 2,
+    "î": 2,
+    "(": 1,
+    ")": 1,
+    "ä": 1,
+    "Z": 1,
+    "[": 1,
+    "ù": 1,
+    "k": 1,
+    "W": 1,
+    "ô": 1
+   }
+  },
+  "test": {
+   "lines": 1394,
+   "documents": 3,
+   "pages": 57,
+   "words": 8453,
+   "lines_with_markup": 64,
+   "chars": {
+    " ": 7059,
+    "e": 5470,
+    "s": 2543,
+    "a": 2481,
+    "r": 2465,
+    "t": 2326,
+    "u": 2280,
+    "n": 2167,
+    "i": 2114,
+    "l": 2013,
+    "o": 1983,
+    "d": 1265,
+    ".": 1109,
+    "c": 1063,
+    "p": 935,
+    "m": 755,
+    "v": 599,
+    "f": 428,
+    "é": 384,
+    "'": 356,
+    "q": 335,
+    "g": 323,
+    ",": 318,
+    "b": 308,
+    "h": 306,
+    "x": 178,
+    "1": 134,
+    "j": 118,
+    "(": 107,
+    ")": 107,
+    "L": 100,
+    "y": 90,
+    "-": 86,
+    "à": 85,
+    "è": 78,
+    "6": 72,
+    "2": 64,
+    "C": 62,
+    "E": 60,
+    "3": 59,
+    "P": 58,
+    "4": 56,
+    "!": 51,
+    "D": 50,
+    "I": 49,
+    "F": 45,
+    "A": 44,
+    "M": 42,
+    "J": 41,
+    "z": 40,
+    "^": 40,
+    "ê": 36,
+    "8": 35,
+    "⟧": 34,
+    "⟦": 34,
+    "V": 34,
+    "5": 34,
+    "\"": 33,
+    "B": 32,
+    "?": 30,
+    "9": 30,
+    "Q": 28,
+    "S": 28,
+    "7": 27,
+    "N": 25,
+    ";": 23,
+    "O": 23,
+    "â": 22,
+    "0": 21,
+    "H": 19,
+    "T": 17,
+    ":": 16,
+    "G": 15,
+    "ô": 13,
+    "R": 11,
+    "î": 7,
+    "ù": 6,
+    "[": 6,
+    "]": 6,
+    "U": 5,
+    "ç": 5,
+    "/": 5,
+    "K": 5,
+    "û": 4,
+    "Ô": 3,
+    "ë": 3,
+    "É": 2,
+    "&": 2,
+    "Z": 2,
+    "ï": 1,
+    "Ê": 1,
+    "+": 1,
+    "W": 1,
+    "ā": 1,
+    "_": 1,
+    "ñ": 1,
+    "Y": 1
+   }
+  },
+  "train": {
+   "text_lines": 27722,
+   "text_words": 155072
+  }
+ }
+}

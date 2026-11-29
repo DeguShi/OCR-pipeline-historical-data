@@ -1,0 +1,5 @@
+2026-11-29 12:51:12,458 3252 books in 5 shard(s) of manu/project_gutenberg (0 conflicting duplicates)
+2026-11-29 12:51:13,497 CHECK 799 catalog title 'De la terre à la lune: trajet direct en 97 heures 20 minutes' | dump text '\ufeffThe Project Gutenberg EBook of De la terre à la lune, by Jules Verne This eBook is for the use of anyone anywhere at no cost and with almost no restrictions wh'
+2026-11-29 12:51:13,497 CHECK 2650 catalog title 'Du côté de chez Swann' | dump text '\ufeffThe Project Gutenberg eBook of Du Côté de Chez Swann, by Marcel Proust This eBook is for the use of anyone anywhere in the United States and most other parts o'
+2026-11-29 12:51:13,497 CHECK 2999 catalog title "A l'ombre des jeunes filles en fleurs — Deuxième partie" | dump text "\ufeffProject Gutenberg's A l'ombre des jeunes filles en fleurs (Deuxième partie), by Marcel Proust This eBook is for the use of anyone anywhere at no cost and with "
+2026-11-29 12:51:13,501 FILL selected 400 (matched 2923): written 304, already cached 0, missing 96

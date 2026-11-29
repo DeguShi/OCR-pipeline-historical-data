@@ -1,0 +1,41 @@
+INFO ok models/10.5281_zenodo.21788410/medium.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 12:57:08,831 page 1: 25 lines
+2026-11-29 12:57:08,832 1 pages, 25 lines (0 empty) in 44s
+INFO ok models/finetuned/st_c1m.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 12:58:06,162 page 1: 25 lines
+2026-11-29 12:58:06,163 1 pages, 25 lines (0 empty) in 41s
+INFO ok models/10.5281_zenodo.13788177/mccatmus.mlmodel
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 12:58:16,162 /content/venv/lib/python3.12/site-packages/kraken/models/ctc.py:99: UserWarning: Using legacy polygon extractor, as the model was not trained with the new method. Please retrain your model to get speed improvement.
+  warnings.warn('Using legacy polygon extractor, as the model was '
+
+2026-11-29 12:58:25,460 page 1: 25 lines
+2026-11-29 12:58:25,460 1 pages, 25 lines (0 empty) in 9s
+	Command being timed: "bash tools/run_e22.sh export outputs/e22fr_smoke cpu"
+	User time (seconds): 123.21
+	System time (seconds): 6.94
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:12.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1124348
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1589760
+	Voluntary context switches: 64
+	Involuntary context switches: 18842
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
