@@ -132,3 +132,6 @@ recognizers have probably been trained on this hand and on most of these lines.*
   source dataset and checked against R0's list; a document found there is reported as seen.
 - A clean Spanish test needs 19th-c. Spanish handwriting absent from R0's (and McCATMuS's) training data: searched
   next; candidates must be traced the same way.
+- Full stage `pt` launched 2026-11-29 (code c211ac6, free T4, 2 vCPU). Estimate from the smoke: P6 ~28–39 s per
+  25-line page, about 270 P6 page-runs over 2 processes, so ~1.5–2 h with export and scoring; peak RSS seen 2.3 GB
+  (data) and 0.7 GB (decode).
