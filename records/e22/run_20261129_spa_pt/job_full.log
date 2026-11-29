@@ -1,0 +1,38 @@
+LOGSTART
+PART setup 0s
+2026-11-29 06:55:40,241 train: 3165 rows kept from 2 shard(s)
+2026-11-29 06:58:55,386 SPLIT dev {'lines': 149, 'documents': 1, 'pages': 6, 'words': 1067, 'lines_with_markup': 22}
+2026-11-29 06:58:55,386 SPLIT test {'lines': 152, 'documents': 1, 'pages': 7, 'words': 1059, 'lines_with_markup': 17}
+2026-11-29 06:58:55,386 SPLIT train {'lines': 2864, 'documents': 1, 'pages': 115, 'words': 19161, 'lines_with_markup': 329, 'text_lines': 2864, 'text_words': 19161}
+PART data_pt 201s (dictionaries: pt)
+  data 	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:20.63
+  data 	Maximum resident set size (kbytes): 2080760
+CHOOSE r0_medium {'baseline': 6.94} -> baseline
+CHOOSE r1_st_c1m {'baseline': 15.38} -> baseline
+CHOOSE r3_mccatmus {'baseline': 26.49} -> baseline
+PART choose_pt 74s (dictionaries: pt)
+  choose 	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:14.14
+  choose 	Maximum resident set size (kbytes): 1685556
+PART export_pt 645s (dictionaries: pt)
+  export 	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:45.19
+  export 	Maximum resident set size (kbytes): 1852332
+DECODED dev r1_st_c1m p6_pt 225s
+DECODED dev r0_medium p6_pt 395s
+DECODED dev r3_mccatmus p6_pt 238s
+DECODED test r1_st_c1m p6_pt 223s
+DECODED test r0_medium p6_pt 399s
+DECODED test r3_mccatmus p6_pt 308s
+DECODED train r1_st_c1m p6_pt 4238s
+DECODED train r0_medium p6_pt 6025s
+PART decode_pt 6821s (dictionaries: pt)
+  decode 	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:53:40
+  decode 	Maximum resident set size (kbytes): 685976
+PART score_pt 3s (dictionaries: pt)
+  score 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.39
+  score 	Maximum resident set size (kbytes): 26532
+PART pairs_pt 3s (dictionaries: pt)
+  pairs 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.53
+  pairs 	Maximum resident set size (kbytes): 509920
+JOB_OK
+
+[exited with code 0]

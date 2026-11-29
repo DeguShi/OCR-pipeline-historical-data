@@ -1,0 +1,62 @@
+INFO ok models/10.5281_zenodo.21788410/medium.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 06:59:06,429 page 1: 25 lines
+2026-11-29 06:59:10,609 page 2: 25 lines
+2026-11-29 06:59:13,187 page 3: 25 lines
+2026-11-29 06:59:15,375 page 4: 25 lines
+2026-11-29 06:59:17,508 page 5: 25 lines
+2026-11-29 06:59:20,343 page 6: 24 lines
+2026-11-29 06:59:20,344 6 pages, 149 lines (0 empty) in 18s
+2026-11-29 06:59:21,928 6 pages, 149 lines
+WER norm 27.18% | CER norm 6.94% -> outputs/e22/choose/r0_medium/baseline/score
+INFO ok models/finetuned/st_c1m.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 06:59:32,508 page 1: 25 lines
+2026-11-29 06:59:35,419 page 2: 25 lines
+2026-11-29 06:59:37,665 page 3: 25 lines
+2026-11-29 06:59:39,887 page 4: 25 lines
+2026-11-29 06:59:42,192 page 5: 25 lines
+2026-11-29 06:59:44,304 page 6: 24 lines
+2026-11-29 06:59:44,304 6 pages, 149 lines (0 empty) in 15s
+2026-11-29 06:59:45,981 6 pages, 149 lines
+WER norm 50.23% | CER norm 15.38% -> outputs/e22/choose/r1_st_c1m/baseline/score
+INFO ok models/10.5281_zenodo.13788177/mccatmus.mlmodel
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-29 06:59:53,409 /content/venv/lib/python3.12/site-packages/kraken/models/ctc.py:99: UserWarning: Using legacy polygon extractor, as the model was not trained with the new method. Please retrain your model to get speed improvement.
+  warnings.warn('Using legacy polygon extractor, as the model was '
+
+2026-11-29 06:59:56,033 page 1: 25 lines
+2026-11-29 06:59:58,689 page 2: 25 lines
+2026-11-29 07:00:01,747 page 3: 25 lines
+2026-11-29 07:00:03,936 page 4: 25 lines
+2026-11-29 07:00:06,133 page 5: 25 lines
+2026-11-29 07:00:08,097 page 6: 24 lines
+2026-11-29 07:00:08,097 6 pages, 149 lines (0 empty) in 15s
+2026-11-29 07:00:09,515 6 pages, 149 lines
+WER norm 67.95% | CER norm 26.49% -> outputs/e22/choose/r3_mccatmus/baseline/score
+	Command being timed: "bash tools/run_e22.sh choose outputs/e22 cuda:0"
+	User time (seconds): 68.23
+	System time (seconds): 5.05
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:14.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1685556
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 376
+	Minor (reclaiming a frame) page faults: 1027872
+	Voluntary context switches: 1078
+	Involuntary context switches: 9809
+	Swaps: 0
+	File system inputs: 47016
+	File system outputs: 8368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

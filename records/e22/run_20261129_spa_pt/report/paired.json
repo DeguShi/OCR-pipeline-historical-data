@@ -1,0 +1,154 @@
+[
+ {
+  "set": "dev",
+  "a": "r0_medium·p6_pt",
+  "b": "r0_medium·p0",
+  "wer_a": 47.29,
+  "wer_b": 27.18,
+  "dwer": 20.11,
+  "ci95": [
+   17.24,
+   22.98
+  ],
+  "p_signflip": 9.999000099990002e-05,
+  "pages_won_tied_lost": [
+   0,
+   0,
+   6
+  ],
+  "blocks": 111
+ },
+ {
+  "set": "dev",
+  "a": "r1_st_c1m·p6_pt",
+  "b": "r1_st_c1m·p0",
+  "wer_a": 50.41,
+  "wer_b": 50.23,
+  "dwer": 0.18,
+  "ci95": [
+   -2.76,
+   3.1
+  ],
+  "p_signflip": 0.9526047395260474,
+  "pages_won_tied_lost": [
+   2,
+   0,
+   4
+  ],
+  "blocks": 111
+ },
+ {
+  "set": "dev",
+  "a": "r3_mccatmus·p6_pt",
+  "b": "r3_mccatmus·p0",
+  "wer_a": 71.44,
+  "wer_b": 67.95,
+  "dwer": 3.49,
+  "ci95": [
+   0.72,
+   6.23
+  ],
+  "p_signflip": 0.017298270172982702,
+  "pages_won_tied_lost": [
+   1,
+   0,
+   5
+  ],
+  "blocks": 111
+ },
+ {
+  "set": "test",
+  "a": "r0_medium·p6_pt",
+  "b": "r0_medium·p0",
+  "wer_a": 46.18,
+  "wer_b": 27.56,
+  "dwer": 18.62,
+  "ci95": [
+   15.39,
+   21.83
+  ],
+  "p_signflip": 9.999000099990002e-05,
+  "pages_won_tied_lost": [
+   0,
+   0,
+   7
+  ],
+  "blocks": 110
+ },
+ {
+  "set": "test",
+  "a": "r1_st_c1m·p6_pt",
+  "b": "r1_st_c1m·p0",
+  "wer_a": 49.4,
+  "wer_b": 50.05,
+  "dwer": -0.65,
+  "ci95": [
+   -3.33,
+   1.94
+  ],
+  "p_signflip": 0.6747325267473253,
+  "pages_won_tied_lost": [
+   3,
+   1,
+   3
+  ],
+  "blocks": 110
+ },
+ {
+  "set": "test",
+  "a": "r3_mccatmus·p6_pt",
+  "b": "r3_mccatmus·p0",
+  "wer_a": 68.76,
+  "wer_b": 69.68,
+  "dwer": -0.92,
+  "ci95": [
+   -3.59,
+   1.74
+  ],
+  "p_signflip": 0.5417458254174583,
+  "pages_won_tied_lost": [
+   5,
+   0,
+   2
+  ],
+  "blocks": 110
+ },
+ {
+  "set": "train",
+  "a": "r0_medium·p6_pt",
+  "b": "r0_medium·p0",
+  "wer_a": 46.63,
+  "wer_b": 26.27,
+  "dwer": 20.36,
+  "ci95": [
+   19.65,
+   21.08
+  ],
+  "p_signflip": 9.999000099990002e-05,
+  "pages_won_tied_lost": [
+   0,
+   0,
+   115
+  ],
+  "blocks": 1999
+ },
+ {
+  "set": "train",
+  "a": "r1_st_c1m·p6_pt",
+  "b": "r1_st_c1m·p0",
+  "wer_a": 50.91,
+  "wer_b": 49.77,
+  "dwer": 1.14,
+  "ci95": [
+   0.49,
+   1.79
+  ],
+  "p_signflip": 0.0007999200079992001,
+  "pages_won_tied_lost": [
+   38,
+   5,
+   72
+  ],
+  "blocks": 1999
+ }
+]

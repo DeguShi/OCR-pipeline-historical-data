@@ -184,3 +184,36 @@ Consequences for the reading:
 - Added before any Spanish-dictionary decode (2026-11-29), description only: per recognizer and dictionary, the reference
   words P6 fixes and breaks against that recognizer's P0 (`tools/correction_analysis.py`, in the `pairs` part;
   `report/corrections.json`). It says which way a dictionary moves words, not whether a contrast is significant.
+
+## Results, stage pt (Spanish CATMuS, P0 and P6-pt), 2026-11-29
+
+Run: code `5659151`, free Colab T4 VM (2 vCPU), job "full data choose export decode score pairs" with stage `pt pt`.
+Record: `run_20261129_spa_pt/` (scores, lines, pairs, report, logs, tool sha256). Cost about 2.15 h of the VM:
+data 201 s, choose 74 s, export 645 s, decode 6,821 s (R0 train alone 6,025 s on one core), score and pairs 6 s;
+peak RSS 2.1 GB (data). Line format chosen on dev P0 CER: baseline for all three (the only option, note 3).
+
+This is the **seen-hand condition** (amendment 3): within-recognizer contrasts keep their meaning, absolute levels are
+not transfer. Normalized WER / CER (%), references as given; `report/report.md` has dev and the visible references.
+
+| split | recognizer | P0 | P6-pt | P6-pt − P0 ΔWER [CI95] | pages won/tied/lost |
+|---|---|---|---|---|---|
+| test (152 lines) | R0 medium | 27.56 / 6.78 | 46.18 / 14.08 | +18.62 [15.39, 21.83] | 0/0/7 |
+| test | R1 st_c1m | 50.05 / 15.29 | 49.40 / 16.00 | −0.65 [−3.33, 1.94] | 3/1/3 |
+| test | R3 McCATMuS | 69.68 / 25.41 | 68.76 / 28.30 | −0.92 [−3.59, 1.74] | 5/0/2 |
+| train (2,864 lines) | R0 medium | 26.27 / 6.59 | 46.63 / 14.38 | +20.36 [19.65, 21.08] | 0/0/115 |
+| train | R1 st_c1m | 49.77 / 15.42 | 50.91 / 17.16 | +1.14 [0.49, 1.79] | 38/5/72 |
+
+What this shows:
+- The Portuguese dictionary makes R0 much worse on Spanish, on every page of every split. For R1 and R3 on test,
+  P6-pt and P0 are not distinguishable. On the larger train set, R1 is worse with P6-pt by about one WER point.
+  CER rises with P6-pt for all three recognizers, R1 and R3 included.
+- R1 (R0 fine-tuned on the Portuguese book) reads this document about 22 WER points worse than R0 at P0, on test
+  and on train (point estimates; no paired test was planned for this contrast). Adapting to one Portuguese hand costs
+  on a hand that R0 has probably seen.
+- R3 is far worse than R0 (CER 25.4 vs 6.8 on test), although it is built on CATMuS. Not explained yet. Candidate
+  causes, untested: the straight-baseline input on pre-cropped lines, or a normalization mismatch with CATMuS
+  references. It is checked on the smoke page only if a stage-es number depends on R3.
+- The Portuguese lexicon covers 81.6% of the visible reference tokens (test). Hypothesis for the R0 loss: R0's P6
+  configuration replaces aggressively (it was chosen where R0 makes many errors), so correct Spanish words outside
+  the lexicon are pulled to Portuguese neighbours. Stage es and the fixed/broken description test this directly.
+- The reading criterion (P6-es − P0 and P6-es − P6-pt) needs stage es; nothing about "helps" can be read yet.
