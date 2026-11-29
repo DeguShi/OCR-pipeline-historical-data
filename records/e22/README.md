@@ -217,3 +217,15 @@ What this shows:
   configuration replaces aggressively (it was chosen where R0 makes many errors), so correct Spanish words outside
   the lexicon are pulled to Portuguese neighbours. Stage es and the fixed/broken description test this directly.
 - The reading criterion (P6-es − P0 and P6-es − P6-pt) needs stage es; nothing about "helps" can be read yet.
+
+## Note, 2026-11-29 (stage es smoke; before any Spanish-dictionary number is read)
+
+- Book texts: the HF dump (`manu/project_gutenberg`, rev 164853d2) holds 499 of the 631 books the catalog rule
+  selects for `es`; the other 132 are absent from its Spanish shard. The `es` dictionaries are built from those 499
+  (`fill_es.log`, `hf_fill_es.json`). The gap comes from the dump, not from any choice of ours, and no book was
+  added from elsewhere. All 499 texts carry the Gutenberg start/end markers, which the builder strips. Lexicon
+  214,937 words from 34.5 M tokens. Some English stays inside the book bodies ("the" 11,283; "gutenberg" 514, about
+  one per book, from "Produced by" lines), the same artefact as in any dictionary this builder makes.
+- Run order changed: GERMANA (smoke, then full) runs before the full CATMuS stage es. GERMANA is the unseen-hand
+  condition, so it answers the question; CATMuS is the seen-hand condition and costs about 3.4 h of the free VM.
+  Nothing else in the plan changes.
