@@ -339,3 +339,18 @@ Record: `smoke_20261129_fr/`.
 - Line format: baseline for all three (the only option).
 - Lexicon coverage of the visible reference tokens on test: `fr` 93.80%, `pt` 80.96%.
 - Smoke numbers (one dev pseudo-page) are a pipeline check only. Full French run launched right after, on `e22cpu`.
+
+## Note, 2026-11-29 (full GERMANA lost before any number; rerun planned)
+
+- The free T4 VM `e22` was terminated by Colab at 10:58 UTC, 1 h 23 min into the GERMANA decode (job "full_gm data
+  export decode score pairs", code 48b2b0e). Nothing from that run had been pulled, so no full GERMANA number exists.
+  Only the smoke (page 10) is on disk, as a pipeline check.
+- Both free T4 VMs today lasted about 4 h 40 min to 4 h 50 min (01:28–06:07 and 06:07–10:58 UTC). A full GERMANA run
+  on one T4 VM (setup, export, then a 4–5 h decode) would not have fit in one VM lifetime anyway.
+- The watcher kept polling the absent session for six hours. It now exits with "SESSION LOST" when the session is no
+  longer listed.
+- Rerun, same plan and code path (HEAD of this branch, which adds only the `lang` part and the report table to what
+  48b2b0e ran). It runs on a fresh free CPU session after the French run releases `e22cpu`, because at 16:45 UTC a
+  second CPU session and a T4 were both refused. Insurance pulls happen after `export` and then about every 90 min
+  during `decode`. `decode` skips any decode whose `lines.json` exists, so a lost VM resumes from the last pull.
+  Estimate: ~1.5 h export on CPU, plus a 4–5 h decode.
