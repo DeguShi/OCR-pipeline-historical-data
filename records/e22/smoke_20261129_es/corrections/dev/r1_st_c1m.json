@@ -1,0 +1,47 @@
+{
+ "raw": "outputs/e22_smoke/score/dev/r1_st_c1m/p0",
+ "pages": [
+  1
+ ],
+ "runs": {
+  "p6_pt": {
+   "path": "outputs/e22_smoke/score/dev/r1_st_c1m/p6_pt",
+   "fixed": 16,
+   "broken": 19,
+   "kept_wrong": 73,
+   "kept_right": 80,
+   "words": 188,
+   "ins_raw": 4,
+   "ins_run": 4,
+   "fix_rate": 17.98,
+   "break_rate": 19.19,
+   "fixed_per_broken": 0.84
+  },
+  "p6_es": {
+   "path": "outputs/e22_smoke/score/dev/r1_st_c1m/p6_es",
+   "fixed": 35,
+   "broken": 8,
+   "kept_wrong": 54,
+   "kept_right": 91,
+   "words": 188,
+   "ins_raw": 4,
+   "ins_run": 4,
+   "fix_rate": 39.33,
+   "break_rate": 8.08,
+   "fixed_per_broken": 4.38
+  },
+  "p6_est": {
+   "path": "outputs/e22_smoke/score/dev/r1_st_c1m/p6_est",
+   "fixed": 35,
+   "broken": 8,
+   "kept_wrong": 54,
+   "kept_right": 91,
+   "words": 188,
+   "ins_raw": 4,
+   "ins_run": 4,
+   "fix_rate": 39.33,
+   "break_rate": 8.08,
+   "fixed_per_broken": 4.38
+  }
+ }
+}

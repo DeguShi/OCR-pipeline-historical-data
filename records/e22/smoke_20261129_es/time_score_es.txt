@@ -1,0 +1,49 @@
+WER norm 30.85% | CER norm 9.01% -> outputs/e22_smoke/score/dev/r0_medium/p0
+WER norm 29.26% | CER norm 8.81% -> outputs/e22_smoke/score/dev/r0_medium/p6_es
+WER norm 29.26% | CER norm 8.60% -> outputs/e22_smoke/score/dev/r0_medium/p6_est
+WER norm 34.44% | CER norm 9.30% -> outputs/e22_smoke/score_visible/dev/r0_medium/p0
+WER norm 31.67% | CER norm 8.99% -> outputs/e22_smoke/score_visible/dev/r0_medium/p6_es
+WER norm 31.67% | CER norm 8.77% -> outputs/e22_smoke/score_visible/dev/r0_medium/p6_est
+WER norm 49.47% | CER norm 16.67% -> outputs/e22_smoke/score/dev/r1_st_c1m/p0
+WER norm 35.11% | CER norm 13.00% -> outputs/e22_smoke/score/dev/r1_st_c1m/p6_es
+WER norm 35.11% | CER norm 13.00% -> outputs/e22_smoke/score/dev/r1_st_c1m/p6_est
+WER norm 53.33% | CER norm 17.34% -> outputs/e22_smoke/score_visible/dev/r1_st_c1m/p0
+WER norm 38.33% | CER norm 13.32% -> outputs/e22_smoke/score_visible/dev/r1_st_c1m/p6_es
+WER norm 38.33% | CER norm 13.32% -> outputs/e22_smoke/score_visible/dev/r1_st_c1m/p6_est
+WER norm 67.02% | CER norm 27.04% -> outputs/e22_smoke/score/dev/r3_mccatmus/p0
+WER norm 46.81% | CER norm 21.28% -> outputs/e22_smoke/score/dev/r3_mccatmus/p6_es
+WER norm 46.81% | CER norm 21.17% -> outputs/e22_smoke/score/dev/r3_mccatmus/p6_est
+WER norm 66.67% | CER norm 26.64% -> outputs/e22_smoke/score_visible/dev/r3_mccatmus/p0
+WER norm 45.56% | CER norm 20.72% -> outputs/e22_smoke/score_visible/dev/r3_mccatmus/p6_es
+WER norm 45.56% | CER norm 20.61% -> outputs/e22_smoke/score_visible/dev/r3_mccatmus/p6_est
+WER norm 37.98% | CER norm 9.57% -> outputs/e22_smoke/score/train/r0_medium/p0
+WER norm 31.78% | CER norm 10.16% -> outputs/e22_smoke/score/train/r0_medium/p6_es
+WER norm 43.09% | CER norm 9.96% -> outputs/e22_smoke/score_visible/train/r0_medium/p0
+WER norm 34.96% | CER norm 10.25% -> outputs/e22_smoke/score_visible/train/r0_medium/p6_es
+WER norm 60.47% | CER norm 21.65% -> outputs/e22_smoke/score/train/r1_st_c1m/p0
+WER norm 42.64% | CER norm 17.67% -> outputs/e22_smoke/score/train/r1_st_c1m/p6_es
+WER norm 65.85% | CER norm 22.44% -> outputs/e22_smoke/score_visible/train/r1_st_c1m/p0
+WER norm 47.15% | CER norm 18.28% -> outputs/e22_smoke/score_visible/train/r1_st_c1m/p6_es
+	Command being timed: "bash tools/run_e22.sh score outputs/e22_smoke cuda:0"
+	User time (seconds): 1.99
+	System time (seconds): 0.31
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 25728
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 78592
+	Voluntary context switches: 58
+	Involuntary context switches: 102
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 216
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

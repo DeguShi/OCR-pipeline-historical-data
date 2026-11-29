@@ -1,0 +1,34 @@
+{
+ "raw": "outputs/e22_smoke/score/train/r0_medium/p0",
+ "pages": [
+  1
+ ],
+ "runs": {
+  "p6_pt": {
+   "path": "outputs/e22_smoke/score/train/r0_medium/p6_pt",
+   "fixed": 6,
+   "broken": 30,
+   "kept_wrong": 43,
+   "kept_right": 50,
+   "words": 129,
+   "ins_raw": 0,
+   "ins_run": 0,
+   "fix_rate": 12.24,
+   "break_rate": 37.5,
+   "fixed_per_broken": 0.2
+  },
+  "p6_es": {
+   "path": "outputs/e22_smoke/score/train/r0_medium/p6_es",
+   "fixed": 19,
+   "broken": 11,
+   "kept_wrong": 30,
+   "kept_right": 69,
+   "words": 129,
+   "ins_raw": 0,
+   "ins_run": 0,
+   "fix_rate": 38.78,
+   "break_rate": 13.75,
+   "fixed_per_broken": 1.73
+  }
+ }
+}

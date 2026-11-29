@@ -1,0 +1,19 @@
+{
+  "wer_a": 31.782945736434108,
+  "wer_b": 56.58914728682171,
+  "dwer": -24.8062015503876,
+  "ci95": [
+    -34.11,
+    -14.96
+  ],
+  "p_signflip": 0.0017998200179982,
+  "blocks": 13,
+  "pages_won_tied_lost": [
+    1,
+    0,
+    0
+  ],
+  "a": "outputs/e22_smoke/score/train/r0_medium/p6_es",
+  "b": "outputs/e22_smoke/score/train/r0_medium/p6_pt",
+  "block": 10
+}

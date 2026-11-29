@@ -1,0 +1,3821 @@
+{
+  "rule": {
+    "language": "es",
+    "born_min": 1790,
+    "born_max": 1875,
+    "alive_after": 1850,
+    "min_count": 2,
+    "delay": 1.0,
+    "extra_weight": 1,
+    "book_weight": 8,
+    "mirror": "https://gutenberg.pglaf.org",
+    "max_books": null,
+    "sample_seed": 0,
+    "offline": true
+  },
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv",
+  "books_matched": 631,
+  "catalog_sha256": "8c06ec1c46751dc184b640b8a8ed5842c873ae3b621d575f8e76837f12f33eb6",
+  "tokens": 34641090,
+  "words_kept": 216020,
+  "output_sha256": "5297c64af184be83024147edb11194fddbcc6fc848e6c177b5e82ffdd01392a1",
+  "books": [
+    {
+      "id": "10506",
+      "title": "Romance de lobos, comedia barbara",
+      "authors": "Valle-Inclán, Ramón del, 1866-1936",
+      "sha256": "22765f612cf56ba48c69fba8e8d8d9a34130c6513376e519f9beca8fa4088483"
+    },
+    {
+      "id": "10822",
+      "title": "El paraiso de las mujeres\nNovela",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "0e5c5e6a4ff63d20a726a3a7830495c882e3ec738324a6164e9724714bd46b84"
+    },
+    {
+      "id": "10825",
+      "title": "La Navidad en las Montañas",
+      "authors": "Altamirano, Ignacio Manuel, 1834-1893",
+      "sha256": "31044e9ebc3698295a7ce74e563b9c11808e104a05e783161664472f18854853"
+    },
+    {
+      "id": "10909",
+      "title": "Los Amantes de Teruel\nDrama en cuatro actos en verso y prosa",
+      "authors": "Hartzenbusch, Juan Eugenio, 1806-1880; Umphrey, G. W. (George Wallace), 1878- [Editor]",
+      "sha256": "3133e8d83fe15d448f70827b61cbe296d5154bd5e7b76f8aea3b50705a6bba46"
+    },
+    {
+      "id": "11070",
+      "title": "La Fontana de Oro",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "6ebd2a66bb902dd4d94d49821d9f5bae90849458e0cef017de20462889df5ab5"
+    },
+    {
+      "id": "11529",
+      "title": "La Espuma\nObras completas de D. Armando Palacio Valdés, Tomo 7.",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "2c13ded54ce4a9b7db965d2821631575ee60e1648966c0a3af8b4847e5c552cc"
+    },
+    {
+      "id": "11598",
+      "title": "La Montaña",
+      "authors": "Reclus, Elisée, 1830-1905",
+      "sha256": "c9f8301175f9d44105d00e68424ff36048ce00b5eb9c6e871bec80ed78ba410f"
+    },
+    {
+      "id": "11657",
+      "title": "La Niña de Luzmela",
+      "authors": "Espina, Concha, 1869-1955",
+      "sha256": "e9878756c40088ddde1b7743483897a6913171bb4b8c1494f337b5573cba9f55"
+    },
+    {
+      "id": "11663",
+      "title": "El Arroyo",
+      "authors": "Reclus, Elisée, 1830-1905; López Rodrigo, A.‏ [Translator]",
+      "sha256": "364de7d4ba1a75699ec46c442110a486d56746164fbc23fdf3203d8420f67941"
+    },
+    {
+      "id": "12274",
+      "title": "Viajes por Filipinas: De Manila á Marianas",
+      "authors": "Alvarez Guerra, Juan, 1843-1905",
+      "sha256": "0efe2e7c45e00ae95a105fe9f399a9bef42471f3274421b89a63b0ce72b26bfd"
+    },
+    {
+      "id": "12275",
+      "title": "Viajes por Filipinas: De Manila á Albay",
+      "authors": "Alvarez Guerra, Juan, 1843-1905",
+      "sha256": "791715a464a3a3f13f71e85566b627199a2ef3183c40eec30bc69f4b6e43f43d"
+    },
+    {
+      "id": "12276",
+      "title": "Viajes por Filipinas: De Manila á Tayabas",
+      "authors": "Alvarez Guerra, Juan, 1843-1905",
+      "sha256": "e79ca8c32e2bec2ab95c22efd7ea6cc6b8e06ead6ad7a6a3516067ce7a31b460"
+    },
+    {
+      "id": "12627",
+      "title": "Escenas Montañesas",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "f22cf675945c965046833d364b395ce688de6bd6cf58f4a87db2215f75432a0e"
+    },
+    {
+      "id": "12848",
+      "title": "Las inquietudes de Shanti Andia",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "167a58e2be177d5a4ed14700ab32bec3034e059853d32fb28d666f905ed0f0e5"
+    },
+    {
+      "id": "13210",
+      "title": "El Comendador Mendoza\nObras Completas Tomo VII",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "0f0d74fe12f3141cf83c641beaec4539c3f35efd31edc1b5f9a2cd9a167c83d1"
+    },
+    {
+      "id": "13264",
+      "title": "Zalacaín El Aventurero\n(Historia de las buenas andanzas y fortunas de Martín Zalacaín el Aventurero)",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "49296e5948284e61e6f8cbe7c01815015a1fdf54cf70f684bfe445b364ced776"
+    },
+    {
+      "id": "13479",
+      "title": "Descripción Geografica, Histórica y Estadística de Bolivia, Tomo 1.",
+      "authors": "Orbigny, Alcide Dessalines d', 1802-1857",
+      "sha256": "11b5afdf65ea102d6b3826941225410f60f85c5913350be824606f993860cf22"
+    },
+    {
+      "id": "13519",
+      "title": "La Tierra de Todos",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "dce269fbea8f7602d14bc2f52509f034712803b739d6e38241ac1529c8ce0aa6"
+    },
+    {
+      "id": "13904",
+      "title": "Un antiguo rencor",
+      "authors": "Ohnet, Georges, 1848-1918",
+      "sha256": "8f6ad5518339d2178161215562a267a4db8d4d583c734bf16c0256b54231c4ea"
+    },
+    {
+      "id": "14236",
+      "title": "En el fondo del abismo: La justicia infalible",
+      "authors": "Ohnet, Georges, 1848-1918",
+      "sha256": "00a649f136be44cd7921bc82e0c8945dee0fcfee1e62e2bdb64ee11d1fb84c02"
+    },
+    {
+      "id": "14307",
+      "title": "Reseña Veridica de la Revolución Filipina",
+      "authors": "Aguinaldo, Emilio, 1869-1964",
+      "sha256": "fa6056b21ae2ddb6cb57601a89441dec2baf1f0e82bff64bf68637e5eb41a8b2"
+    },
+    {
+      "id": "14308",
+      "title": "El préstamo de la difunta",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "10a5cfcccf0d9865a66aa3e8015317e179d6a48cddf2fa6b9d63faf234e4834a"
+    },
+    {
+      "id": "14311",
+      "title": "Bailén",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "525c7c5eb998580b32d284758ba9fd4b655ca6ce23c365a49ea23e554def711f"
+    },
+    {
+      "id": "14329",
+      "title": "Viajes de un Colombiano en Europa, primera serie",
+      "authors": "Samper, José María, 1828-1888",
+      "sha256": "ada034e53ca3bd255aece646b6fe69a572eff4caff0ec51813945b9fa8eba12d"
+    },
+    {
+      "id": "14722",
+      "title": "Contestaciones y Consideraciones\nAl Pueblo y Congreso Norte-Americanos",
+      "authors": "Mabini, Apolinario, 1864-1903",
+      "sha256": "b9522b13f46378077c8cc91d56045709efa55df4d5129ea41c66f3463066b20f"
+    },
+    {
+      "id": "14765",
+      "title": "El Gaucho Martín Fierro",
+      "authors": "Hernández, José, 1834-1886",
+      "sha256": "b4680826cb1d8042fb0a50d31828a53a1243f3d41b4b36e9e2c92c54e6feb9aa"
+    },
+    {
+      "id": "14795",
+      "title": "Junto Al Pasig",
+      "authors": "Rizal, José, 1861-1896",
+      "sha256": "323c9a0cd4ba76eb99030c9e5a35dd6cf6e1f7f574dc58d57917900a98a0f6c3"
+    },
+    {
+      "id": "14796",
+      "title": "El Consejo de los Dioses",
+      "authors": "Rizal, José, 1861-1896",
+      "sha256": "e8e0f62193c1b81ea35846014d8583cdb6bec399792f9888fbd6917e9742c031"
+    },
+    {
+      "id": "14839",
+      "title": "Filipinas Dentro De Cien Años (Estudio Politico-Social)",
+      "authors": "Rizal, José, 1861-1896",
+      "sha256": "1e11d6dc68d839677d7ccaab88e8bc725faac13ed5327eb9d774369066934c05"
+    },
+    {
+      "id": "14944",
+      "title": "La Barraca",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "ea7323ed344113348777b76279aff9b3826c41f66dd2fe76034ea6bd04f387ae"
+    },
+    {
+      "id": "14995",
+      "title": "Los Hombres de Pro",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "bcb4695652c99b1d27df859acec1cd87242115e2e6cfcbb80c6d85bdb98112b2"
+    },
+    {
+      "id": "15046",
+      "title": "Un paseo por Paris, retratos al natural",
+      "authors": "Barcia, Roque, 1823?-1885",
+      "sha256": "5b4d1e667fbf3a0a6b339705cc73f55dc3882b92838222e283d8f20a06bb8f60"
+    },
+    {
+      "id": "15054",
+      "title": "Viajes de un Colombiano en Europa, segunda serie",
+      "authors": "Samper, José María, 1828-1888",
+      "sha256": "1ee8097b8ce6819904e60c74dc74178de3a582b0c253a233c2b85b28e8f2452c"
+    },
+    {
+      "id": "15066",
+      "title": "La Vuelta de Martín Fierro",
+      "authors": "Hernández, José, 1834-1886",
+      "sha256": "b9363e3f405568c0251abad3de9e3a4c526fd8c8d98ca2cfbdf94d2ad6cbca43"
+    },
+    {
+      "id": "15206",
+      "title": "Torquemada en la hoguera",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "657f91a7d37c4396075aefcde3ce7c0c1193c750d346765ed6b6a19140ce3474"
+    },
+    {
+      "id": "15421",
+      "title": "Contribucion Para El Estudio de los Antiguos Alfabetos Filipinos",
+      "authors": "Pardo de Tavera, T. H. (Trinidad Hermenegildo), 1857-1925",
+      "sha256": "a4e20c5e45538802c9ceaba1a318c8904707e04b3db9547500029c093bd2e80a"
+    },
+    {
+      "id": "15633",
+      "title": "Etimología de los Nombres de Razas de Filipinas",
+      "authors": "Pardo de Tavera, T. H. (Trinidad Hermenegildo), 1857-1925",
+      "sha256": "485cb60b3850f2da6240118d76544ffee38387bb317be3b71c3fce4ca5bac1e1"
+    },
+    {
+      "id": "15757",
+      "title": "Consideraciones Sobre el Origen del Nombre de los Números en Tagalog",
+      "authors": "Pardo de Tavera, T. H. (Trinidad Hermenegildo), 1857-1925",
+      "sha256": "a0870267f6e3a579209f462ea4deec18685e994c0f04b2545d54dd268a225450"
+    },
+    {
+      "id": "16082",
+      "title": "Angelina\n(novela mexicana)",
+      "authors": "Delgado, Rafael, 1853-1914",
+      "sha256": "cb23d6bed763404f686a942c225ed8921f7b083c769931ae0ddafabdea1b0eb2"
+    },
+    {
+      "id": "16319",
+      "title": "Impresiones, Poesías",
+      "authors": "Campo Arana, José, 1847-1885",
+      "sha256": "1719f841b95f03228544267bf01ae4ddee39827612f1949cb5d5fb5c72a871b1"
+    },
+    {
+      "id": "16372",
+      "title": "Fortuna",
+      "authors": "Pérez Escrich, Enrique, 1829-1897; Hills, E. C. (Elijah Clarence), 1867-1932 [Editor]; Reinhardt, Louise, 1866- [Editor]",
+      "sha256": "4969d1cce237c95423e937978d4e1c98bd65d0fbecca7d35f5deb646bb51fad2"
+    },
+    {
+      "id": "16413",
+      "title": "Arroz y tartana",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "3c6e9f54a85b84ceca0ed6a8e8b9918ed5631cef2199795a4dc20eae34fc4532"
+    },
+    {
+      "id": "16484",
+      "title": "Juanita La Larga",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "a961b647a1c22d80690604853bde9942e578cc7f8f3b7dc0b011c10ef569429b"
+    },
+    {
+      "id": "16625",
+      "title": "Clásicos Castellanos: Libro de Buen Amor",
+      "authors": "Ruiz, Juan, 1283?-1350?; Cejador y Frauca, Julio, 1864-1927 [Editor]",
+      "sha256": "5dba800dbc166c8b6649a37cb6ed8146c3ea6b1d5989bc21224a33e08c651d04"
+    },
+    {
+      "id": "16670",
+      "title": "La Catedral",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "a70e9b04abdaaa1ef3ebb98834f1f008bb6f594795d6306f6de40760d42a34e6"
+    },
+    {
+      "id": "16961",
+      "title": "Trafalgar",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "e7df8034c229a7a251f035c6a264d3e86ec6862f278a05226a58a83562b8eb5e"
+    },
+    {
+      "id": "17013",
+      "title": "Fortunata y Jacinta: dos historias de casadas",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "174749e1baa7c68bd46b6561882501959beedf28e3d2c82014b20a920370c52a"
+    },
+    {
+      "id": "17073",
+      "title": "La Regenta",
+      "authors": "Alas, Leopoldo, 1852-1901",
+      "sha256": "a9069c26e01c998ada2bee382f7ed0d020ef40a74f41a1915ee2fb4fab1c23ea"
+    },
+    {
+      "id": "17223",
+      "title": "Pepita Jiménez",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "77b6f38c0f98f4ed122a024485c733d02c49abfbd920f78a814289060a660aa8"
+    },
+    {
+      "id": "17317",
+      "title": "Genio y figura",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "e8ec62342011387da93a06f955c3926473eb56f2b364f42ce7071868391d2dc3"
+    },
+    {
+      "id": "17338",
+      "title": "Doña Luz",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "1453c40501f80e3a37002a6d8d76dc35135340bb016de72de67d5ab7ac2a14c7"
+    },
+    {
+      "id": "17340",
+      "title": "Marianela",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "17341",
+      "title": "Su único hijo",
+      "authors": "Alas, Leopoldo, 1852-1901",
+      "sha256": "99279e0a39f24b63436e239911e07b9048213beaa6bd67c6184d5a498cd235ff"
+    },
+    {
+      "id": "17406",
+      "title": "Un viaje de novios",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "c2f051eae66b98e0523097281fac163b835bf916089ee1674162b0db6d7bb8d5"
+    },
+    {
+      "id": "17430",
+      "title": "Morsamor\nperegrinaciones heroicas y lances de amor y fortuna de\nMiguel de Zuheros y Tiburcio de Simahonda",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "b053eaf176f14a6e6fb6e08f9bea96e288a97e655002b466b48de5c25a7b482f"
+    },
+    {
+      "id": "17443",
+      "title": "Un faccioso más y algunos frailes menos",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "b6511ed35bb933d0d828efbb930ce0dcadaebcccd477598b9b8652e583756084"
+    },
+    {
+      "id": "17491",
+      "title": "La Tribuna",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "1976b719ed96751117d8d592917dcee3c9f5937deb626a803b961177ed3943cd"
+    },
+    {
+      "id": "18005",
+      "title": "Los pazos de Ulloa",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "054ba6545fe88f427bdd592a362e1cfa31a51029929ff905a94add60dedf8c9a"
+    },
+    {
+      "id": "18166",
+      "title": "Amistad funesta: Novela",
+      "authors": "Martí, José, 1853-1895",
+      "sha256": "0fd088188b560f4cd7a9b3e0dd15174f99c1ccc699ab48b1eca8a7ab29ea52bc"
+    },
+    {
+      "id": "18228",
+      "title": "El Mandarín",
+      "authors": "Queirós, Eça de, 1845-1900",
+      "sha256": "df369a0eb8ade8ac409e7a35da93345f227148f6030811c4367dcd341d327a19"
+    },
+    {
+      "id": "18600",
+      "title": "Mi Ultimo Adiós",
+      "authors": "Rizal, José, 1861-1896",
+      "sha256": "be9b4033166151617d721ebc1df7fdd42621324b04abdc5ba927b2f6a343e11a"
+    },
+    {
+      "id": "19543",
+      "title": "Memorias de un vigilante",
+      "authors": "Alvarez, José S. (José Sixto), 1858-1903",
+      "sha256": "80f0338a4d74ab075c023378417142c76b0a6ba5f55c40ed03cbfc5c3086284e"
+    },
+    {
+      "id": "19847",
+      "title": "Don Francisco de Quevedo: Drama en Cuatro Actos",
+      "authors": "Sanz, Eulogio Florentino, 1822-1881; Rose, R. Selden (Robert Selden), 1888-1964 [Editor]",
+      "sha256": "8099f10b12926672668146720f1ba53db0e3d11bbfc4956c455387edb2e4cb49"
+    },
+    {
+      "id": "19898",
+      "title": "La Edad de Oro: publicación mensual de recreo e instrucción dedicada a los niños de América.",
+      "authors": "Martí, José, 1853-1895",
+      "sha256": "491ff1f3c18b4d2e6b34d280a2e0a4b55c47559649fb7031b0c7c8b311a2a4c5"
+    },
+    {
+      "id": "20011",
+      "title": "Pequeñeces",
+      "authors": "Coloma, Luis, 1851-1915",
+      "sha256": "aad5b44a4327ca1dda99c82f29475db43c5fafcfee77d86f7078ead7b246d95c"
+    },
+    {
+      "id": "20159",
+      "title": "Catálogo Instructivo de las Colecciones Mineralógicas",
+      "authors": "Hermitte, Enrique Martín, 1871-1955; Bodenbender, Guillermo, 1857-1941",
+      "sha256": "88a9affa887757790f38c6ffa6e1cba464e8d5839ffb27a51b8d02b27a04c40d"
+    },
+    {
+      "id": "20855",
+      "title": "Estatuto de la L. F. (Liga Filipina)",
+      "authors": "Rizal, José, 1861-1896",
+      "sha256": "19edbc7320e3e95d1ac07873fd098f77c43404c7ac46b0c10747fa9bbac64ce0"
+    },
+    {
+      "id": "20930",
+      "title": "Cosmografía",
+      "authors": "Guillemin, Amédée, 1826-1893",
+      "sha256": "b2a1a02a232236fd972ecb2af80bf03b73428abfe7f7656010afe706152cb037"
+    },
+    {
+      "id": "21282",
+      "title": "Tradiciones peruanas",
+      "authors": "Palma, Ricardo, 1833-1919",
+      "sha256": "d72e87ee4146c36247197fc41cd7601b57916e2296b8c04ea874584a2197b692"
+    },
+    {
+      "id": "21651",
+      "title": "Los muertos mandan",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "5b81d3943c47eea8ea08c2bc5ed681a9e41a8fec7e2f2482672fa31cf4e31c8f"
+    },
+    {
+      "id": "21831",
+      "title": "Misericordia",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "4c2051c861843e41c357a93c390ab2d10caf6dbf0b646d9ccda360b0232dd38c"
+    },
+    {
+      "id": "21906",
+      "title": "Cádiz",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "528d2e91fc6cf5fce2b9162bf34fe61d72f2fcf9e8911094c12652f86fa855e3"
+    },
+    {
+      "id": "22092",
+      "title": "Pasarse de listo",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "13cb69b17fb288aa73687b3484c52ea921476be4c09e03dd5e0a251175d5d5cc"
+    },
+    {
+      "id": "22899",
+      "title": "Ariel",
+      "authors": "Rodó, José Enrique, 1871-1917",
+      "sha256": "dc215c65dc65655892418f699dbb5083a03e3a18a56b3a98417dda96b7028aae"
+    },
+    {
+      "id": "22909",
+      "title": "La Novela de un Joven Pobre",
+      "authors": "Feuillet, Octave, 1821-1890",
+      "sha256": "a005dc672fdb10f531ff9ab9b43b3e51ebbc44095d0f46577e84007ab6cc167a"
+    },
+    {
+      "id": "22975",
+      "title": "La niña robada",
+      "authors": "Conscience, Hendrik, 1812-1883",
+      "sha256": "abe9b2fcb403d6d7cb2d819b677a143a2bb5b8b28ad529c6427b59b342e9b5dd"
+    },
+    {
+      "id": "23035",
+      "title": "Quilito",
+      "authors": "Ocantos, Carlos María, 1860-1949",
+      "sha256": "2457a4f930c56c62bd9671ddd634686fa211894c95bd53237a645189a1d49902"
+    },
+    {
+      "id": "23236",
+      "title": "Mare nostrum",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "027ba0892d663789b54f28afe6b63cbea951bb413a4857bb223661a9e7cb58b6"
+    },
+    {
+      "id": "23600",
+      "title": "La gaviota",
+      "authors": "Caballero, Fernán, 1796-1877",
+      "sha256": "dcefe5a4829f197f327e6a343ca31dc3ce1b4898f93079c9a5053a6639eeebbe"
+    },
+    {
+      "id": "23957",
+      "title": "Al primer vuelo",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "4b464b78d8a562d77a256d4f77e2ad053a6ec5f607c4b120763263bea6c4db02"
+    },
+    {
+      "id": "24031",
+      "title": "El teatro por dentro\nAutores, comediantes, escenas de la vida de bastidores, etc.",
+      "authors": "Zamacois, Eduardo, 1873-1971",
+      "sha256": "6b2422189789efdd808e90d70c5845345a22f0171bb7c232788dee8ee0a7d091"
+    },
+    {
+      "id": "24127",
+      "title": "Peñas arriba",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "cc406ed6c8589c8a15bf0f2fd6d921fa612925a52bf8331528a9bb961232c320"
+    },
+    {
+      "id": "24208",
+      "title": "La nao Santa María: memória de la Comisión arqueológica ejecutiva, 1892",
+      "authors": "Spain. Comisión arqueológica ejecutiva; Fernández Duro, Cesáreo, 1830-1908 [Contributor]; Monleón y Torres, Rafael, 1835-1900 [Illustrator]",
+      "sha256": "be70197eebf45a0def92b2f9b6c844e7185e72b30bfa4ba0bb95019630c55487"
+    },
+    {
+      "id": "24466",
+      "title": "El intruso",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "5ce3099f75fb3ebb3ee43d6110b1fb1f822185d06477a1c613df7e8f2e20d89c"
+    },
+    {
+      "id": "24536",
+      "title": "Los cuatro jinetes del apocalipsis",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "446beb615fd0b000c7940c41639846b71c2cbfbea256dd0026f3c0588faecafb"
+    },
+    {
+      "id": "24601",
+      "title": "El cuarto poder",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "2b46f6742ffca47e7b65b1284c97b136fd8d1d6eb3d4d74d54f666abd9fb9a5f"
+    },
+    {
+      "id": "24801",
+      "title": "El prisionero de Zenda",
+      "authors": "Hope, Anthony, 1863-1933",
+      "sha256": "7d80cd6906d85fe5f693d4bd9c3658bd0720b11a82196c40389b452179642939"
+    },
+    {
+      "id": "24802",
+      "title": "Honor de artista",
+      "authors": "Feuillet, Octave, 1821-1890",
+      "sha256": "a61fb66ef374c8531a1e982a8d1bdc904de4b79a20c02d4bde85dc4857fe08aa"
+    },
+    {
+      "id": "24823",
+      "title": "Silas Marner",
+      "authors": "Eliot, George, 1819-1880",
+      "sha256": "837feffaf36b860d24c1de92c3ac13274953f0206cf2494a979b0872b77cbaae"
+    },
+    {
+      "id": "24925",
+      "title": "Amar es vencer",
+      "authors": "Caro, Pauline, 1835?-1901",
+      "sha256": "5e99eaa09e51b56bb4aedb1e71fdc1c72328bfeeb903673f5449a188c0f3ff48"
+    },
+    {
+      "id": "24988",
+      "title": "Amaury",
+      "authors": "Dumas, Alexandre, 1802-1870; Yarza, Florencio S. de [Translator]",
+      "sha256": "b58fcdde610719a23ff941d47ceb11f1c8c2387697f2e9cfd211c64ebcffbe5c"
+    },
+    {
+      "id": "25074",
+      "title": "Novelas y cuentos",
+      "authors": "Estébanez Calderón, Serafín, 1799-1867",
+      "sha256": "1ec3ae7f856366fcdb4c8d511937d065c0288c1cabfc61b6ac0ff803d53a7227"
+    },
+    {
+      "id": "25320",
+      "title": "Paternidad",
+      "authors": "Theuriet, André, 1833-1907; Pomés, Ramón [Translator]",
+      "sha256": "a326f1678debcbfcdeffcf1210cd84ace82fb62a765a5b8493cc5ee7f0d4113c"
+    },
+    {
+      "id": "25640",
+      "title": "Los argonautas",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "3071536bf79bf081adae9016063c28a8cae1fc62e5771f1b50d189c8b3cfece7"
+    },
+    {
+      "id": "25671",
+      "title": "Bocetos californianos",
+      "authors": "Harte, Bret, 1836-1902",
+      "sha256": "146e921461af1ede9646c481578ab7dea4b17433d7b4cf1ff9cbb4f2e71d86d8"
+    },
+    {
+      "id": "25687",
+      "title": "Tres Comedias Modernas\nen un acto y en prosa",
+      "authors": "Morrison, Frederic William, 1873- [Editor]; Barranco, Mariano, 1850-; Cocat, Luis; Criado y Baca, Heliodoro, 1843-; Ramos Carrión, Miguel, 1848-1915",
+      "sha256": "fc401095130d409c6f1ec7ebf2d420d5de1a59aae99404a243ab7c20b2a52ab6"
+    },
+    {
+      "id": "25777",
+      "title": "El idilio de un enfermo",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "6eb346a598aa8f1702b8dba57194c188202ea603d2a50c3991a0a7cdc2e70a26"
+    },
+    {
+      "id": "25807",
+      "title": "Poemas",
+      "authors": "Poe, Edgar Allan, 1809-1849; Darío, Rubén, 1867-1916 [Contributor]; Lasplaces, Alberto, 1887- [Translator]; Pérez Bonalde, Juan Antonio, 1846-1892 [Translator]; Torres, Carlos Arturo, 1867-1911 [Translator]",
+      "sha256": "86cf9c0aedd5a2def9c56e5ac7e30b339b50a01bd89ed26130339003dfa7ca0d"
+    },
+    {
+      "id": "25812",
+      "title": "La Montálvez",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "6961ab389ebaced51edc0ee0f9a1a4e8012d198288a7f4d4c329678c7807b64a"
+    },
+    {
+      "id": "25956",
+      "title": "La desheredada",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "cf4a95a3879aede783821130a59f5be049c34b0dd802e31532ccfefcc53fcdfb"
+    },
+    {
+      "id": "25988",
+      "title": "Historia de la literatura y del arte dramático en España, tomo II",
+      "authors": "Schack, Adolf Friedrich von, 1815-1894; Mier, Eduardo de, 1829-1914 [Translator]",
+      "sha256": "16a04b1d5fefa7903c5fd14251e8cdea9c8423396ff939a2d139d9fc167644b0"
+    },
+    {
+      "id": "26028",
+      "title": "Descripcion é historia del castillo de la aljafería\nsito  extramuros de la ciudad de Zaragoza",
+      "authors": "Nougués Secall, Mariano, 1808-1872",
+      "sha256": "8d34b70fcc40c825dc8d17a3d936f63eaf4a336fb85caae8691ed157d923828b"
+    },
+    {
+      "id": "26078",
+      "title": "El deseo",
+      "authors": "Sudermann, Hermann, 1857-1928",
+      "sha256": "8e1eaa65eec9699a066755c1ba8905f869556314e49ed2e1684e63c2345cb0d5"
+    },
+    {
+      "id": "26231",
+      "title": "Transfusión",
+      "authors": "Vedia, Enrique de, 1802-1863; Murguiondo, Alejandro V. [Commentator]",
+      "sha256": "cf9e239811e07b963880575f6d54b064b691578b0fa4bcf148f864d75652a237"
+    },
+    {
+      "id": "26284",
+      "title": "El Mar",
+      "authors": "Michelet, Jules, 1798-1874",
+      "sha256": "6c7be1ddd3ca48cfde6af6ad9661c30fb7caafc78c03ec6982d5a3ff1c64a036"
+    },
+    {
+      "id": "26314",
+      "title": "Viajes por España",
+      "authors": "Alarcón, Pedro Antonio de, 1833-1891",
+      "sha256": "e62fa42ef08a0f601a87c242d68337f793c85986bc6452dd1381a6ca334eb56c"
+    },
+    {
+      "id": "26404",
+      "title": "La nariz de un notario",
+      "authors": "About, Edmond, 1828-1885; Pineda, Carlos de [Translator]",
+      "sha256": "260b34a9cfea11c7194fbe204672e2231c7b2a74d0f34527127d62ed4a7962e5"
+    },
+    {
+      "id": "26506",
+      "title": "Lázaro: casi novela",
+      "authors": "Picón, Jacinto Octavio, 1852-1923",
+      "sha256": "9097540d807d460d103d7d887e7131c563d8c1ad088b6592258177a01088b05a"
+    },
+    {
+      "id": "26508",
+      "title": "Fiebre de amor (Dominique)",
+      "authors": "Fromentin, Eugène, 1820-1876",
+      "sha256": "de9ef9e6cb8eb240ae46d178459c6c4e06cef5a8e0c52fb208b1798d27602a2e"
+    },
+    {
+      "id": "26545",
+      "title": "Antonio Azorín\npequeño libro en que se habla de la vida de este peregrino señor",
+      "authors": "Azorín, 1873-1967",
+      "sha256": "efce543bfd3a3df94fa1f5fe33057de55b3f9de5b3d2de7f7c2a0938cfebc234"
+    },
+    {
+      "id": "26655",
+      "title": "Tristán o el pesimismo",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "0345559fbf51c9d7bfa5804f828ef3c959f18b965079270508bf062b7c949f08"
+    },
+    {
+      "id": "26756",
+      "title": "Espasmo",
+      "authors": "De Roberto, Federico, 1861-1927",
+      "sha256": "538accaf90949349dcd01cbe869a822ed2f2c4bfb3adbd3b112d722890797a09"
+    },
+    {
+      "id": "26771",
+      "title": "Thespis (novelas cortas y cuentos)",
+      "authors": "Bunge, Carlos O. (Carlos Octavio), 1875-1918",
+      "sha256": "5b855ab2a99f504bf85d9edf015bd0a5bb7bddd2947111523ce5f66532759283"
+    },
+    {
+      "id": "26845",
+      "title": "Incertidumbre",
+      "authors": "Lecomte du Noüy, Hermine Oudinot, 1854-1915",
+      "sha256": "b80f524ce04a948a7be78e6e9f841cd85506d21afedf44c51c189b84fe78ed6a"
+    },
+    {
+      "id": "26929",
+      "title": "Cuentos de mi tiempo",
+      "authors": "Picón, Jacinto Octavio, 1852-1923",
+      "sha256": "4dec42b3753354c1652ec04e56b96a958896fd971bdb9880fbbb9fba06b58265"
+    },
+    {
+      "id": "26947",
+      "title": "La transformación de las razas en América",
+      "authors": "Alvarez, Agustín, 1857-1914; Mota, Arturo E. de la [Commentator]",
+      "sha256": "705e58eed34788f140a919ae0c70c2e78c222237e61491f51499d73915868461"
+    },
+    {
+      "id": "26983",
+      "title": "Sangre y arena",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "a4e6a897ccd60b19d107de2a405d1e11b57e7c7483882b044245543806f5df75"
+    },
+    {
+      "id": "27064",
+      "title": "Dulce y sabrosa",
+      "authors": "Picón, Jacinto Octavio, 1852-1923",
+      "sha256": "24f8c409a49eef39d83c46d9cb99e8120964ddfe6c8b923ee0b6cd8902cb9215"
+    },
+    {
+      "id": "27100",
+      "title": "Historia de una parisiense",
+      "authors": "Feuillet, Octave, 1821-1890",
+      "sha256": "80958306da2d97ab3afdc3938992d93435bcfa852e554f973f9617fa3deb1e5f"
+    },
+    {
+      "id": "27121",
+      "title": "Mi tio y mi cura",
+      "authors": "La Brète, Jean de, 1854-1945",
+      "sha256": "63cff47ab6edeec69b07addaa41870c7e3de7453c6ef86a62e2e7c3bb8029171"
+    },
+    {
+      "id": "27167",
+      "title": "Historia de Teruel",
+      "authors": "Blasco, Cosme, 1838-1900",
+      "sha256": "1b3bcc1e63701dc8523d650a118b998682a1fa96bd281a9d8d0b9ee122533900"
+    },
+    {
+      "id": "27214",
+      "title": "Cuentos y diálogos",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "5c6cdf0e6b2689125b0a6874f825dd513bd6e86ad4fc0805bb25602a218a933f"
+    },
+    {
+      "id": "27295",
+      "title": "Amparo (Memorias de un loco)",
+      "authors": "Fernández y González, Manuel, 1821-1888",
+      "sha256": "aa59212f36e7ba0fab3a0472fa7bd1c4a2d9e98d4acee6608e2cb086a07d1294"
+    },
+    {
+      "id": "27695",
+      "title": "La cuerda del ahorcado\nÚltimas aventuras de Rocambole: I El Loco de Bedlam",
+      "authors": "Ponson du Terrail, 1829-1871; Corona Bustamante, F. (Francisco), 1820?-1899? [Translator]",
+      "sha256": "15f5cdfdf0f4e330e95268cb1430bd3fe49039085ad1d3db305ee37979d217ab"
+    },
+    {
+      "id": "27736",
+      "title": "La condenada (cuentos)",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "3fdcff1058875aa4424b252f55a1879c500447527cf98cb8732b8d63533b5b14"
+    },
+    {
+      "id": "27738",
+      "title": "José",
+      "authors": "Palacio Valdés, Armando, 1853-1938; Hubbard, Alice P. F. [Contributor]; Davidson, Frederic J. A. (Frederic Joseph Arthur), 1870-1946 [Editor]",
+      "sha256": "31f87dc21f3108a9aa8b9ffe9613855d7248c11ee49b30038334029233099f51"
+    },
+    {
+      "id": "27900",
+      "title": "El manco de Lepanto\nepisodio de la vida del príncipe de los ingenios, Miguel de Cervantes-Saavedra",
+      "authors": "Fernández y González, Manuel, 1821-1888",
+      "sha256": "c5cf6ed52eab3ca473f82b14be3591445eb8267744ee57f6383e2286943011f1"
+    },
+    {
+      "id": "28002",
+      "title": "Electra",
+      "authors": "Pérez Galdós, Benito, 1843-1920; Bunnell, Otis Gridley, 1868-1929 [Editor]",
+      "sha256": "84a8bf00e06d8907cc2768b5f65cadd8ca4ea0750ac566a8436581689b42962e"
+    },
+    {
+      "id": "28212",
+      "title": "La vistosa",
+      "authors": "Picón, Jacinto Octavio, 1852-1923",
+      "sha256": "d62776a853c20b1edab5ca415ebb24b3a2483dcad1487554197c91bcd9ce98c1"
+    },
+    {
+      "id": "28281",
+      "title": "Cecilia Valdés o la Loma del Ángel",
+      "authors": "Villaverde, Cirilo, 1812-1894",
+      "sha256": "11aae02b481eeefe97a25cdcb29a8027c5e134916c5fd3724daa782c6229c36b"
+    },
+    {
+      "id": "28927",
+      "title": "La bodega",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "708d3c8ee2b8dd40e937547e101ddf4ae30c682046e557e0664d3550cb44aba5"
+    },
+    {
+      "id": "28978",
+      "title": "El infierno del amor: leyenda fantastica",
+      "authors": "Fernández y González, Manuel, 1821-1888",
+      "sha256": "c8469adb6cbba37fee02f294761941279f6874bd3f0ed47a18af01a43b52846a"
+    },
+    {
+      "id": "29014",
+      "title": "En viaje (1881-1882)",
+      "authors": "Cané, Miguel, 1851-1905",
+      "sha256": "af7ba24f86f436ab404a3645c4db12852a3a877383fee33cb82177344f75b73f"
+    },
+    {
+      "id": "29078",
+      "title": "Estudios históricos del reinado de Felipe II",
+      "authors": "Fernández Duro, Cesáreo, 1830-1908",
+      "sha256": "db393df2d7e6a95727894e4e15bb711a61d5d99a2cefa5cedcb99f7de3c05048"
+    },
+    {
+      "id": "29105",
+      "title": "El pintor de Salzburgo",
+      "authors": "Nodier, Charles, 1780-1844; Orts-Ramos, Tomás, 1866-1939 [Translator]",
+      "sha256": "bcf303a823c0e19f762653b37c642341e25b9c529f24ced9c5a14d8d662340ba"
+    },
+    {
+      "id": "29137",
+      "title": "El enemigo",
+      "authors": "Picón, Jacinto Octavio, 1852-1923",
+      "sha256": "26f18715f047d1eec763ac48458fea28cbb40ea6d68621c71895a4f6734ec38b"
+    },
+    {
+      "id": "29301",
+      "title": "El Manuscrito de mi madre\naumentado con las comentarios, prólogo y epílogo",
+      "authors": "Lamartine, Alix de, 1766-1829; Lamartine, Alphonse de, 1790-1869 [Commentator]",
+      "sha256": "c9ff2f04fc999fd520123755aa463c1556c89503ec20475ce33d03e780f11af8"
+    },
+    {
+      "id": "29506",
+      "title": "El sombrero de tres picos\nHistoria verdadera de un sucedido que anda en romances escrita ahora tal y como pasó",
+      "authors": "Alarcón, Pedro Antonio de, 1833-1891; Bourland, Benjamin Parsons, 1870-1943 [Editor]",
+      "sha256": "723a062ed83e8ff719cd455104fcadb3b0aba6370bb617543542865ff49cc5fc"
+    },
+    {
+      "id": "29511",
+      "title": "El molino silencioso; Las bodas de Yolanda",
+      "authors": "Sudermann, Hermann, 1857-1928",
+      "sha256": "09defca51d00d42d258e5a900476194167578f1d62f2ec27648dc111a0f1cfab"
+    },
+    {
+      "id": "29576",
+      "title": "Tratado metódico y práctico de Materia Médica y de Terapéutica, tomo segundo",
+      "authors": "Espanet, Alexis, 1811-1886; Hernandez y Espeso, Pio [Translator]",
+      "sha256": "83b1c4c668562b1804e576c7dcbcbba8cabedbd98e528bbf0bdd5730241f044d"
+    },
+    {
+      "id": "29640",
+      "title": "Germana",
+      "authors": "About, Edmond, 1828-1885; Orts-Ramos, Tomás, 1866-1939 [Translator]",
+      "sha256": "82d569e3be41420c5d9911c83adc4789b4a358f4875bc84808d0d92355104dd3"
+    },
+    {
+      "id": "29663",
+      "title": "Tres mujeres: La recompensa, Prueba de un alma, Amores románticos",
+      "authors": "Picón, Jacinto Octavio, 1852-1923",
+      "sha256": "114f7031942750a64cbae4c44e8996b4eaefa3ff148d76c70b48f42ded1423ba"
+    },
+    {
+      "id": "29677",
+      "title": "El trovador",
+      "authors": "García Gutiérrez, Antonio, 1813-1884; Vaughan, Herbert Hunter, 1884- [Annotator]",
+      "sha256": "49485c5da0f22653e12746ad2fa337ee6f6517c8706c4c7941d54decb9268f3a"
+    },
+    {
+      "id": "29703",
+      "title": "El Abate Constantin",
+      "authors": "Halévy, Ludovic, 1834-1908",
+      "sha256": "ddac34d66c9df6b8e0c74a267a2f67cf26a33067b7bbcaad379a19cc99916015"
+    },
+    {
+      "id": "29706",
+      "title": "Cartas de mi molino",
+      "authors": "Daudet, Alphonse, 1840-1897; Cabañas, F. [Translator]",
+      "sha256": "ad2498ef0e09848a9dfc6119f3ad32ae24e9b7a707fed506f9e778b713db9b16"
+    },
+    {
+      "id": "29731",
+      "title": "El Capitán Veneno\nThe Hispanic Series",
+      "authors": "Alarcón, Pedro Antonio de, 1833-1891; Burnet, Percy Bentley, 1861-1935 [Editor]",
+      "sha256": "c8bd0b49c03a30c08f9b9aae32042b3685eed95f306546685e379dd4cb9847ea"
+    },
+    {
+      "id": "29770",
+      "title": "Plick y Plock",
+      "authors": "Sue, Eugène, 1804-1857; Orts-Ramos, Tomás, 1866-1939 [Translator]",
+      "sha256": "b43356630d404a2a336db13951af2b3226aae42285baa0655094862b12bbe8ec"
+    },
+    {
+      "id": "29799",
+      "title": "Los espectros: Novelas breves",
+      "authors": "Andreyev, Leonid, 1871-1919; Tasin, N. (Nicolás) [Translator]",
+      "sha256": "add13ff60d92ac444517c95d74249f5f72ca278b4f8e294f7fc8ff9e0536fa83"
+    },
+    {
+      "id": "29830",
+      "title": "El tesoro misterioso",
+      "authors": "Le Queux, William, 1864-1927",
+      "sha256": "731eaee6584a03a7efc691f11395ed5e36e106e17ca4ebbdfc8dd2d3ec2f8197"
+    },
+    {
+      "id": "29831",
+      "title": "Riverita",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "dc07d069b157b266a3b8c8920cb3b89413bae280497dea9b2756d3bc90fe2c84"
+    },
+    {
+      "id": "29901",
+      "title": "Liette",
+      "authors": "Dourliac, Arthur, 1848-1905",
+      "sha256": "766786b1e7d329e4ae4f57113f20e644a190d3a8bb0469721281740b797183f0"
+    },
+    {
+      "id": "29920",
+      "title": "La gloria de don Ramiro\nuna vida en tiempos de Felipe segundo",
+      "authors": "Larreta, Enrique, 1875-1961",
+      "sha256": "5caf013bdaa241f6dd560d119d86fb32e79e51524a93a4a6af7de3e70601e2ea"
+    },
+    {
+      "id": "30052",
+      "title": "Esploración arqueológica de la Provincia de Catamarca",
+      "authors": "Moreno, Francisco Pascasio, 1852-1919",
+      "sha256": "7ec90e12568e6c7e1db3bc12ae7d2b5c531d54a007b0c40a46c9ff58744e1b34"
+    },
+    {
+      "id": "30053",
+      "title": "Los Puritanos, y otros cuentos",
+      "authors": "Palacio Valdés, Armando, 1853-1938; Faulkner, William Thomas [Editor]",
+      "sha256": "eb80ee460547f3429c8c96f9bf2905c8bbf2e38b2425761c51d6cf091133a6b7"
+    },
+    {
+      "id": "30122",
+      "title": "Entre naranjos",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "173b989f7850b04329dbb5a16b5a86294aefd2706ae86442601934f77a09e73b"
+    },
+    {
+      "id": "30213",
+      "title": "Algo de todo",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "1e0475989cf0d67f01e049f1cf5cc652cbb1af0bc4bf81d4a9fd28cbbfc538e8"
+    },
+    {
+      "id": "30280",
+      "title": "Vida y obras de don Diego Velázquez",
+      "authors": "Picón, Jacinto Octavio, 1852-1923",
+      "sha256": "ee3cc6418ddedf031156233ecd743c712a46939e9edede4ea837a9f77f53eda7"
+    },
+    {
+      "id": "30425",
+      "title": "El maestrante",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "a739fbee2fdaad61a5955c5083f136e04b2b5125bfdc5163a8f44a05e4f76e9c"
+    },
+    {
+      "id": "30535",
+      "title": "El origen del pensamiento",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "4c92c128ad62d3f97f9071977cd9a7b5697bc07fd148d7c9a98c45713d734858"
+    },
+    {
+      "id": "30903",
+      "title": "El Filibusterismo (Continuación del Noli me tángere)",
+      "authors": "Rizal, José, 1861-1896",
+      "sha256": null
+    },
+    {
+      "id": "30986",
+      "title": "De varios colores",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "43141043bd8f68f9148bf9a472658162c72d7dc6905356578453aa06bc2b02e5"
+    },
+    {
+      "id": "31013",
+      "title": "La hermana San Sulpicio",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "4b941b9453ced8e857fc1e06029ec70ed3f5487cd91b9db663e374365051ba94"
+    },
+    {
+      "id": "31066",
+      "title": "El legado del ignorantismo\nConferencia dada el 23 de abril de 1920 ante la Asamblea de Maestros en Baguio",
+      "authors": "Pardo de Tavera, T. H. (Trinidad Hermenegildo), 1857-1925",
+      "sha256": null
+    },
+    {
+      "id": "31464",
+      "title": "La de Bringas",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "4884d950c7dc929a4c34613136ec46bad0c22abeed0ea4e1d97234e5daf470a3"
+    },
+    {
+      "id": "31465",
+      "title": "Tormento",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "df81dfedbc61bfe037649fdb8676ac588b758594a0bb34d3427cebf899ac13ab"
+    },
+    {
+      "id": "31613",
+      "title": "El Superhombre y otras novedades",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "377c965f6dc5117324b5ffa2097ce6b4f8d8e69d11d170a9fdfcef2e38b97ffe"
+    },
+    {
+      "id": "31637",
+      "title": "La Fe",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "7e99c87045ccd94bf819a7210f1c43e532a8b129347b37f0d367e38fb3399083"
+    },
+    {
+      "id": "31707",
+      "title": "Carlos Broschi",
+      "authors": "Scribe, Eugène, 1791-1861; Núñez de Prado, Guillermo, 1874- [Translator]",
+      "sha256": "116e39aaee9df15d2f2806c59133fb9446882e4c54866c9d4dc199d5575b437b"
+    },
+    {
+      "id": "31724",
+      "title": "La gran aldea; costumbres bonaerenses",
+      "authors": "López, Lucio Vicente, 1848-1894",
+      "sha256": "cf4012aef005f6035bf8bef677cdfb590d593b0c0678dfdf4cb83a151021502f"
+    },
+    {
+      "id": "32235",
+      "title": "Aguas fuertes",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "3a5150286baba1325e9e6dde22bc877b95558f4f0650097a16a859a6228fd52e"
+    },
+    {
+      "id": "32364",
+      "title": "Marta y María: novela de costumbres",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "b1172d12f242b3b9972122c4939d283c61ac2f005a600aa7588f2e81e2af630a"
+    },
+    {
+      "id": "33267",
+      "title": "Facundo",
+      "authors": "Sarmiento, Domingo Faustino, 1811-1888",
+      "sha256": "73c0bd4661308338e29a0a1c40f7e59eeeeae5bebd0f4f7cec8a218cd13b2cd2"
+    },
+    {
+      "id": "33275",
+      "title": "El cocinero de su majestad: Memorias del tiempo de Felipe III",
+      "authors": "Fernández y González, Manuel, 1821-1888",
+      "sha256": "0416bcb8ba4a5efbe3ce19952b9016ebee692d014e6127e10505606765195670"
+    },
+    {
+      "id": "33406",
+      "title": "Spanish short stories",
+      "authors": "Hills, E. C. (Elijah Clarence), 1867-1932 [Editor]; Reinhardt, Louise, 1866- [Editor]",
+      "sha256": "aaf0ee4b7bffff1b97e3604a82912670fbdc0b1ba001932ce5a40df8f7bb5430"
+    },
+    {
+      "id": "33474",
+      "title": "La horda",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "ddb78632ea0226b7480b74f4a035270c421f820bbbff9c8d679311841700cba5"
+    },
+    {
+      "id": "33690",
+      "title": "Historia de la literatura y del arte dramático en España, tomo I",
+      "authors": "Schack, Adolf Friedrich von, 1815-1894; Mier, Eduardo de, 1829-1914 [Translator]",
+      "sha256": "53a815384be2efe9480b548bd8955175eaacb8d00bb135e168b4936cee113f67"
+    },
+    {
+      "id": "33809",
+      "title": "Tratado metódico y práctico de Materia Médica y de Terapéutica, tomo primero",
+      "authors": "Espanet, Alexis, 1811-1886; Hernandez y Espeso, Pio [Translator]",
+      "sha256": "3811ed2af16f32e2cc5a7670ae6a9170165b564cce521642012b7701318b5977"
+    },
+    {
+      "id": "33885",
+      "title": "Historia de los Judíos en España\ndesde los tiempos de su establecimiento hasta principios del present siglo",
+      "authors": "Castro, Adolfo de, 1823-1898",
+      "sha256": "3432c81ff8990c8187a27a4a63d89cd13594aface4a6afecf32f04b93961f9e4"
+    },
+    {
+      "id": "35407",
+      "title": "Rimas",
+      "authors": "Mitre, Bartolomé, 1821-1906",
+      "sha256": "a44ca57c599c4f0ece00f7a250ba23415b2b0b90e73a8cc00ad3555fbc57f6b8"
+    },
+    {
+      "id": "35882",
+      "title": "A vuela pluma: colección de artículos literarios y políticos",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "808f15377b376d9ec8569764a817702a900ba6c88ce5949999faca2032da5ac5"
+    },
+    {
+      "id": "35905",
+      "title": "Cosas nuevas y viejas (apuntes sevillanos)",
+      "authors": "Chaves Rey, Manuel, 1870-1914; Nogales, José, 1860-1908 [Author of introduction, etc.]",
+      "sha256": "36eadb63c6085e894ca288cc12b26269347b8fe1e15e28aa9370b219f4571ae4"
+    },
+    {
+      "id": "36253",
+      "title": "Historia de la literatura y del arte dramático en España, tomo III",
+      "authors": "Schack, Adolf Friedrich von, 1815-1894; Mier, Eduardo de, 1829-1914 [Translator]",
+      "sha256": "5fcb88b608688175713b4a0519b612c45faedc456756ccd5d56eec35afdf6776"
+    },
+    {
+      "id": "36318",
+      "title": "Curiosidades antiguas sevillanas\n(serie segunda)",
+      "authors": "Gestoso y Pérez, José, 1852-1917",
+      "sha256": "a9f747cf0150605258ecde0e4f3afd353c622cf245db333c5505eb5370ffa3de"
+    },
+    {
+      "id": "36453",
+      "title": "La guardia blanca\nnovela histórica escrita en inglés",
+      "authors": "Doyle, Arthur Conan, 1859-1930; Iribas, Juan L. [Translator]",
+      "sha256": "8ec0587c5ce235d5ba088eb313a6d34c42a2662d3e7527da6332d88629bdfe4a"
+    },
+    {
+      "id": "36546",
+      "title": "Los pescadores de \"Trépang\"",
+      "authors": "Salgari, Emilio, 1862-1911",
+      "sha256": "87dcd9718a5947b25aaad587de882e37b8a4e2e42f4b4638a8784ca032b34fc6"
+    },
+    {
+      "id": "36558",
+      "title": "Ratón Pérez: cuento infantil",
+      "authors": "Coloma, Luis, 1851-1915; Pedrero, Mariano [Illustrator]",
+      "sha256": "3c7c142efcd2559e96a5fe77c1d7e2e2190ff609c85aa4bc84acfe5457f7536f"
+    },
+    {
+      "id": "36573",
+      "title": "La aldea perdida\nNovela-poema de costumbres campesinas",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "0a3e0ef11c35ae853dde3a1c81c01d5d8ff5aa67c9b7dd652cf48a4ef695380d"
+    },
+    {
+      "id": "36805",
+      "title": "Spanish Tales for Beginners",
+      "authors": "Hills, E. C. (Elijah Clarence), 1867-1932 [Editor]; Reinhardt, Louise, 1866- [Contributor]",
+      "sha256": "09fda5367b711f102947c26e23352a67bf8c8dfe66c08939bb0b17cd1a430b52"
+    },
+    {
+      "id": "36940",
+      "title": "El señorito Octavio",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "b6f0e0af817597ae3e9171fb2bf167962f116c5c0a82f1c254deab72eb1d6bdb"
+    },
+    {
+      "id": "36990",
+      "title": "La letra escarlata\nnovela escrita en inglés",
+      "authors": "Hawthorne, Nathaniel, 1804-1864; Sellén, Francisco, 1838-1907 [Translator]",
+      "sha256": "c5c67bee76f0224f42c10f70b5baa7287cb22ffc5a3532999f1d7d9046cfb16f"
+    },
+    {
+      "id": "37067",
+      "title": "Historia de la literatura y del arte dramático en España, tomo IV",
+      "authors": "Schack, Adolf Friedrich von, 1815-1894; Mier, Eduardo de, 1829-1914 [Translator]",
+      "sha256": "82af1d75dae1d51f9bbd337924eaaffb20168272537fd6c910df57fbc03ad287"
+    },
+    {
+      "id": "37095",
+      "title": "Historia de la literatura y del arte dramático en España, tomo V",
+      "authors": "Schack, Adolf Friedrich von, 1815-1894; Mier, Eduardo de, 1829-1914 [Translator]",
+      "sha256": "8bd254df90405ca24d32e18a70c67d763d392134effa1f3e30985fa9338ab8e1"
+    },
+    {
+      "id": "37139",
+      "title": "Los enemigos de la mujer",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "eb976fe2ed7917e8c6b6119d8e4983a0aeac044edbdaf8227f67b0749869e3dd"
+    },
+    {
+      "id": "37382",
+      "title": "Los cursos",
+      "authors": "Veber, Pierre, 1869-1942; Luengo, José A. [Translator]",
+      "sha256": "d1445ce6a853c8ae98e2332083a24a3da8439b1fde54d8054b0c8bddeec2beda"
+    },
+    {
+      "id": "37590",
+      "title": "Córdoba",
+      "authors": "Madrazo, Pedro D., 1816-1898; Parcerisa, F. J. (Francisco Javier) [Illustrator]",
+      "sha256": "7ec4ed745b70c76861148a783b5904bca79ae14a84b0392447243ee242868051"
+    },
+    {
+      "id": "37637",
+      "title": "Los majos de Cádiz",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "6cda6dbc185410ef720434a71384d5ec0c0737e0b98589852a64da20b3fbd116"
+    },
+    {
+      "id": "38124",
+      "title": "Spanish Composition",
+      "authors": "Broomhall, Edith J. (Edith Jane), 1871-1921",
+      "sha256": "bb2d365ade6b692fc7496e85500233ce6610558c8b8eac5be3ec6744bdb2202b"
+    },
+    {
+      "id": "38814",
+      "title": "La novela de un novelista",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "e7d8432a6cf147970f60395422db71fbee7ee7eb4b8073fece313c6d5d2a8d19"
+    },
+    {
+      "id": "38836",
+      "title": "Catalogo de los Objetos Etnologicos y Arqueologicos Exhibidos por la Expedición Hemenway",
+      "authors": "Fewkes, Jesse Walter, 1850-1930; Bandelier, Adolph Francis Alphonse, 1840-1914; Exposición Histórico-Americana (1892 : Madrid, Spain); United States. Commission to the Madrid Exposition (1892- )",
+      "sha256": "f923ddc7302f1644d7e0b71e9b8145d45948e030ad24af9eedf3c42df11cc175"
+    },
+    {
+      "id": "39113",
+      "title": "Los hermanos Plantagenet",
+      "authors": "Fernández y González, Manuel, 1821-1888",
+      "sha256": "5ae068966f3cadc8ba55880bea5afbe327cb37a874950bcfc6c931e318388da8"
+    },
+    {
+      "id": "39312",
+      "title": "Los ingenios:\ncolección de vistas de los principles ingenios de azúcar de la isla de Cuba",
+      "authors": "Cantero, J. G. (Justo Germán), 1815-1871; Laplante, E. (Eduardo) [Illustrator]",
+      "sha256": "cd4ec38cb55434c251ba2b16eac3b20cc68bfd0edc142098bdeaf97bb634a79a"
+    },
+    {
+      "id": "39444",
+      "title": "Páginas escogidas",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "25b9d130e04cbef6166654fd68c3d060e1d081492156a302a04ed0922100b898"
+    },
+    {
+      "id": "39446",
+      "title": "El derecho internacional americano; estudio doctrinal y crítico",
+      "authors": "Stoerk, Felix, 1851-1908",
+      "sha256": "26246229d964b9ccdc7c3bd96770b79cc9815375cf0c42c706b7d3d74995342e"
+    },
+    {
+      "id": "39613",
+      "title": "Papeles del doctor Angélico",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "831fcf13b7ff59aa0de22bbb0641d2e07d64788f51691816a79e6bfb005d1238"
+    },
+    {
+      "id": "39947",
+      "title": "Historia de Venezuela, Tomo I",
+      "authors": "Aguado, Pedro de, active 16th century; Bécker, Jerónimo, 1857-1925 [Contributor]",
+      "sha256": "7376e55179452fcab3854b74bac566717934e5cad3dcfe96d9d38bdde744d8cd"
+    },
+    {
+      "id": "39948",
+      "title": "Historia de Venezuela, Tomo II",
+      "authors": "Aguado, Pedro de, active 16th century; Bécker, Jerónimo, 1857-1925 [Contributor]",
+      "sha256": "9df2b15d50240891d6b611c06c8c0535495f930932af7d38b03e8503b8a2ea50"
+    },
+    {
+      "id": "39990",
+      "title": "Años de juventud del doctor Angélico",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "ff082cfec58dab678e76cc564987e944cba8db37e5f25e807bb88dbf8a72d97d"
+    },
+    {
+      "id": "40066",
+      "title": "Páginas sevillanas\nSucesos Históricos, Personajes Célebres, Monumentos Notables, Tradiciones Populares, Cuentos Viejos, Leyendas y Curiosidades.",
+      "authors": "Chaves Rey, Manuel, 1870-1914; Gestoso y Pérez, José, 1852-1917 [Contributor]",
+      "sha256": "f1de5673647b9cf94e833230e12ea124ac506e076617512fbe0dcdb410839a09"
+    },
+    {
+      "id": "40182",
+      "title": "Oriente",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "8201138ea4247e1aba8363800dff1d3ad0294619689817369ae8d7d6eb6d3fee"
+    },
+    {
+      "id": "40544",
+      "title": "La lucha por la vida: Aurora roja",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "a44f85fd4cf35ba4abc111069d18dd005f5aa01b6c0a59133694e482a83be2dd"
+    },
+    {
+      "id": "40810",
+      "title": "Maximina",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "06a3793fd2478c586d7293cf389c408893ead83bc72cc99accae98a163ef3525"
+    },
+    {
+      "id": "40827",
+      "title": "La voz de la conseja, t.1\nSelección de las mejores novelas breves y cuentos de los más esclarecidos literatos",
+      "authors": "Carrere, Emilio, 1881-1947 [Editor]; Baroja, Pío, 1872-1956; Benavente, Jacinto, 1866-1954; Darío, Rubén, 1867-1916; Dicenta, Joaquín, 1862-1917; León, Ricardo, 1877-1943; Mata, Pedro, 1875-1946; Nogales, José, 1860-1908; Palacio Valdés, Armando, 1853-1938; Pardo Bazán, Emilia, condesa de, 1852-1921; Pérez Galdós, Benito, 1843-1920; Répide, Pedro de, 1882-1948; Reyes, Arturo, 1863-1913; Unamuno, Miguel de, 1864-1936",
+      "sha256": "a0ac9d432a276398c79acaf07bb1feb88390c1023c6a8c480a665c433a8e3ad5"
+    },
+    {
+      "id": "41106",
+      "title": "La voz de la conseja, t.2\nSelección de las mejores novelas breves y cuentos de los más esclarecidos literatos",
+      "authors": "Carrere, Emilio, 1881-1947 [Editor]; Álvarez Quintero, Joaquín, 1873-1944; Álvarez Quintero, Serafín, 1871-1938; Blasco Ibáñez, Vicente, 1867-1928; Echegaray, José, 1832-1916; Espina, Concha, 1869-1955; Fernández-Flórez, Wenceslao, 1885-1964; Gamero, Gutiérrez; Hoyos y Vinent, Antonio de, 1885-1940; Ortega Munilla, J. (José), 1856-1922; Retana, Alvaro; San José, Diego, 1885-1962; San Martín, Bernardo Morales; Trigo, Felipe, 1864-1916",
+      "sha256": "1d4518e6bb4e36f4029b4ca607a6fe9b3119ea729d18961444a2f476c90440dc"
+    },
+    {
+      "id": "41161",
+      "title": "La vida en los campos: novelas cortas",
+      "authors": "Verga, Giovanni, 1840-1922; Cherif, C. Rivas [Translator]",
+      "sha256": "24a5884e140254979785913c045c809e68f1ee99e205c13717a4320f251d09be"
+    },
+    {
+      "id": "41575",
+      "title": "Juvenilla; Prosa ligera",
+      "authors": "Cané, Miguel, 1851-1905",
+      "sha256": "c6a5d5bc53585ef041d6afd3d0a6533f99484ef44c4cd8f2e898e981aaea914b"
+    },
+    {
+      "id": "41746",
+      "title": "Flor de mayo",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "225b933899e8337f9ae56600b0a95b09cbc0c172171d06c104548bfa89719e08"
+    },
+    {
+      "id": "41853",
+      "title": "Rafael Cordero: Elogio Póstumo",
+      "authors": "Brau, Salvador, 1842-1912",
+      "sha256": "c8eda7baa4d6531a023ad05fb6edf10010fdcac59ffaf8706b5e5f7c2018506f"
+    },
+    {
+      "id": "42065",
+      "title": "Proceso del Dr. José Rizal Mercado y Alonso",
+      "authors": "De los Santos, Epifanio, 1871-1928 [Editor]",
+      "sha256": null
+    },
+    {
+      "id": "42321",
+      "title": "Lo que dice la historia\nCartas al señor Ministro de Ultramar",
+      "authors": "Brau, Salvador, 1842-1912",
+      "sha256": "d5d176242ea70beeeed2a8f6a91b27833aaadfc46335ca99633a6c00415e68cc"
+    },
+    {
+      "id": "42323",
+      "title": "La guerra injusta; cartas de un español",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "18cb5adb2df78a5a6d385a8fc74c4fed8c2cff538691905ce0f2159afaf35e38"
+    },
+    {
+      "id": "42376",
+      "title": "Semblanzas literarias",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "a8c7f62f7e0b440cc8b53750cf13106be1a4b06e1dff5d1c006291061b81b221"
+    },
+    {
+      "id": "42424",
+      "title": "Sonata de estío: memorias del marqués de Bradomín",
+      "authors": "Valle-Inclán, Ramón del, 1866-1936",
+      "sha256": "54238049b523d466bb786519ef1d0f2908fafcc42a699005650b1e266c7f4a7d"
+    },
+    {
+      "id": "42440",
+      "title": "Sonata de primavera: memorias del marqués de Bradomín",
+      "authors": "Valle-Inclán, Ramón del, 1866-1936",
+      "sha256": "063f13e45a072c5458f97836b37041c3bda58f93b6f675c1469ce04da94b277e"
+    },
+    {
+      "id": "42456",
+      "title": "El Jayón: Drama en tres actos",
+      "authors": "Espina, Concha, 1869-1955",
+      "sha256": "eef5c1cf3c2ab6d6facd5255efea4f319e69d76dad0356f7d67c340184721a4a"
+    },
+    {
+      "id": "42642",
+      "title": "Cocina del tiempo, ó arte de preparar sabrosos y exquisitos platos propios de cada estación",
+      "authors": "Ruiz Contreras, Luis, 1863-1953",
+      "sha256": "c19badd87def21fb7e3d398bd4711d7f29c10908b5476b58f99d649065eaa940"
+    },
+    {
+      "id": "42705",
+      "title": "La emancipacion de los esclavos en los Estados Unidos",
+      "authors": "Labra, Rafael M. de (Rafael María), 1841-1918",
+      "sha256": "7e7fbacb31978bdd972a1126fbd319750cbdfe0a33d9f14229c1daa497dd49ac"
+    },
+    {
+      "id": "42727",
+      "title": "La alegría del capitán Ribot",
+      "authors": "Palacio Valdés, Armando, 1853-1938",
+      "sha256": "cb4f6a47813af23bb8c2402383f2d4da087436f2679cd2a29b2fe12048fcf7e3"
+    },
+    {
+      "id": "43017",
+      "title": "Mala Hierba",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "e37b96d7b5117881b7c1bebe204689dbf59ea73f9f75f30820d0a64ddbc5a69e"
+    },
+    {
+      "id": "43030",
+      "title": "La maja desnuda",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "84987fa2dc627d0eedecb7e80cdd003bc9959c90a5c20b158b340c9f1e41e1f3"
+    },
+    {
+      "id": "43033",
+      "title": "La lucha por la vida: Mala hierba",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "9637053721d4aaab6e94185be921a36fc13d1eb2c42d5631ea125a9556877444"
+    },
+    {
+      "id": "43400",
+      "title": "Música y Músicos Portorriqueños",
+      "authors": "Callejo Ferrer, Fernando, 1862-1926",
+      "sha256": "4c98ca4c1f11db5801cbeab3bf9b54b8780879a615b956ab1716947d9d0c2c96"
+    },
+    {
+      "id": "43432",
+      "title": "La lucha por la vida: La busca",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "ab36b105749c52d75d7afad0d08520063929151179a6363acc08c5b9c2268f77"
+    },
+    {
+      "id": "43861",
+      "title": "Granos de oro: Pensamientos Seleccionados en las Obras de José Martí",
+      "authors": "Martí, José, 1853-1895; Argilagos, Rafael G. (Rafael Graciano), 1885-1967 [Editor]",
+      "sha256": "27cc4b616be62959ebd7a76938d4328276ee9925b63df73b338ba7de7ad53b1b"
+    },
+    {
+      "id": "43950",
+      "title": "Cincuenta y cuatro Canciones Españolas del siglo XVI: Cancionero de Uppsala",
+      "authors": "Mitjana, Rafael, 1869-1921 [Editor]",
+      "sha256": "2901cb8d39b3dbdfa6d0a124503cb5dfd45476f555f537810811562cdcc7c1c6"
+    },
+    {
+      "id": "44173",
+      "title": "Filosofía Americana: Ensayos",
+      "authors": "Molina, Enrique, 1871-1964",
+      "sha256": "dff618f8455418f494d5faefad75480ea7b95a1fa1fcd4333ab8687ed82780a5"
+    },
+    {
+      "id": "44358",
+      "title": "La Tía Tula (Novela)",
+      "authors": "Unamuno, Miguel de, 1864-1936",
+      "sha256": "2ec26727018843cd9d00d951dd2ec104c1755ea6b17c4131d53dbc49132412dc"
+    },
+    {
+      "id": "44512",
+      "title": "Abel Sánchez: Una Historia de Pasión",
+      "authors": "Unamuno, Miguel de, 1864-1936",
+      "sha256": "027453855b11a45114eca2b9ba4f7fbb8197a7d3e1845dfc81f90d66d49545d2"
+    },
+    {
+      "id": "44529",
+      "title": "Dulce Nombre (Novela)",
+      "authors": "Espina, Concha, 1869-1955",
+      "sha256": "e5dcd89af0ba3b879ac9ed683145993454be166e97efd286d5c15efe1340efd3"
+    },
+    {
+      "id": "44584",
+      "title": "Los monfíes de las Alpujarras: novela original",
+      "authors": "Fernández y González, Manuel, 1821-1888",
+      "sha256": "8af5991a867b7633987267b9c483b10502e91c88989704022428b2a11176e8c2"
+    },
+    {
+      "id": "44918",
+      "title": "Hombres y glorias de América",
+      "authors": "Piñeyro, Enrique, 1839-1911",
+      "sha256": "3ff420f9a34d5dfda04454bd4a9ccc2548c609d812317aeb865304a115bd6b24"
+    },
+    {
+      "id": "45151",
+      "title": "Historia de la Conquista de la Habana (1762)",
+      "authors": "Guiteras, Pedro José, 1814-1890",
+      "sha256": "6300b1f03cd9520d7b26a7f7e4d6411ee0c7c2139f75a49965d06076416c5b03"
+    },
+    {
+      "id": "45171",
+      "title": "Mis contemporaneos; 1 Vicente Blasco Ibáñez",
+      "authors": "Zamacois, Eduardo, 1873-1971",
+      "sha256": "2999ff4f5497d878dfd2d67d7d588793651f44e25ff765410eb79a9216c83f04"
+    },
+    {
+      "id": "45180",
+      "title": "Poetas de color",
+      "authors": "Calcagno, Francisco, 1827-1903",
+      "sha256": "ef70fe12d5326ae1fbf39faf4af7e73507dfb5d18e9c775d76dde00b2b9bdede"
+    },
+    {
+      "id": "45438",
+      "title": "La isla del tesoro",
+      "authors": "Stevenson, Robert Louis, 1850-1894; Caballero, Manuel, 1849-1926 [Translator]",
+      "sha256": "d5e7b8b5dd0787987b11df4e3a736f400a3ee6e54dd584a93473d70b7b17790a"
+    },
+    {
+      "id": "45829",
+      "title": "La araña negra, t. 1/9",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "766e8618093f3dc604f6ba85f4caa2c30d33d365576b68a1cfce9a1a042581cd"
+    },
+    {
+      "id": "45830",
+      "title": "La araña negra, t. 2/9",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "5c964f46ae899634c5f5bfcb1a37786d5c8b669d45e37578f7a7acc01c573731"
+    },
+    {
+      "id": "45831",
+      "title": "La araña negra, t. 3/9",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "4221e490cb6866f6ae819f65de2c26f4e3af92e728aec7e31d7edd53dcc2b7e4"
+    },
+    {
+      "id": "45832",
+      "title": "La araña negra, t. 4/9",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "12b3328f813474732d709f0a3fa92d7654f2f0df5758bafeb41d9b2a7146128a"
+    },
+    {
+      "id": "45833",
+      "title": "La araña negra, t. 5/9",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "3c8d93a59f2f89672fb912a17d8f60c07c471f7e832cd4a192369d7eb3bba15b"
+    },
+    {
+      "id": "45834",
+      "title": "La araña negra, t. 6/9",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "c806faf6fbd32cb86d75bfb3ca2abfe5b6de5adcda1f44980fed7d305296c798"
+    },
+    {
+      "id": "45835",
+      "title": "La araña negra, t. 7/9",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "80bc45c02095547d9b47e5cffc818d63908ede2cd6834b50682d0086de87df97"
+    },
+    {
+      "id": "45836",
+      "title": "La araña negra, t. 8/9",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "c639335123bc8ce4d313287c9a5cf1c4c626a09fcb6147044ac788188aa2ca3b"
+    },
+    {
+      "id": "45837",
+      "title": "La araña negra, t. 9/9",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "b5ff59b88ddec4b2efc50ba53815dfe927efe488d9bedf1970ad2f6d1509797b"
+    },
+    {
+      "id": "45945",
+      "title": "Antaño i Ogaño: Novelas i Cuentos de la Vida Hispano-Americana",
+      "authors": "Lastarria, José Victorino, 1817-1888",
+      "sha256": "065ab2f93c12a90f5ed574557fdf2c93fdfb1775ce95ed63d26d5a8a919d822b"
+    },
+    {
+      "id": "46000",
+      "title": "Cuentos ingenuos",
+      "authors": "Trigo, Felipe, 1864-1916",
+      "sha256": "7e1f8e03c0d248bb5519bcbec1471d1f947eda75bf3954821794b7f4c0082700"
+    },
+    {
+      "id": "46182",
+      "title": "Sonata de otoño; Sonata de invierno: memorias del Marqués de Bradomín",
+      "authors": "Valle-Inclán, Ramón del, 1866-1936",
+      "sha256": "f39396f4cc499f1a126cf26544b4d93b942f1ed993a851b7469227e4247202c9"
+    },
+    {
+      "id": "46201",
+      "title": "Orlando Furioso, Tomo I",
+      "authors": "Ariosto, Lodovico, 1474-1533; Aranda y Sanjuan, Manuel, 1845-1900 [Translator]",
+      "sha256": "39c0a41bb1b93606b18e347e9fce55695069ade9f6dcce65eb77acc3ddb4163c"
+    },
+    {
+      "id": "46279",
+      "title": "Los Merodeadores de Fronteras",
+      "authors": "Aimard, Gustave, 1818-1883; Sáenz de Urraca, J. F. [Translator]",
+      "sha256": "05f2892887024affb3ff907ec346c63a329eb6b623e0832f69b4be2e3d8674a9"
+    },
+    {
+      "id": "46496",
+      "title": "Cuentos Clásicos del Norte, Segunda Serie",
+      "authors": "Irving, Washington, 1783-1859; Hale, Edward Everett, 1822-1909; Hawthorne, Nathaniel, 1804-1864; Calderón de Pinillos, Carmen Torres, 1909-1943 [Translator]",
+      "sha256": "8b6c808a4018f123bf7ba9904256ea785d9746c076f9c71360dc1461782bb1f1"
+    },
+    {
+      "id": "47052",
+      "title": "Un libro para las damas: Estudios acerca de la educación de la mujer",
+      "authors": "Sinués de Marco, María del Pilar, 1835-1893",
+      "sha256": "a672b1979b43d8fe7423fad01116b4fc5414c504f4c4084fb6b1126e467473b5"
+    },
+    {
+      "id": "47057",
+      "title": "Las inquietudes de Shanti Andía",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "b7e5875e97ecf6ca34e31d93d54f1cd7c7cdc41d799b467a6dbf0377bc261883"
+    },
+    {
+      "id": "47092",
+      "title": "Historia de la decadencia de España",
+      "authors": "Cánovas del Castillo, Antonio, 1828-1897",
+      "sha256": "39390c183df9a6d323cc3e6d1c49665fb3085a280c6d57a450850b275d221601"
+    },
+    {
+      "id": "47103",
+      "title": "El aprendiz de conspirador",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "1bfbddd2a7aa863ce34d2ac96f4aaa70f893a465ceb01a57fd328da1e062d621"
+    },
+    {
+      "id": "47184",
+      "title": "Antología portorriqueña: Prosa y verso",
+      "authors": "Fernández Juncos, Manuel, 1846-1928",
+      "sha256": "31aa4c011ce50bda42072b66aa4b058cdab58c912cf2a9a96473c6c4038d2e77"
+    },
+    {
+      "id": "47287",
+      "title": "El libro de las mil noches y una noche; t. 1",
+      "authors": "Anonymous; Gómez Carrillo, Enrique, 1873-1927 [Author of introduction, etc.]; Blasco Ibáñez, Vicente, 1867-1928 [Translator]; Mardrus, J. C. (Joseph Charles), 1868-1949 [Translator]",
+      "sha256": "9bb58aa9e2563f8ebb2edc567b0ecedab1de529800cebc47555863b531632479"
+    },
+    {
+      "id": "47388",
+      "title": "Agua de Nieve (Novela)",
+      "authors": "Espina, Concha, 1869-1955",
+      "sha256": "d10def38fd5593939434b67fe0c551f9c7bd10446fda365349e312d40415ac9c"
+    },
+    {
+      "id": "47572",
+      "title": "La vieja verde: Estudios al natural",
+      "authors": "Fernández y González, Manuel, 1821-1888",
+      "sha256": "4bc787b342535d94e819ecf51ed1404c36bd2e4b20f11f66f861a569e9cc310a"
+    },
+    {
+      "id": "47584",
+      "title": "Noli me tángere\nNovela Tagala, Edición completa con notas de R. Sempau",
+      "authors": "Rizal, José, 1861-1896; Sempau, Ramón, 1871-1909 [Annotator]",
+      "sha256": null
+    },
+    {
+      "id": "47631",
+      "title": "El libro de las mil noches y una noche; t. 2",
+      "authors": "Anonymous; Blasco Ibáñez, Vicente, 1867-1928 [Translator]; Mardrus, J. C. (Joseph Charles), 1868-1949 [Translator]",
+      "sha256": "359f1dfaa2f6052b1036f51f458b0a15a1f3af4d85533c57ccdb83f5d48df5d2"
+    },
+    {
+      "id": "47650",
+      "title": "Prosas Profanas\nObras Completas Vol. II",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "c0d5ce68e267d9fc0df64d7fd8f402fcbeb71608357d38637840a2d281d8dca5"
+    },
+    {
+      "id": "47768",
+      "title": "La Gente Cursi: Novela de Costumbres Ridículas",
+      "authors": "Ortega y Frías, Ramón, 1825-1883",
+      "sha256": "9d4509f5c1818dbf15d5683546f65b63d696144ee9ad0d7db2c494e925968198"
+    },
+    {
+      "id": "47784",
+      "title": "Sí sé por qué: Novela",
+      "authors": "Trigo, Felipe, 1864-1916",
+      "sha256": "d7b7d48f01a060555d33dc3a6e071247a0ab90d34886502110172dd9947c962a"
+    },
+    {
+      "id": "48081",
+      "title": "Ruecas de Marfil (Novelas)",
+      "authors": "Espina, Concha, 1869-1955",
+      "sha256": "b8ec36dc2c9077dd2093b2381f87b89742ac9e26abcdc4d1db7603fefef9f9ee"
+    },
+    {
+      "id": "48091",
+      "title": "La familia de León Roch, Tomo 1",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "15e2d2ac87136ac4a7fc27b6d9a85fdfee7cb5eae5f23ea5ed548ca704588495"
+    },
+    {
+      "id": "48092",
+      "title": "La familia de León Roch, Tomo 2",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "f46a6336c9a4332979b2bd82eeab7c307048c63498d170c05f0f452f9bef32c6"
+    },
+    {
+      "id": "48093",
+      "title": "La familia de León Roch, Tomos 1 y 2",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "c91ed3423ffc36a32e930e83cc3582c9b8fa94fcd8fce0d66cb780adb8833380"
+    },
+    {
+      "id": "48302",
+      "title": "La enferma: novela",
+      "authors": "Zamacois, Eduardo, 1873-1971",
+      "sha256": "cf522dab5901e835e6be16b3e9fa0214bc6797b0d1a200c98cd27d879a8e876d"
+    },
+    {
+      "id": "48654",
+      "title": "Incesto: novela original",
+      "authors": "Zamacois, Eduardo, 1873-1971",
+      "sha256": "04ac9094a21f0864fbb085a4fe86369277c03bfe228e7eee6cc8acd83f15fcac"
+    },
+    {
+      "id": "48670",
+      "title": "Teatro galante",
+      "authors": "Zamacois, Eduardo, 1873-1971",
+      "sha256": "fac1c717da251c3a5e141a59e8ff9b7afdd4c67f9e1ffd499af3d96be42cac36"
+    },
+    {
+      "id": "48783",
+      "title": "El Escuadrón del Brigante",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "893440d31f594f92dc97bbc445855b132b2ec65d111db9eec5aeadcb04b5bbf4"
+    },
+    {
+      "id": "48903",
+      "title": "El libro de las mil noches y una noche; t. 3",
+      "authors": "Anonymous; Blasco Ibáñez, Vicente, 1867-1928 [Translator]; Mardrus, J. C. (Joseph Charles), 1868-1949 [Translator]",
+      "sha256": "676a012129f2e165910541c6ba0b5e9e10cd29866d3190775eebac1f2cab5616"
+    },
+    {
+      "id": "48940",
+      "title": "Lucrecia Borja: Estudio Histórico",
+      "authors": "Villa-Urrutia, W. R. de, 1850-1933",
+      "sha256": "4b9d9993be1e2968e0b58717fa633853b920c973ab58ac4f616bf746811b056e"
+    },
+    {
+      "id": "48944",
+      "title": "Gloria (primera parte)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "33afaa5a23cb27c0618d457c8c523aa25ac52dd74b3e4011491bfb2a8acc116c"
+    },
+    {
+      "id": "48945",
+      "title": "Gloria (segunda parte)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "dc605d520a456ad52e75b3d964eb6ab597c1b9a2a0acff8490f9e3316544e6eb"
+    },
+    {
+      "id": "48946",
+      "title": "Gloria (novela completa)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "e4e1310b303d904db2e725e71c269a762142728806003e1fa88442e85b3c43ed"
+    },
+    {
+      "id": "48954",
+      "title": "Despertar Para Morir (Novela)",
+      "authors": "Espina, Concha, 1869-1955",
+      "sha256": "e9f3dc842f8c1d66a7b0046b6b34e1df3bd2b278d2b9d8aac17c1112d0625811"
+    },
+    {
+      "id": "49063",
+      "title": "Orlando Furioso, Tomo II",
+      "authors": "Ariosto, Lodovico, 1474-1533; Aranda y Sanjuan, Manuel, 1845-1900 [Translator]",
+      "sha256": "94095ae717d08b1071485d341e1474aff4be770398d230e6b8a07ebc95e57da4"
+    },
+    {
+      "id": "49149",
+      "title": "Amor y Pedagogía",
+      "authors": "Unamuno, Miguel de, 1864-1936",
+      "sha256": "caf976d60c6b9ebcad095aa0015ca826ff241e8ec0c8c3fa61effb69f81f74fd"
+    },
+    {
+      "id": "49280",
+      "title": "Los Caminos del Mundo",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "d6ef5c50e7187dcf84b53760f75e9393ad6b04b0f2896f6f781be82b6f6bce05"
+    },
+    {
+      "id": "49333",
+      "title": "Coplas por la muerte de su padre",
+      "authors": "Manrique, Jorge, 1440?-1479; Foulché-Delbosc, R. (Raymond), 1864-1929 [Editor]",
+      "sha256": "f459305819c0549dc4e990b818e5d1d745e5a813a63132a2441923b6d6bd80f8"
+    },
+    {
+      "id": "49354",
+      "title": "Viaje a los Estados Unidos, Tomo I",
+      "authors": "Prieto, Guillermo, 1818-1897",
+      "sha256": "b4b12e37250a45c2b84674838375051b18661e3cc4917498e69970e21daea945"
+    },
+    {
+      "id": "49359",
+      "title": "El Campesino Puertorriqueño\nSus Condiciones Físicas, Intelectuales y Morales, Causas que la Determinan y Medios Para Mejorarlas",
+      "authors": "Valle Atiles, Francisco del, 1852-1928",
+      "sha256": "7297dfa579df3401c433a93ecbb19830fa092d8dc7726e5dc950898f046e83a9"
+    },
+    {
+      "id": "49376",
+      "title": "Del Plata al Niagara",
+      "authors": "Groussac, Paul, 1848-1929",
+      "sha256": "d70b8763e895123ecb493336301404889b26a31d8eab2c4c802812f2c7d152ba"
+    },
+    {
+      "id": "49388",
+      "title": "Sotileza",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "5f3816ade7836a24f4d0fa831e26b00d920474ac6c515209b6054e2ef1098f00"
+    },
+    {
+      "id": "49433",
+      "title": "Zaragoza",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "c7f230e929b76b8a3a20a25ce1b583dbc6850377bea874130c8652b3bdacda82"
+    },
+    {
+      "id": "49437",
+      "title": "Páginas escogidas",
+      "authors": "Machado, Antonio, 1875-1939",
+      "sha256": "b0086ab53525211bbabf24fb3291c94cd8fb4f619b014363fc8d27249266b342"
+    },
+    {
+      "id": "49470",
+      "title": "Con la Pluma y con el Sable: Crónica de 1820 a 1823",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "3e796df2a4f4e11d6cfa6863dca142c17dab62e67fffd932c175b6eabadbc655"
+    },
+    {
+      "id": "49560",
+      "title": "Monja y casada, vírgen y mártir",
+      "authors": "Riva Palacio, Vicente, 1832-1896",
+      "sha256": "ebe954cd98136668f850cfbef2cfbc44ccfe172935359a70a39867120083f89a"
+    },
+    {
+      "id": "49660",
+      "title": "La alhambra; leyendas árabes",
+      "authors": "Fernández y González, Manuel, 1821-1888",
+      "sha256": "074bc0c53fb7c16af5bdb5fbcc9e34643bc9330d8ffb1e2251e79183d839da73"
+    },
+    {
+      "id": "49756",
+      "title": "La Quimera",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "839b02380d8251cd5c10e8c226364de3df1025673df80b804589c06363ed6b2f"
+    },
+    {
+      "id": "49836",
+      "title": "Niebla (Nivola)",
+      "authors": "Unamuno, Miguel de, 1864-1936",
+      "sha256": "b530ddf942dd68efa7da283bb0d9455d8558ee0a4132c58b1583a0c9b54036c1"
+    },
+    {
+      "id": "49914",
+      "title": "Cancionero de Lope de Stúñiga: Códice del siglo XV.",
+      "authors": "Fuensanta del Valle, Feliciano Ramírez de Arellano, marqués de la, 1826-1896 [Editor]; Stúñiga, Lope de, active 15th century [Contributor]; Sancho Rayón, José León, 1830-1900 [Editor]",
+      "sha256": "df0d4aac9e82604913aadc6967afb59163b56087830539be37fed3165b249ed4"
+    },
+    {
+      "id": "50126",
+      "title": "Los Recursos de la Astucia",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "c36c4ecdd9caa637878791125cb476354d1a8bbc00f8eacd6807e7b0a61b6ef7"
+    },
+    {
+      "id": "50341",
+      "title": "Cantos de Vida y Esperanza, Los Cisnes y otros poemas.\nObras Completas Vol. VII",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "9e671b63e0dc4926bf05c4497f0996df83db639cd543f8ea89ca68508a047c57"
+    },
+    {
+      "id": "50365",
+      "title": "Los Raros\nObras Completas Vol. VI",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "3edaaf17741f9331c30f0a621bd0c8472eecb4edac5da01f38149c17b086d0b1"
+    },
+    {
+      "id": "50526",
+      "title": "Comentario del coronel Francisco Verdugo, de la guerra de Frisia,\nen xiv años que fue gobernador y capitan general de aquel estado y ejercito por el rey don Felipe II, nuestro señor",
+      "authors": "Verdugo, Francisco, 1537-1595; Fuensanta del Valle, Feliciano Ramírez de Arellano, marqués de la, 1826-1896 [Editor]; Sancho Rayón, José León, 1830-1900 [Editor]",
+      "sha256": "10947ec461beb765dedb0f3ef8aac3717f0f00d7632938185ad76063ca7feff4"
+    },
+    {
+      "id": "50726",
+      "title": "La Ruta del Aventurero",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "4ebb112ac5777d9cab74ab3a966e85572d8cb34d2d1a520e8e168a3b892417cc"
+    },
+    {
+      "id": "50757",
+      "title": "La cita: novelas",
+      "authors": "Zamacois, Eduardo, 1873-1971",
+      "sha256": "aea95833075c4c9785f6b7d1e0297f5a82ee957f5f3232a7544b9c7a26535503"
+    },
+    {
+      "id": "51019",
+      "title": "La Biblia en España, Tomo I (de 3)\nO viajes, aventuras y prisiones de un inglés en su intento de difundir las Escrituras por la Península",
+      "authors": "Borrow, George, 1803-1881; Azaña, Manuel, 1880-1940 [Translator]",
+      "sha256": "8690a53760ce0d9a87f83be173ed79cfd00c27478a3912e5d042b88f7553c52a"
+    },
+    {
+      "id": "51020",
+      "title": "La Biblia en España, Tomo II (de 3)\nO viajes, aventuras y prisiones de un inglés en su intento de difundir las Escrituras por la Península",
+      "authors": "Borrow, George, 1803-1881; Azaña, Manuel, 1880-1940 [Translator]",
+      "sha256": "48e47ebaf679c52151c493178a32b7414b4b1bcd5ed116ed61f28fa4391c41bd"
+    },
+    {
+      "id": "51029",
+      "title": "Letras\nObras Completas Vol. VIII",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "50251339ccd9b5bb256fa76e9c953c7b4815f1bca4f62617ae5aae60dd773ad7"
+    },
+    {
+      "id": "51130",
+      "title": "Tragicomedia de Lisandro y Roselia\nllamada Elicia, y por otro nombre cuarta obra y tercera Celestina.",
+      "authors": "Muñón, Sancho de, active 1542; Fuensanta del Valle, Feliciano Ramírez de Arellano, marqués de la, 1826-1896 [Editor]; Sancho Rayón, José León, 1830-1900 [Editor]",
+      "sha256": "33e59bc7f1f7daecb044be8632ef39abaebceab79459bd89d6b01560d68d5263"
+    },
+    {
+      "id": "51450",
+      "title": "La Sirena Negra",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "c547f28419cecab456da85666cba4f46781fd639602156c905979387a8aac824"
+    },
+    {
+      "id": "51458",
+      "title": "Canto a la Argentina, Oda a Mitre y otros poemas\nObras Completas Vol. IX",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "c3e3d0891723be762e2990917e6bb963dc69d140d4b342bf87184cf14e840f4d"
+    },
+    {
+      "id": "51465",
+      "title": "Comedia llamada Selvagia, Comedia Serafina",
+      "authors": "Villegas, Alonso de, 1534-; Fuensanta del Valle, Feliciano Ramírez de Arellano, marqués de la, 1826-1896 [Editor]; Sancho Rayón, José León, 1830-1900 [Editor]",
+      "sha256": "8b137618894b6736dde4eba223641e6fe84acef308f8bbeb3b3220be5c231199"
+    },
+    {
+      "id": "51569",
+      "title": "Poema del Otoño y otros poemas\nObras Completas Vol. XI",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "d68b4d306553b08f63911a39126808b5e3863b7fa2031d1cfaad5ccfebf0aa78"
+    },
+    {
+      "id": "51604",
+      "title": "Opiniones\nObras Completas Vol. X",
+      "authors": "Darío, Rubén, 1867-1916",
+      "sha256": "de885cf59de7ce756eafd2c8baa91fe22eedafaf5a5ad4648c2885fea13f090b"
+    },
+    {
+      "id": "51627",
+      "title": "Cuentos y crónicas\nObras Completas Vol. XIV",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "9a2fd28ae743d08352835ef9d4c1c7bfc59ac97021d747f4ba3316b8ebe7272b"
+    },
+    {
+      "id": "51689",
+      "title": "La Biblia en España, Tomo III (de 3)\nO viajes, aventuras y prisiones de un inglés en su intento de difundir las Escrituras por la Península",
+      "authors": "Borrow, George, 1803-1881; Azaña, Manuel, 1880-1940 [Translator]",
+      "sha256": "56a288747283402e102a9d6ceb5a51c5fa7df1f7db1d74b99d6f59be3d7a4f6c"
+    },
+    {
+      "id": "51711",
+      "title": "El Canto Errante\nObras Completas Vol. XVI",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "9eee9c7a041cf3cf7e3531328a012585d7f597c66eb3ddb9a10c8db07e21893c"
+    },
+    {
+      "id": "51721",
+      "title": "De carne y hueso; cuentos",
+      "authors": "Zamacois, Eduardo, 1873-1971",
+      "sha256": "d62648a26036cc5d7f7583986bf22844a5fe9438cd69af5003d5f72ca3603c8e"
+    },
+    {
+      "id": "51724",
+      "title": "La Esfinge Maragata: Novela",
+      "authors": "Espina, Concha, 1869-1955",
+      "sha256": "f24e2f0a6a857e663c4c7b8a2272ccbea5cf7cd416184105bcd62d207db97dcc"
+    },
+    {
+      "id": "51858",
+      "title": "Los Contrastes de la Vida",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "1bcbe3f2dd21393675daf40a01ef38516c83909ed31de51cd4ebfb2bc0793189"
+    },
+    {
+      "id": "51870",
+      "title": "Peregrinaciones\nObras Completas Vol. XII",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "412cf3bc959d75ffdec184a42659179919f3700ae81405da505a341c91a5e007"
+    },
+    {
+      "id": "52050",
+      "title": "Autobiografía\nObras Completas Vol. XV",
+      "authors": "Darío, Rubén, 1867-1916",
+      "sha256": "d83504c8f8ba3341a16690843c4886378be5dd72033e280bdc8b212050910d35"
+    },
+    {
+      "id": "52093",
+      "title": "Las Ilusiones del Doctor Faustino, v.1",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "cc8c58c560a80280c60fd8b818612b2bc261d6bc2f8ca4cc49eb19fb44550533"
+    },
+    {
+      "id": "52392",
+      "title": "Miau",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "ed6b1e487e3137367431ebe0fe42cb53d96fdc6742b4196db47f3c607e71ee19"
+    },
+    {
+      "id": "52502",
+      "title": "La Igualdad Social y Política y sus Relaciones con la Libertad",
+      "authors": "Arenal de García Carrasco, Concepción, 1820-1893",
+      "sha256": "9be4e683912daf8b296b8669af76d962a11ea1685c9d7c8dc5d3d34a51efd007"
+    },
+    {
+      "id": "52597",
+      "title": "Insolación y Morriña (Dos historias amorosas)",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "986bedaf0ef8a5dd61950c61eebad9a412071841435554751afa054b6b6c3953"
+    },
+    {
+      "id": "52795",
+      "title": "El libro rojo, 1520-1867, Tomo I",
+      "authors": "Riva Palacio, Vicente, 1832-1896; Martinez de la Torre, Rafael, 1828-1876; Mateos, Juan A. (Juan Antonio), 1831-1913; Payno, Manuel, 1810-1894",
+      "sha256": "a6d34a452c943ee3d0c5f35419dbc6fc4f54899c3e86ae3d45c30b0fb2bd4f74"
+    },
+    {
+      "id": "52837",
+      "title": "Libro intitulado El cortesano. Libro de motes de damas y caballeros",
+      "authors": "Milán, Luis, 1507?-1559; Fuensanta del Valle, Feliciano Ramírez de Arellano, marqués de la, 1826-1896 [Editor]; Sancho Rayón, José León, 1830-1900 [Editor]",
+      "sha256": "8dc2803cffb01f076c65b4b2f592b2792a03e96309c2af677be48f58ce451c5e"
+    },
+    {
+      "id": "52857",
+      "title": "Tierras Solares\nObras Completas Vol. III",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "200e79f6c41cf3a300fb67319d79d27448da89624a46613f0a44386b986697f0"
+    },
+    {
+      "id": "52894",
+      "title": "Azul...\nObras Completas Vol. IV",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "00eb9afa6dd2eec37ca1a0947d376b27a91eb916c471d7e83709db642753e016"
+    },
+    {
+      "id": "53003",
+      "title": "La Veleta de Gastizar",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "4fb1560a72c874642374cefa2a7f9130e1eceace8c203101e0e1ac9d8bcd1b84"
+    },
+    {
+      "id": "53207",
+      "title": "Dramas de Guillermo Shakspeare [vol. 1]",
+      "authors": "Shakespeare, William, 1564-1616; Menéndez y Pelayo, Marcelino, 1856-1912 [Translator]",
+      "sha256": "cb454e4567e60a4c8f5952b366ab91d0dc5f5ff0b4a8469569fa14972080ccdd"
+    },
+    {
+      "id": "53294",
+      "title": "Recuerdos Del Tiempo Viejo",
+      "authors": "Zorrilla, José, 1817-1893",
+      "sha256": "4ad38541686ac9806b6c31f1433f055d8ebfa2d09fa51d46517747bf1be03ee8"
+    },
+    {
+      "id": "53330",
+      "title": "Dafnis y Cloe; leyendas del antiguo Oriente (fragmentos)",
+      "authors": "Valera, Juan, 1824-1905; Longus",
+      "sha256": "aa03a1da89223fc0de686cf73e2fbbd7eae1cfa610201123df12d1f2f3551afe"
+    },
+    {
+      "id": "53355",
+      "title": "La novela en el tranvía",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "e075c82eba3db24a8e341099b01db2048d291358a07277960ebafbcf9aa87fea"
+    },
+    {
+      "id": "53405",
+      "title": "El libro rojo, 1520-1867, Tomo II",
+      "authors": "Riva Palacio, Vicente, 1832-1896; Martinez de la Torre, Rafael, 1828-1876; Mateos, Juan A. (Juan Antonio), 1831-1913; Payno, Manuel, 1810-1894",
+      "sha256": "06b3c256558a87735dac9e727f5f80ab9b75986bef327a718aa0d4d97eb9bbd3"
+    },
+    {
+      "id": "53413",
+      "title": "Prosa Política (Las Repúblicas Americanas)\nObras Completas Vol. XIII",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "58607a38cfd7033bad0cb8711c822ff6c39b351cedebe0a47df056a569a942a2"
+    },
+    {
+      "id": "53429",
+      "title": "El sabor de la tierruca",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "7a0c14d7938b571492563b7c8fd85678cfae2e3ac138b6b27356863f597fa333"
+    },
+    {
+      "id": "53436",
+      "title": "Las Ilusiones del Doctor Faustino, v.2",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "b4c1d76ee6927526d4efb6156c90105b0f5e016385abd465e0b2ac0fb1692ff2"
+    },
+    {
+      "id": "53517",
+      "title": "Los Caudillos de 1830",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "2ea04ea4b05fa962c91599d842a26bfd6d4823c379e6f1eb859923652f6e2671"
+    },
+    {
+      "id": "53552",
+      "title": "Obras escogidas",
+      "authors": "Bécquer, Gustavo Adolfo, 1836-1870; Álvarez Quintero, Joaquín, 1873-1944 [Author of introduction, etc.]; Álvarez Quintero, Serafín, 1871-1938 [Author of introduction, etc.]",
+      "sha256": "c6389dc7ac28c8d70bfccd1a0d9099938e1a24efc7f4bea8c1f4f5440e434dc0"
+    },
+    {
+      "id": "53741",
+      "title": "Recuerdos de Italia (parte 1 de 2)",
+      "authors": "Castelar, Emilio, 1832-1899",
+      "sha256": "afd415d0fa9115661e8ea91ce8a474bef9db4e570d986ffd18eeb7e258ba0867"
+    },
+    {
+      "id": "53742",
+      "title": "Recuerdos de Italia (parte 2 de 2)",
+      "authors": "Castelar, Emilio, 1832-1899",
+      "sha256": "48c32e7a5e1618d0a9ed5d8b707e0e14fd77e75a3853bdd179c2bf8cf68aa489"
+    },
+    {
+      "id": "53743",
+      "title": "El misterio de un hombre pequeñito: novela",
+      "authors": "Zamacois, Eduardo, 1873-1971",
+      "sha256": "ca738851ae568d145ce54ccf1e0da61e284c37f962d9018747982e6f09c8dfb8"
+    },
+    {
+      "id": "53798",
+      "title": "Ranchos (Costumbres del Campo)",
+      "authors": "Viana, Javier de, 1868-1926",
+      "sha256": "75bd3d739d2de68a48c13ce0ad56a1c968e0d683627c102ad6a1763780569444"
+    },
+    {
+      "id": "53837",
+      "title": "Antología de prosistas castellanos",
+      "authors": "Menéndez Pidal, Ramón, 1869-1968 [Compiler]",
+      "sha256": "d8f3def652da45df483057dc6a190adea92dad83512539761221cf9a2401ff2d"
+    },
+    {
+      "id": "53867",
+      "title": "Lira Póstuma\nObras Completas Vol. XXI",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "89c18a5fd413fdf93aa6e63733d1bfc9c80302bc7040dff03ad8806359174473"
+    },
+    {
+      "id": "53927",
+      "title": "Apuntes biograficos de escritores, oradores y hombres de estado de la Republica Argentina",
+      "authors": "Gutiérrez, Juan María, 1809-1878",
+      "sha256": "3f6ec49578d79ad44424e4b90683cf136bb63db0a6fb4871edc65fbddc28877a"
+    },
+    {
+      "id": "53930",
+      "title": "Parisiana\nObras Completas, Vol. V",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "b5ae848dd7992e557d1688f61139ad7e4bbc6152fef93462369df6ee1076e11d"
+    },
+    {
+      "id": "53947",
+      "title": "La señorita de Trevelez: Farsa cómica en tres actos",
+      "authors": "Arniches y Barrera, Carlos, 1866-1943",
+      "sha256": "47e24e1db31e548d01b5a28b17abe12d006d14915d67a8c78f8d784930d98335"
+    },
+    {
+      "id": "54064",
+      "title": "La cruz en América (Arqueología Argentina)",
+      "authors": "Quiroga, Adán, 1863-1904; Lafone Quevedo, Samuel A. (Samuel Alexander), 1835-1920 [Author of introduction, etc.]",
+      "sha256": "af29b74b3e67c6b8860208c9768e59b7f96db8434b6b438856ff9545aab0548a"
+    },
+    {
+      "id": "54112",
+      "title": "Todo al Vuelo\nObras Completas Vol. XVIII",
+      "authors": "Darío, Rubén, 1867-1916",
+      "sha256": "8fb89592cc0583839649933b8cee99d4feaeaa083d9e4c1f69a79d3caee278fe"
+    },
+    {
+      "id": "54120",
+      "title": "La Isabelina",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "d32c343311005a1aba93f328e3c6fd4f8ca5b00a85a6b7b211a6f5d48d107401"
+    },
+    {
+      "id": "54228",
+      "title": "El buey suelto... Cuadros edificantes de la vida de un solterón",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "86d4ce64798e397a7cc3335c63c5cfdf25fbc7159cbfbcd436a1dcdebbc4515b"
+    },
+    {
+      "id": "54282",
+      "title": "Socialismo y ciencia positiva (Darwin-Spencer-Marx)",
+      "authors": "Ferri, Enrico, 1856-1929; Payró, Roberto Jorge, 1867-1928 [Translator]",
+      "sha256": "7aad2aca491bf7a15ecd484e5f77ba9889e1f4ebb6d2c07347e21fa509c67395"
+    },
+    {
+      "id": "54283",
+      "title": "De Sobremesa; crónicas, Primera Parte (de 5)",
+      "authors": "Benavente, Jacinto, 1866-1954",
+      "sha256": "506c3c56a34b359d97e6a4d809e6341a9f8133b036e9f1fd715ac515a13cdbb2"
+    },
+    {
+      "id": "54285",
+      "title": "El Sabor de la Venganza",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "1b5886e7fb0a75f4cdbcb2a49eed91c9a956f4e89ba42f6465133430478dadcc"
+    },
+    {
+      "id": "54386",
+      "title": "Paris en América",
+      "authors": "Laboulaye, Édouard, 1811-1883; Mansilla, Lucio V., 1831-1913 [Translator]; Sarmiento, Domingo Faustino, 1811-1888 [Translator]",
+      "sha256": "985e61990f9a4766b475d49e5cea7f4e3ce2f01d177fedca3ac3c6c863ed7b6c"
+    },
+    {
+      "id": "54423",
+      "title": "Realidad: Novela en cinco Jornadas",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "09dd516e26df19b60c5236427ed15529e5ddb0497eb3e5fbeb7c44300c2dbc3f"
+    },
+    {
+      "id": "54430",
+      "title": "Las noches mejicanas",
+      "authors": "Aimard, Gustave, 1818-1883; Calvo, Luis, 1898-1991 [Translator]",
+      "sha256": "bc0f756ae58016e3746617cd442a53a46ee2cf783c051eda5d9c8631b7b38554"
+    },
+    {
+      "id": "54436",
+      "title": "Teatro selecto, tomo 1 de 4",
+      "authors": "Calderón de la Barca, Pedro, 1600-1681; Menéndez y Pelayo, Marcelino, 1856-1912 [Commentator]",
+      "sha256": "03a72bca7e3d04ed909c378f3469d26b4e033bee8fb757ea987d870d5c3c13b2"
+    },
+    {
+      "id": "54471",
+      "title": "El Viaje a Nicaragua é Historia de mis libros\nObras Completas, Vol. XVII",
+      "authors": "Darío, Rubén, 1867-1916; Ochoa, Enrique [Illustrator]",
+      "sha256": "3e27bc06db48b384b81f29f73495f7f781219c54bbf77e0c23f7db823d6df8c1"
+    },
+    {
+      "id": "54521",
+      "title": "La Incógnita",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "40e5a19d4a255534065980b7da639fded320b56732281ed2d293edaf3021f434"
+    },
+    {
+      "id": "54522",
+      "title": "La Muerte Del Cisne",
+      "authors": "Reyles, Carlos, 1868-1938",
+      "sha256": "ce59639ed0fceb8bb1f52de6c47583625f11075a1f1005040f9930bb37ee2565"
+    },
+    {
+      "id": "54791",
+      "title": "El Tesoro de Gastón: Novela",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921; Passos, José [Illustrator]",
+      "sha256": "a92f3af52ad8d62a23923d5ad1cbba43ab10860efb7b6f42f0db65e9d0320208"
+    },
+    {
+      "id": "54861",
+      "title": "Torquemada en la cruz",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "f8fd1b1220ebe4177de0d1477da0f18aa2e4c62997e4caa2a1b72b5fcd97319f"
+    },
+    {
+      "id": "54934",
+      "title": "España Contemporánea\nObras Completas Vol. XIX",
+      "authors": "Darío, Rubén, 1867-1916",
+      "sha256": "c69567f7bb57fad50c7e94189941ea71d70a6530f4a76f504b1443bb56633e5a"
+    },
+    {
+      "id": "55038",
+      "title": "De Sobremesa; crónicas, Segunda Parte (de 5)",
+      "authors": "Benavente, Jacinto, 1866-1954",
+      "sha256": "e5bea0a7d56a5baa3fdee660f5f495df25ca4a5caafd8fba53b9d6d2e2ba1d5f"
+    },
+    {
+      "id": "55058",
+      "title": "La Puchera",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "9e2252291f950ca68b9d0c8e7cb4d8d6d17eeafc1be81c2d9dc5c782f849fda0"
+    },
+    {
+      "id": "55139",
+      "title": "Torquemada en el purgatorio",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "7b90bb57c7d86c89f58df4b57313fae71776d240d5f0359a97120dbe48996db1"
+    },
+    {
+      "id": "55157",
+      "title": "Las Furias",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "aeb7f28e50331a1a3290f85922c4ccec115545f3a85102c25e4624fb638ecc09"
+    },
+    {
+      "id": "55215",
+      "title": "Cuando la tierra era niña",
+      "authors": "Hawthorne, Nathaniel, 1804-1864; Milà i Fontanals, Pau, 1810-1883 [Illustrator]; Martínez Sierra, Gregorio, 1881-1947 [Translator]",
+      "sha256": "ac84918ca7e032da3653e0379bc38d92b155b3ab2649b7fb6249cbd7b62b9c55"
+    },
+    {
+      "id": "55440",
+      "title": "Estudio descriptivo de los monumentos árabes de Granada, Sevilla y Córdoba\nó sea La Alhambra, el Alcázar y la Gran Mezquita de Occidente",
+      "authors": "Contreras, Rafael, 1826-1890",
+      "sha256": "f714ae8bc55b4182757300c27213533fe18cc23723629bb4be12ae9ef4da719f"
+    },
+    {
+      "id": "55448",
+      "title": "La media noche: visión estelar de un momento de guerra",
+      "authors": "Valle-Inclán, Ramón del, 1866-1936",
+      "sha256": "ae8606300b8d56121a90f1fbb93834b3de7dc232a654640c9d1d481997d22db3"
+    },
+    {
+      "id": "55480",
+      "title": "Granada, Poema Oriental, precedido de la Leyenda de al-Hamar, Tomo 1",
+      "authors": "Zorrilla, José, 1817-1893",
+      "sha256": "284e39d59e0aa67b94816d2fa3e381cc5a0c7dbbb0b08f4d144e88e6a9ea2763"
+    },
+    {
+      "id": "55514",
+      "title": "Cuentos de amor",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "ff1b45edb57281e4763cb15565cd11e399c751b827f987a5e1f5997b6cb8494c"
+    },
+    {
+      "id": "55563",
+      "title": "El amigo Manso",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "6e11ad5f2e1e5a25afd7ef2ae206bfd7edc95f7aa2b71a54226cb09c09535d1d"
+    },
+    {
+      "id": "55616",
+      "title": "Prosa Dispersa\nObras Completas Vol. XX",
+      "authors": "Darío, Rubén, 1867-1916",
+      "sha256": "bb569536663d8770a171c59f989c01934f18ea8780837e373026844869c4f8d4"
+    },
+    {
+      "id": "55812",
+      "title": "Cuentos de navidad y reyes; cuentos de la patria; cuentos antiguos",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "0345485bb2a480bfa7524422fc315ea5a76cf35ffae9e12344fcfb6c8a5dd551"
+    },
+    {
+      "id": "55882",
+      "title": "La dama joven",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "b9af3004aec295df771fe9b7d1b222b35ab7c40c7f6809dc1c31d294071eb6b2"
+    },
+    {
+      "id": "55915",
+      "title": "Torquemada y San Pedro",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "5962517a8c3d17e7a16da82f1a27d34bdd8b738475ac9ca7ca5cc50cb2f54d13"
+    },
+    {
+      "id": "55916",
+      "title": "Tres novelas ejemplares y un prólogo",
+      "authors": "Unamuno, Miguel de, 1864-1936",
+      "sha256": "1911ca418082af6c4fe75be8ec77182d354bb582f68b887fc6ab271d680b0e73"
+    },
+    {
+      "id": "55917",
+      "title": "Teatro selecto, tomo 2 de 4",
+      "authors": "Calderón de la Barca, Pedro, 1600-1681; Menéndez y Pelayo, Marcelino, 1856-1912 [Commentator]",
+      "sha256": "93e41caced114faa5bd539bcfa8dc23e412d08a5ba91409fb32ebfc93bf046ab"
+    },
+    {
+      "id": "56044",
+      "title": "Dulce Dueño",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "cecf95c2567d797c840dacbc45d881736f5e482a303f3a168f60c577276214ff"
+    },
+    {
+      "id": "56047",
+      "title": "Cabezas: Pensadores y Artistas, Políticos\nObras Completas Vol. XXII",
+      "authors": "Darío, Rubén, 1867-1916",
+      "sha256": "094860fdff41ca235d302c5901a6ec08e71e67b74fd37ec3bed5d3d9896c06e7"
+    },
+    {
+      "id": "56219",
+      "title": "I. Origen de los indios de América. II. Origen y civilizaciones de los indígenas del Perú.",
+      "authors": "Prince, Carlos, 1836-1919",
+      "sha256": "feeb494b2ea5badc3120baf40cd57acf82bd091ca5c88da2599dc7a0fc8a8c68"
+    },
+    {
+      "id": "56451",
+      "title": "El Payador, Vol. I\nHijo de la Pampa",
+      "authors": "Lugones, Leopoldo, 1874-1938",
+      "sha256": "4ee9e199199818c201adea287ae824ceef994d779917381d424c22a1f62c2baa"
+    },
+    {
+      "id": "56519",
+      "title": "Viaje a los Estados Unidos, Tomo II",
+      "authors": "Prieto, Guillermo, 1818-1897",
+      "sha256": "46853278a44ef285a8f9e2cdb107287f30d8fc72039217a703c237de49c1a6e6"
+    },
+    {
+      "id": "56770",
+      "title": "De Sobremesa; crónicas, Tercera Parte (de 5)",
+      "authors": "Benavente, Jacinto, 1866-1954",
+      "sha256": "620c870c482305c967e111aa0119a4f093cb4d7a85b0776960d0fc24bf57af39"
+    },
+    {
+      "id": "57035",
+      "title": "Comedias inéditas",
+      "authors": "Vega, Lope de, 1562-1635; Fuensanta del Valle, Feliciano Ramírez de Arellano, marqués de la, 1826-1896 [Editor]; Sancho Rayón, José León, 1830-1900 [Editor]",
+      "sha256": "6eb98d24fb6d269e82c151d9ce1f1b440699b6480d7f667acffc6b2d988fb1a2"
+    },
+    {
+      "id": "57261",
+      "title": "El Doctor Centeno (novela completa)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "f12082c81e053ca0b6d226111efc42c91d8b57a3eea2c46e797f440832a5f062"
+    },
+    {
+      "id": "57263",
+      "title": "El Doctor Centeno (Tomo I)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "225c0819b26c7b9bd26a481560b7ea3d5e5ccb57fbbbcc0a4c763546f61547cf"
+    },
+    {
+      "id": "57264",
+      "title": "El Doctor Centeno (Tomo II)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "c3e8c3c9b2ca9705eb722a322202086486924ddb456191e5306c621b1ae9300d"
+    },
+    {
+      "id": "57303",
+      "title": "La Divina Comedia",
+      "authors": "Dante Alighieri, 1265-1321; De Sanctis, Francesco, 1817-1883 [Contributor]; Aranda y Sanjuan, Manuel, 1845-1900 [Translator]",
+      "sha256": "74ff194733d481f4b4243af77e66581506fc6a99618715d4e99e4e9d930e98db"
+    },
+    {
+      "id": "57550",
+      "title": "El Folk-lore Filipino (Tomo I)",
+      "authors": "Reyes y Florentino, Isabelo de los, 1864-1938",
+      "sha256": "549260795a7c76190f2dc6a8726307fbdbe513ca87eff515cf30682d6745f014"
+    },
+    {
+      "id": "57648",
+      "title": "Romancero selecto del Cid",
+      "authors": "Anonymous; Milá y Fontanals, Manuel, 1818-1884 [Author of introduction, etc.]",
+      "sha256": "14377868253bfa6276286c69ceae8da60ac7c670210ef719413f984d0fd07fc0"
+    },
+    {
+      "id": "57654",
+      "title": "La Ilíada",
+      "authors": "Homer, 751? BCE-651? BCE; Church, Alfred John, 1829-1912 [Illustrator]; Flaxman, John, 1755-1826 [Illustrator]; Segalá y Estalella, Luis, 1873-1938 [Translator]",
+      "sha256": "f1c80b3205fb203949de3d2399ce871735c3803ad115ca7904c1b17cb477ce44"
+    },
+    {
+      "id": "57781",
+      "title": "Cañas y barro: Novela",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "46a2a88d8a36fee7a4bc48c4d0b9cb6d2623e03e182f6f1db3c74553c8faafb7"
+    },
+    {
+      "id": "57828",
+      "title": "Cosas de España; tomo 1\n(El país de lo imprevisto)",
+      "authors": "Ford, Richard, 1796-1858; Mesa y Rosales, Enrique de, 1879-1929 [Translator]",
+      "sha256": "d0f09e77475e9069556f7ff40e3f92e26de102bb9db84c88f60472b3419bcab4"
+    },
+    {
+      "id": "57960",
+      "title": "Historia de América desde sus tiempos más remotos hasta nuestros días, tomo I",
+      "authors": "Ortega Rubio, Juan, 1845-1921",
+      "sha256": "41744c46a7d1119ebeae5d9d8b33eb82520e5fc2b6df9aec98c9b0a4d47e6c06"
+    },
+    {
+      "id": "58049",
+      "title": "El Marqués de Bradomín: Coloquios Románticos",
+      "authors": "Valle-Inclán, Ramón del, 1866-1936",
+      "sha256": "8d35baac5f485d7b5953de021cea1202b95dfeb3b2c656353e9cec7917848ca6"
+    },
+    {
+      "id": "58059",
+      "title": "La madre naturaleza (2ª parte de Los pazos de Ulloa)",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "435d5f967f513e9ae9f12e1a3ad2535e29c92f9d524e491f6b2d1ba127f2e551"
+    },
+    {
+      "id": "58221",
+      "title": "La Odisea",
+      "authors": "Homer, 751? BCE-651? BCE; Flaxman, John, 1755-1826 [Illustrator]; Paget, Walter, 1863-1935 [Illustrator]; Segalá y Estalella, Luis, 1873-1938 [Translator]",
+      "sha256": "0b3b594cb63b2da3510aa224a29f310c789fe476066208f705ed02c1bfe97a86"
+    },
+    {
+      "id": "58275",
+      "title": "Granada, Poema Oriental, precedido de la Leyenda de al-Hamar, Tomo 2",
+      "authors": "Zorrilla, José, 1817-1893",
+      "sha256": "28a89339670297d6f447637a6d3f399f091ff678e374f4db2ac970234d51c8ad"
+    },
+    {
+      "id": "58298",
+      "title": "La dama errante\nLa raza, Tomo I",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "e8456ced6f72d236db93009b9ae2b3efef65a78c966da6f81c6118fbe2fa0270"
+    },
+    {
+      "id": "58331",
+      "title": "Recuerdos de mi vida (tomo 1 de 2)",
+      "authors": "Ramón y Cajal, Santiago, 1852-1934",
+      "sha256": "04fab9742075bb22d0f9aea5772e9381681561a59518a283f53d4442aa5842e7"
+    },
+    {
+      "id": "58375",
+      "title": "La Caravana Pasa\nObras Completas Vol. I",
+      "authors": "Darío, Rubén, 1867-1916; Ghiraldo, Alberto, 1874-1946 [Author of introduction, etc.]",
+      "sha256": "4b796a35a59c1ae8d3c0abf0c73532324ee00fa9cc83a6f72ccc64913c3ed3ba"
+    },
+    {
+      "id": "58425",
+      "title": "Mitos, supersticiones y supervivencias populares de Bolivia",
+      "authors": "Paredes, M. Rigoberto (Manuel Rigoberto), 1870-1950; Díaz Romero, B. (Belisario), 1870-1940 [Commentator]",
+      "sha256": "a5451d5c87cf5cd010298f2f8fb5116b9366789845ae0854e107071657b4fae4"
+    },
+    {
+      "id": "58484",
+      "title": "De Sobremesa; crónicas, Cuarta Parte (de 5)",
+      "authors": "Benavente, Jacinto, 1866-1954",
+      "sha256": "b1a0a65f6c196db7b10624db2086d73294f4adc11ece6e585c9d126a7d967530"
+    },
+    {
+      "id": "58545",
+      "title": "De Sobremesa; crónicas, Quinta Parte (de 5)",
+      "authors": "Benavente, Jacinto, 1866-1954",
+      "sha256": "e894aa436b1b0f24094535058ff8837a9b3f83af868832f3352107b2de741194"
+    },
+    {
+      "id": "58643",
+      "title": "Teatro selecto, tomo 3 de 4",
+      "authors": "Calderón de la Barca, Pedro, 1600-1681; Menéndez y Pelayo, Marcelino, 1856-1912 [Commentator]",
+      "sha256": "ac7e77341c3c9871f5c414d3269979c75f1b6ddaae664ef37c2503ef3135cf18"
+    },
+    {
+      "id": "58713",
+      "title": "México tal cual es",
+      "authors": "Fornaro, Carlo de, 1871-1949",
+      "sha256": "2a1f391a7b9f4997948d644528fc7063b238e803472e7ffe13133d94619ee92e"
+    },
+    {
+      "id": "58910",
+      "title": "Viaje a los Estados Unidos, Tomo III",
+      "authors": "Prieto, Guillermo, 1818-1897",
+      "sha256": "3d7431cde1d6de771cc3db409d795221baad6ccc1925965e0b36450e6057183d"
+    },
+    {
+      "id": "58916",
+      "title": "Cosas de España; tomo 2\n(El país de lo imprevisto)",
+      "authors": "Ford, Richard, 1796-1858; Mesa y Rosales, Enrique de, 1879-1929 [Translator]",
+      "sha256": "22d8d099d07892f434e7d6170e18b643ba7fcd0c76a6d120392f9ecf39eac981"
+    },
+    {
+      "id": "59154",
+      "title": "El Niño de la Bola: Novela",
+      "authors": "Alarcón, Pedro Antonio de, 1833-1891",
+      "sha256": "0e60f301995ea043a2db67cf26f41d36b4b34e54d1b2d49ebefdffb83df98056"
+    },
+    {
+      "id": "59244",
+      "title": "Si yo fuera rico! Novela original",
+      "authors": "Larra, Luis Mariano de, 1830-1901",
+      "sha256": "274e41678e44d73e7812393ce2378dc5735a7d08e442d888e3dafb3f043e6bb3"
+    },
+    {
+      "id": "59492",
+      "title": "Don Álvaro, o, La fuerza del Sino",
+      "authors": "Rivas, Angel de Saavedra, duque de, 1791-1865",
+      "sha256": "fc61d9aa44ef08878336f9c845ce3cfac4eb78ce604673c26c3084f6ca1b65f0"
+    },
+    {
+      "id": "59629",
+      "title": "Juan José: Drama en tres actos y en prosa",
+      "authors": "Dicenta, Joaquín, 1862-1917",
+      "sha256": "694e57f1b9698ab268d132013e7135ca4a9c8837c035af153e16810daf35ed73"
+    },
+    {
+      "id": "59686",
+      "title": "Dramas de Guillermo Shakspeare [vol. 4]",
+      "authors": "Shakespeare, William, 1564-1616; Márquez, José Arnaldo, 1830-1904 [Translator]",
+      "sha256": "38065428940d1efce66d12094eb7942c9ebd31e9b314733674a6566145dadf78"
+    },
+    {
+      "id": "59852",
+      "title": "Del sentimiento trágico de la vida",
+      "authors": "Unamuno, Miguel de, 1864-1936",
+      "sha256": "b144452a943c7a494c9a7901116a5405d2e0c62f54d722ee7d46ab07e8063815"
+    },
+    {
+      "id": "59879",
+      "title": "Américo Vespucio",
+      "authors": "Pérez Gomar, G. (Gregorio), 1834-1885",
+      "sha256": "f062153d96f6db9f11d06a2600f80b9288f6f41045bf52525d105abace80dba9"
+    },
+    {
+      "id": "60137",
+      "title": "Una Cristiana",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "123da39923e783918b33b7ed3a92b34a712cdead8f902ebe7cc2ed21dea2847f"
+    },
+    {
+      "id": "60147",
+      "title": "Vida del escudero Marcos de Obregón",
+      "authors": "Espinel, Vicente, 1550?-1624; Pellicer, José Luis, 1842-1901 [Illustrator]",
+      "sha256": "8e203e46c439b8d0e847360be079a7a9973969b76ff48c6ed4c13df91a99bf38"
+    },
+    {
+      "id": "60210",
+      "title": "Las fiestas de San Juan\nReseña histórica de lo que han sido y de lo que son relación verídica de las que se celebran en este año de 1868",
+      "authors": "Asenjo y Arteaga, Federico, 1831-1893",
+      "sha256": "3fee23b4cf5fddf6ca1b2377bb40091b95c0d92784530587e91c2edd024c64dd"
+    },
+    {
+      "id": "60284",
+      "title": "Clemencia: Novela de costumbres",
+      "authors": "Caballero, Fernán, 1796-1877",
+      "sha256": "a8295bd6adb56dec4d2cc8a4e867e91c18de32cb64d66eba17fb01f51e1e11d0"
+    },
+    {
+      "id": "60376",
+      "title": "Cuentos de poeta",
+      "authors": "Blanco-Fombona, Rufino, 1874-1944",
+      "sha256": "20c8150fdba6e600033118d3e6c6c6ba137678864fa8403967b7e37925c9f997"
+    },
+    {
+      "id": "60464",
+      "title": "El árbol de la ciencia: novela",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "c4294ba77444e8a169392498119c45ef341c3495a31375a5f2a7105abb18ef13"
+    },
+    {
+      "id": "60510",
+      "title": "Deberes de buena sociedad",
+      "authors": "Fabra, Camilo, 1833-1902; Baró, Teodoro, 1842-1916 [Author of introduction, etc.]",
+      "sha256": "9b37d99d08743a3d98bc2f565deb31b6c7313cf41b0aadfa37c9cbda33142ff5"
+    },
+    {
+      "id": "60634",
+      "title": "Divertidas aventuras del nieto de Juan Moreira",
+      "authors": "Payró, Roberto Jorge, 1867-1928",
+      "sha256": "7a556b84f0031fbedb32b4dff8d5b5bfcb65aac059ef308b3a6eb66f9847b9bd"
+    },
+    {
+      "id": "60675",
+      "title": "Recuerdos de mi vida (tomo 2 de 2)",
+      "authors": "Ramón y Cajal, Santiago, 1852-1934",
+      "sha256": "3b372084f9f519901f9e467b4aa5e3be3c129da4699686024781b04c3a324493"
+    },
+    {
+      "id": "60927",
+      "title": "Comedias escogidas",
+      "authors": "Fernández de Moratín, Leandro, 1760-1828; Molière, 1622-1673; Yxart, Josep, 1852-1895 [Commentator]",
+      "sha256": "5eb41f710c9d9120280a854dcbf61f1a2f4bcae4fae548a01c0eef1730e70961"
+    },
+    {
+      "id": "61189",
+      "title": "El amor, el dandysmo y la intriga",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "66fc37c5baeba029b5482767609fdbda6f8f2beacfed2fcb8637e0d7cb6563a4"
+    },
+    {
+      "id": "61244",
+      "title": "Cosas que fueron: Cuadros de costumbres",
+      "authors": "Alarcón, Pedro Antonio de, 1833-1891",
+      "sha256": "e6c5a3b829fb33468b27676fc0da8ebf5b774364246ac9cbfd36cd732215e530"
+    },
+    {
+      "id": "61438",
+      "title": "Sónnica la cortesana: Novela",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "7816d744fc2ce3ab20e22a6566056aaac38948f2435848d07f4740a3e861a523"
+    },
+    {
+      "id": "61465",
+      "title": "Apuntes para una Gramática Valenciana Popular",
+      "authors": "Nebot Pérez, José, 1853-1914",
+      "sha256": "07cc659656a628329cce727070b77a8bd89b2683f3ba36fcefd2417772688418"
+    },
+    {
+      "id": "61508",
+      "title": "Eneida; v.1 de 2",
+      "authors": "Virgil, 71 BCE-20 BCE; Caro, Miguel Antonio, 1843-1909 [Translator]",
+      "sha256": "d5d62ab1d3151a5e60812899a4b59c493df5fb2f75d092a0e1f95ace7b644ca8"
+    },
+    {
+      "id": "61594",
+      "title": "Tratado de Ortografía Valenciana Clásica",
+      "authors": "Nebot Pérez, José, 1853-1914; Llorente, Teodoro, 1836-1911 [Author of introduction, etc.]; Aguilar, Ángel [Editor]",
+      "sha256": "5ca32a94b64e096fe00c7358554e7a5e7b0c553fd999aada35d4b02d5e8afe2f"
+    },
+    {
+      "id": "61700",
+      "title": "El Tratado de París\nConferencias pronunciadas en el círculo de la Unión mercantil en los días 22, 24 y 27 de febrero de 1904",
+      "authors": "Montero Ríos, Eugenio, 1832-1914",
+      "sha256": "ea033ccc31eafa4865e45e581b68908daa20be2e088c90785fbb7785619c51d0"
+    },
+    {
+      "id": "61739",
+      "title": "Los exploradores españoles del siglo XVI",
+      "authors": "Lummis, Charles Fletcher, 1859-1928; Cuyás, Arturo, 1845-1925 [Translator]",
+      "sha256": "f360071004b862e16492e50736677054a472405d62f92439be5c565bb68f898d"
+    },
+    {
+      "id": "61851",
+      "title": "El crimen y el castigo",
+      "authors": "Dostoyevsky, Fyodor, 1821-1881; Pedraza y Páez, Pedro, 1877- [Translator]",
+      "sha256": "6ad14a2d00f3e913c9127e0db06044e25d89abc8b07644057fd89629af2722b8"
+    },
+    {
+      "id": "61874",
+      "title": "Alma vasca",
+      "authors": "Salaverría, José María, 1873-1940",
+      "sha256": "6186813fa5443e9797cbd4f155966b861bf9f6a01452e87831ddc4296750918f"
+    },
+    {
+      "id": "61887",
+      "title": "Una historia de dos ciudades",
+      "authors": "Dickens, Charles, 1812-1870; Lafuerza, Gregorio [Translator]",
+      "sha256": "8acd89f48e274c320ee47375e71de5c7b3e9fb0aebba1283417778f566bad2b8"
+    },
+    {
+      "id": "61917",
+      "title": "Educación común en el Estado de Buenos-Aires",
+      "authors": "Sarmiento, Domingo Faustino, 1811-1888",
+      "sha256": "4ab91974990a1cc4d80adb9e6a210e21c0a005ad5b0a95bef29047977630b30d"
+    },
+    {
+      "id": "62201",
+      "title": "Los Ladrones de Londres",
+      "authors": "Dickens, Charles, 1812-1870; J. J. y C. [Translator]",
+      "sha256": "36ff9c55c65e0b357b6c65ee7485db746ec93fe4f60ce0e75c41b50ac0807a93"
+    },
+    {
+      "id": "62211",
+      "title": "Nuevas investigaciones sobre el origen del nombre América",
+      "authors": "Marcou, Jules, 1824-1898; Rodriguez, José Dolores [Translator]",
+      "sha256": "4525beb94371ef712f935c85c7f554ecfb459027f7077a38d31add0513f15851"
+    },
+    {
+      "id": "62356",
+      "title": "Defensa obligada contra acusaciones gratuitas",
+      "authors": "Nozaleda, Bernardino, 1844-1927",
+      "sha256": "15626db542b14fe660f78d382ab8c576153863eea244951835a26c9736a3e47b"
+    },
+    {
+      "id": "62359",
+      "title": "El anacronópete; Viaje a China; Metempsicosis",
+      "authors": "Gaspar, Enrique, 1842-1902; Gómez Soler, Francesc, 1870-1899 [Illustrator]",
+      "sha256": "a5e2081a14b342cd7a816cbb736f772868b2432d2146f70368c7d84e1f2daa81"
+    },
+    {
+      "id": "62361",
+      "title": "El Señor y los demás son Cuentos",
+      "authors": "Alas, Leopoldo, 1852-1901",
+      "sha256": "472137aaf3e9ca0e65da662a3e775d6772a9b6ce2e2a1b4138fb3f98b080378d"
+    },
+    {
+      "id": "62564",
+      "title": "Oasis en la vida",
+      "authors": "Gorriti, Juana Manuela, 1818-1892",
+      "sha256": "8b992fd2c3be9c78011d637afb38fb19e76977dccd7d5886a8d59cdb8460c347"
+    },
+    {
+      "id": "62627",
+      "title": "El caso extraño del Doctor Jekyll",
+      "authors": "Stevenson, Robert Louis, 1850-1894; Soulère, Emilio Augusto, 1840- [Translator]",
+      "sha256": "1d8191cd0f3d23c0aa3b4f557faf7bbebad6f1b2a843203d914b4d32d488fa64"
+    },
+    {
+      "id": "62691",
+      "title": "El criticón (tomo 1 de 2)",
+      "authors": "Gracián y Morales, Baltasar, 1601-1658; Cejador y Frauca, Julio, 1864-1927 [Editor]",
+      "sha256": "4cb71f615fb5e2bf042f444bd494aa58fa09081f8bcdddda19138bb56653a8fa"
+    },
+    {
+      "id": "62711",
+      "title": "Naturaleza de las cosas: Versión en prosa del poema «De rerum natura»",
+      "authors": "Lucrecio Caro, Tito [Adapter]; Rodríguez-Navas, Manuel, 1848-1922 [Translator]",
+      "sha256": "cfb9f7aba4a847c41e16dc573fc1464f06b013ceb12aa5fc22ff29ce105da820"
+    },
+    {
+      "id": "62785",
+      "title": "Pago Chico",
+      "authors": "Payró, Roberto Jorge, 1867-1928",
+      "sha256": "544e8990ef68e5422d12e874d86a72eb29b4437a005645e5c77e6330ba5aeeac"
+    },
+    {
+      "id": "62840",
+      "title": "Memorias de un vagón de ferrocarril",
+      "authors": "Zamacois, Eduardo, 1873-1971",
+      "sha256": "aa785dfc83d5ab0d0ba7b0428e1e955cc5496b4e8a3acc3b543a79a42ecbce77"
+    },
+    {
+      "id": "62850",
+      "title": "La reina Calafia (novela)",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "741a248b9e8ce8a91fa600708c7d44c38b8d79898e974188c6b3387a4d3275a5"
+    },
+    {
+      "id": "62870",
+      "title": "Historia de América desde sus tiempos más remotos hasta nuestros días, tomo II",
+      "authors": "Ortega Rubio, Juan, 1845-1921",
+      "sha256": "ba3ce04389e6968a560f82f6d2fb60cef2d738ea89ff1ab563b401d21d8d4917"
+    },
+    {
+      "id": "62926",
+      "title": "Historia del famoso predicador Fray Gerundio de Campazas, alias Zotes (1 de 2)",
+      "authors": "Isla, José Francisco de, 1703-1781; Lidforss, Edvard, 1833-1910 [Editor]",
+      "sha256": "2d1870e1c57a98b907898fc6b56530c2800ebde38c78683c74fa1b5c70b8b0f1"
+    },
+    {
+      "id": "62952",
+      "title": "El casamiento de Laucha",
+      "authors": "Payró, Roberto Jorge, 1867-1928",
+      "sha256": "09ecfec1391f3c7d6471f0b983cd5ff1111487f61c89597a0e75417760f5004a"
+    },
+    {
+      "id": "62984",
+      "title": "Cartas americanas. Primera serie",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "3969391d64ac11f8ee38696659047760b8fd2cdce511b55f738624249c9f7028"
+    },
+    {
+      "id": "62986",
+      "title": "Tres relatos porteños\nSegunda edición",
+      "authors": "Cancela, Arturo, 1892-1957; Sanín Cano, Baldomero, 1861-1957 [Author of introduction, etc.]",
+      "sha256": "05323ad95d498f79cd2c36b2b5f3210275214ca0784fc6ba2babac6dcf641674"
+    },
+    {
+      "id": "63019",
+      "title": "Sainetes",
+      "authors": "Arniches y Barrera, Carlos, 1866-1943",
+      "sha256": "faf5d7cfc3dad36c2c01c9d0123824cf23461602af664139f0d9c2b45064c271"
+    },
+    {
+      "id": "63030",
+      "title": "Tauromaquia completa, ó sea, El arte de torear en plaza",
+      "authors": "Montes, Francisco, 1805-1851",
+      "sha256": "31e2b5b0e07ff39a058b868fd1753e8569808a4cf58ac89dfa1afecfde7d3997"
+    },
+    {
+      "id": "63101",
+      "title": "Nuevas cartas americanas",
+      "authors": "Valera, Juan, 1824-1905",
+      "sha256": "7949e3e1d4c6a368e6c7420ce31ed636a425f06b782f787fc9999111b50c22b1"
+    },
+    {
+      "id": "63328",
+      "title": "Teatro selecto, tomo 4 de 4",
+      "authors": "Calderón de la Barca, Pedro, 1600-1681; Menéndez y Pelayo, Marcelino, 1856-1912 [Commentator]",
+      "sha256": "02181abe2e7a638fae99ded53e52d0082fef5b6f42b0a6adba2ed013994b05a6"
+    },
+    {
+      "id": "63378",
+      "title": "El corazón juglar",
+      "authors": "Urbina, Luis G. (Luis Gonzaga), 1864-1934",
+      "sha256": "c91c12cd5d5becc67afab94b9180c7efc3321331017485d2206ce32445ab7420"
+    },
+    {
+      "id": "63402",
+      "title": "El criticón (tomo 2 de 2)",
+      "authors": "Gracián y Morales, Baltasar, 1601-1658; Cejador y Frauca, Julio, 1864-1927 [Editor]",
+      "sha256": "64627dca36c9efc467855d494d2f9c961408a07a0693175345019d9630d15d0d"
+    },
+    {
+      "id": "63412",
+      "title": "Lo prohibido (novela completa)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "567afd2c6b3bed3194e753f5c6c9e0a7547c772d2263811ba370b57118ed5545"
+    },
+    {
+      "id": "63413",
+      "title": "Lo prohibido (tomo 1 de 2)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "739e6a65923219e88d93f0e7d180da9dd6bd74e80eef096b3f0807c35d8e6247"
+    },
+    {
+      "id": "63414",
+      "title": "Lo prohibido (tomo 2 de 2)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "b8e7ae57be5c55bd2bb9cc68614cfec59345f76f2bfdaaa4d2dc71a03c491543"
+    },
+    {
+      "id": "63424",
+      "title": "Cuentos populares en Chile",
+      "authors": "Laval, Ramón A. (Ramón Arminio), 1862-1929",
+      "sha256": "5ac81b35d1e74cfdaa136e2056a6306f7c395b32c1158dab142b567b84694181"
+    },
+    {
+      "id": "63525",
+      "title": "El poema de la Pampa: \"Martín Fierro\" y el criollismo español",
+      "authors": "Salaverría, José María, 1873-1940",
+      "sha256": "69c218eb3c9e227c97b403db699f67a5a992c8eff1073c3b626819f4e867d016"
+    },
+    {
+      "id": "63587",
+      "title": "Estampas de viaje: España en los días de la guerra",
+      "authors": "Urbina, Luis G. (Luis Gonzaga), 1864-1934",
+      "sha256": "ca871a12a4e6ce52066b20d528b2b24c2ba4d1f8fc0579b6f7e289942a7e6f63"
+    },
+    {
+      "id": "63600",
+      "title": "Una Excursión a los Indios Ranqueles - Tomo 1",
+      "authors": "Mansilla, Lucio V., 1831-1913",
+      "sha256": "2d9e1400b48ba30eb51a594fe93fef20615fcb2f07774d40397fae0755aa57a5"
+    },
+    {
+      "id": "63680",
+      "title": "Las figuras de cera: novela",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": "e15359b5c4aa16b62d055b141372ea7d7318d3c1bfa94f27f93dc617de35eb58"
+    },
+    {
+      "id": "63700",
+      "title": "Historia del famoso predicador Fray Gerundio de Campazas, alias Zotes (2 de 2)",
+      "authors": "Isla, José Francisco de, 1703-1781; Lidforss, Edvard, 1833-1910 [Editor]",
+      "sha256": "388dbb82a7992c88da411d3af2b015d689fdd2ad99654bd5a2c076d1bd544696"
+    },
+    {
+      "id": "63767",
+      "title": "Una excursión a los indios ranqueles - Tomo 2",
+      "authors": "Mansilla, Lucio V., 1831-1913",
+      "sha256": "d270d69c8f20a8dd727e2a3cdb1765cad228b310a2809b3cc4c0ff94ea6023ff"
+    },
+    {
+      "id": "63810",
+      "title": "La vuelta al mundo de un novelista; vol. 1/3",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "de19f2b699b7ebb681b1b57c099ce5881a07f3af36d403db0727c038c7b445a7"
+    },
+    {
+      "id": "63816",
+      "title": "La vuelta al mundo de un novelista; vol. 2/3",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": "afdb227e9e24ce2df1b793c8252e449734a6c89502d2d1168a6b22812a5a019f"
+    },
+    {
+      "id": "63823",
+      "title": "Nuevas poesías y evangélicas\ncon un estudio del Dr. Alfredo Palacios",
+      "authors": "Almafuerte, 1854-1917; Palacios, Alfredo L. (Alfredo Lorenzo), 1878-1965 [Commentator]",
+      "sha256": "6c472991275fba153efea4e87b7e376c07ebd8112feb08cbecd2099cb415f954"
+    },
+    {
+      "id": "63922",
+      "title": "De tal palo, tal astilla",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "4478322653ef3143130a54ad04ae0285310480cb447025f3822a92d9c1a8da18"
+    },
+    {
+      "id": "64058",
+      "title": "Fábulas y cuentos en verso\nSelección",
+      "authors": "Goyri, María, 1873-1955? [Compiler]",
+      "sha256": "12892b84a0f38ffaa39b7bdd3ab2ca01752897bf624ca2015a2542489a1ce429"
+    },
+    {
+      "id": "64418",
+      "title": "Paisajes Argentinos",
+      "authors": "Salaverría, José María, 1873-1940",
+      "sha256": "2c4133228b6853a9fd8f7ad10ee1f254e71a4c18888f9f8b8922895d9ac521ee"
+    },
+    {
+      "id": "64589",
+      "title": "Doctor Sutilis (Cuentos)",
+      "authors": "Alas, Leopoldo, 1852-1901",
+      "sha256": "07ba0d5ee55d8cee904da55696f884d859fcac10400e4be86867e9e5dd90b801"
+    },
+    {
+      "id": "64656",
+      "title": "Historia de los siete murciélagos, leyenda árabe",
+      "authors": "Fernández y González, Manuel, 1821-1888",
+      "sha256": "1e8a1d75d107aa81ccaafd526110f96698ca742b0f16267d3efe8bb1e684806a"
+    },
+    {
+      "id": "64668",
+      "title": "El imperio jesuítico",
+      "authors": "Lugones, Leopoldo, 1874-1938",
+      "sha256": "789503f44d238152bb53822dd62ddb18b2cfd11591edcc87c810fc8232f5c77a"
+    },
+    {
+      "id": "65024",
+      "title": "Los Conquistadores: El origen heróico de América",
+      "authors": "Salaverría, José María, 1873-1940",
+      "sha256": "1cf2589ab4164640beeb72f50ca298b828cead004a06168e0e65a146a8056fe7"
+    },
+    {
+      "id": "65158",
+      "title": "Tipos trashumantes: cróquis á pluma",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": "4c06d3b3c5885e5845562e90acccef45eed7d96a9e27912fb6d4055e2fab7ec4"
+    },
+    {
+      "id": "65165",
+      "title": "Vida de Jesús",
+      "authors": "Renan, Ernest, 1823-1892; Vega, Federico de la [Translator]",
+      "sha256": "281f86eef436ab478f09d62b4fb86d4930d5dcd7145c5fdfde77ac73c6da865e"
+    },
+    {
+      "id": "65333",
+      "title": "Halma",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": "36d7367c01622abe566edfc308f2b212535372f0932901858535115a4225c8cd"
+    },
+    {
+      "id": "65410",
+      "title": "Los Apóstoles",
+      "authors": "Renan, Ernest, 1823-1892; Verneuil, Enrique Leopoldo de [Translator]",
+      "sha256": "f674c6ac21f2ebde141a38d5bdbdbd135d2eff013508a46895d2523d1762ad2f"
+    },
+    {
+      "id": "65486",
+      "title": "Dramas (1 de 2): Hernani; El Rey se divierte; Los Burgraves",
+      "authors": "Hugo, Victor, 1802-1885; Gómez Soler, Francesc, 1870-1899 [Illustrator]; Obiols Delgado, Mariano, 1860?-1911 [Illustrator]; Navarro, Cecilio, -1889 [Translator]",
+      "sha256": "82c97851ccefead4ecd24636530ebbd1c5dd00766105d59a7bdb8c97cd5d486b"
+    },
+    {
+      "id": "65584",
+      "title": "Dramas (2 de 2): Lucrecia Borgia; María Tudor; La Esmeralda; Ruy Blas",
+      "authors": "Hugo, Victor, 1802-1885; Gómez Soler, Francesc, 1870-1899 [Illustrator]; Blanco Prieto, A., -1892 [Translator]",
+      "sha256": "5b0e7b29949126ba59b52194d15fb3b155b1f0157fc4b1621604e0d30e6b2c94"
+    },
+    {
+      "id": "65632",
+      "title": "La prueba",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": "906e9912c1a69c8fedd8b29ade11f84ac5349d22a56951c2216327ee7b6fd356"
+    },
+    {
+      "id": "65689",
+      "title": "Las Fuerzas Extrañas",
+      "authors": "Lugones, Leopoldo, 1874-1938",
+      "sha256": "e93a3362b391eb67ab7543529cfe431612fb2005c65754abc6e5abf3dbb9622a"
+    },
+    {
+      "id": "65719",
+      "title": "La familia de Doctor Pedraza",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928; Varela de Seijas, -1930 [Illustrator]",
+      "sha256": "03961a4805aeed4bf00d06c995a1e72da55b5d353e66df3d61c5acd97089f332"
+    },
+    {
+      "id": "65815",
+      "title": "Vidas Ejemplares: Beethoven—Miguel Ángel—Tolstoi",
+      "authors": "Rolland, Romain, 1866-1944",
+      "sha256": "3692d51d0ffd9c6de7684ef37dd44087056afc88909ef110084658fdf8d879e2"
+    },
+    {
+      "id": "65880",
+      "title": "Las cien mejores poesías (lí­ricas) de la lengua castellana",
+      "authors": "Menéndez y Pelayo, Marcelino, 1856-1912 [Compiler]",
+      "sha256": "fa41d61f487c990f7cc8865539dae3a256f6089236486503de3316d2b4b40881"
+    },
+    {
+      "id": "65937",
+      "title": "Que nada se sabe",
+      "authors": "Sánchez, Francisco, 1550?-1623?; Menéndez y Pelayo, Marcelino, 1856-1912 [Commentator]",
+      "sha256": "f225a3c968f66c25145c5013a95a474543fdcade95707e72ba3fee23fa43d4a1"
+    },
+    {
+      "id": "65988",
+      "title": "Ausías March y su época",
+      "authors": "Rubió y Ors, Joaquín, 1818-1899",
+      "sha256": "42cbdc60602768ffc0b487ebcfb00a0541261f0e6e5fe5270e8c637f44714f31"
+    },
+    {
+      "id": "65999",
+      "title": "Los Sueños, Volume I",
+      "authors": "Quevedo, Francisco de, 1580-1645; Cejador y Frauca, Julio, 1864-1927 [Editor]",
+      "sha256": "1adfb04188208544269f3986cb2427b56ad0ce450a9b47af2f3300917c5d6885"
+    },
+    {
+      "id": "66023",
+      "title": "Tragedias",
+      "authors": "Aeschylus, 526 BCE-457 BCE; Torri, Julio, 1889-1970 [Editor]; Brieva Salvatierra, Fernando Segundo, 1845-1906 [Translator]",
+      "sha256": "d030bd616ff976afa4da446e5b83a300b96459ea4c7c16dc100ae642900528c5"
+    },
+    {
+      "id": "66262",
+      "title": "Los Sueños, Volume II",
+      "authors": "Quevedo, Francisco de, 1580-1645; Cejador y Frauca, Julio, 1864-1927 [Editor]",
+      "sha256": null
+    },
+    {
+      "id": "66285",
+      "title": "Salambó",
+      "authors": "Flaubert, Gustave, 1821-1880; Bayo, Ciro, 1860-1939 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "66373",
+      "title": "Reglas y consejos sobre investigación científica\n(Los tónicos de la voluntad)",
+      "authors": "Ramón y Cajal, Santiago, 1852-1934",
+      "sha256": null
+    },
+    {
+      "id": "66488",
+      "title": "El abuelo (Novela en cinco jornadas)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "66514",
+      "title": "Cuentos valencianos",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": null
+    },
+    {
+      "id": "66626",
+      "title": "Adán y Eva en el paraíso",
+      "authors": "Queirós, Eça de, 1845-1900; Amado, Enrique [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "66949",
+      "title": "Las Helénicas; ó, Historia griega desde el año 411 hasta el 362 antes de Jesucristo",
+      "authors": "Xenophon, 432 BCE-351? BCE; Soms y Castelín, Enrique, 1860-1913 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "66979",
+      "title": "Tristana",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "67092",
+      "title": "El paraíso perdido",
+      "authors": "Milton, John, 1608-1674; Vaughan, Robert, 1795-1868 [Contributor]; Doré, Gustave, 1832-1883 [Illustrator]; Rosell, Cayetano, 1816-1883 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "67126",
+      "title": "El caballero encantado (cuento real... inverosí­mil)",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "67137",
+      "title": "Novelas de la Costa Azul",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": null
+    },
+    {
+      "id": "67155",
+      "title": "La corte de Carlos IV",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "67189",
+      "title": "El 19 de marzo y el 2 de mayo",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "67197",
+      "title": "Eneida; v. 2 de 2",
+      "authors": "Virgil, 71 BCE-20 BCE; Caro, Miguel Antonio, 1843-1909 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "67248",
+      "title": "El clavo",
+      "authors": "Alarcón, Pedro Antonio de, 1833-1891",
+      "sha256": null
+    },
+    {
+      "id": "67348",
+      "title": "Estados Unidos",
+      "authors": "Sarmiento, Domingo Faustino, 1811-1888",
+      "sha256": null
+    },
+    {
+      "id": "67354",
+      "title": "La Tosca: Drama trágico en cuatro actos divididos en cinco cuadros",
+      "authors": "Sardou, Victorien, 1831-1908; Francos Rodríguez, José, 1862-1931 [Translator]; González Llana, Félix, 1850-1921 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "67360",
+      "title": "Napoleón en Chamartín",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "67408",
+      "title": "La verbena de la Paloma; o, El boticario y las chulapas y celos mal reprimidos",
+      "authors": "Vega, Ricardo de la, 1839-1910 [Librettist]; Bretón, Tomás, 1850-1923 [Composer]",
+      "sha256": null
+    },
+    {
+      "id": "67415",
+      "title": "Gerona",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "67481",
+      "title": "Los valores literarios",
+      "authors": "Azorín, 1873-1967",
+      "sha256": null
+    },
+    {
+      "id": "67555",
+      "title": "Adhesiones á la Venta de los Ferro-carriles de la Provincia",
+      "authors": "Gonnet, Manuel B., 1855-1927",
+      "sha256": null
+    },
+    {
+      "id": "67638",
+      "title": "Los caciques\nfarsa cómica de costumbres de política rural, distribuída en tres actos",
+      "authors": "Arniches y Barrera, Carlos, 1866-1943",
+      "sha256": null
+    },
+    {
+      "id": "67705",
+      "title": "Juan Martín el Empecinado",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "67726",
+      "title": "Señora ama: Comedia en tres actos",
+      "authors": "Benavente, Jacinto, 1866-1954",
+      "sha256": null
+    },
+    {
+      "id": "67817",
+      "title": "La batalla de los Arapiles",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "67819",
+      "title": "Bug-Jargal",
+      "authors": "Hugo, Victor, 1802-1885; Alcalá-Galiano, Dionisio, 1760-1805 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "67843",
+      "title": "El papa del mar",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": null
+    },
+    {
+      "id": "67895",
+      "title": "Es mi hombre: Tragedia grotesca en tres actos",
+      "authors": "Arniches y Barrera, Carlos, 1866-1943",
+      "sha256": null
+    },
+    {
+      "id": "67917",
+      "title": "La vuelta al mundo de un novelista; vol. 3/3",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": null
+    },
+    {
+      "id": "67939",
+      "title": "El capital: Resumido y acompañado de un estudio sobre el Socialismo científico",
+      "authors": "Marx, Karl, 1818-1883; Deville, Gabriel Pierre, 1854-1940",
+      "sha256": null
+    },
+    {
+      "id": "68154",
+      "title": "Tirano Banderas: Novela de tierra caliente",
+      "authors": "Valle-Inclán, Ramón del, 1866-1936",
+      "sha256": null
+    },
+    {
+      "id": "68220",
+      "title": "Compendio del derecho público romano",
+      "authors": "Mommsen, Theodor, 1817-1903; Dorado Montero, Pedro, 1861-1919 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "68443",
+      "title": "Comedias, tomo 1 de 3",
+      "authors": "Aristophanes, 447? BCE-386? BCE; Menéndez y Pelayo, Marcelino, 1856-1912 [Author of introduction, etc.]; Baráibar y Zumárraga, Federico, 1851-1918 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "68452",
+      "title": "La piedra angular: novela",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": null
+    },
+    {
+      "id": "68525",
+      "title": "Poesías completas",
+      "authors": "Machado, Antonio, 1875-1939",
+      "sha256": null
+    },
+    {
+      "id": "68566",
+      "title": "Fausto: Primera parte",
+      "authors": "Goethe, Johann Wolfgang von, 1749-1832; Llorente, Teodoro, 1836-1911 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "68745",
+      "title": "Luces de Bohemia: Esperpento",
+      "authors": "Valle-Inclán, Ramón del, 1866-1936",
+      "sha256": null
+    },
+    {
+      "id": "68787",
+      "title": "Cabos sueltos: Literatura y lingüística",
+      "authors": "Cejador y Frauca, Julio, 1864-1927",
+      "sha256": null
+    },
+    {
+      "id": "69164",
+      "title": "Cuentos chilenos de nunca acabar",
+      "authors": "Laval, Ramón A. (Ramón Arminio), 1862-1929",
+      "sha256": null
+    },
+    {
+      "id": "69552",
+      "title": "El libro de las tierras vírgenes",
+      "authors": "Kipling, Rudyard, 1865-1936; Triadó, José, 1870-1929 [Illustrator]; Perés, Ramón D. (Ramón Domingo), 1863-1956 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "69578",
+      "title": "El equipaje del rey José",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "69799",
+      "title": "Comedias, tomo 2 de 3",
+      "authors": "Aristophanes, 447? BCE-386? BCE; Baráibar y Zumárraga, Federico, 1851-1918 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "69873",
+      "title": "Cuentos ilustrados",
+      "authors": "Fabra, Nilo María, 1843-1903",
+      "sha256": null
+    },
+    {
+      "id": "69948",
+      "title": "Diccionario Español-Bisaya",
+      "authors": "Félix de la Encarnación, Juan, 1806-1879",
+      "sha256": null
+    },
+    {
+      "id": "69951",
+      "title": "Divinas palabras",
+      "authors": "Valle-Inclán, Ramón del, 1866-1936",
+      "sha256": null
+    },
+    {
+      "id": "70058",
+      "title": "Orígenes de la novela,  Tomo I",
+      "authors": "Menéndez y Pelayo, Marcelino, 1856-1912",
+      "sha256": null
+    },
+    {
+      "id": "70064",
+      "title": "Estudios americanos (primera serie)",
+      "authors": "García Mérou, Martín, 1862-1905; Díaz Romero, Eugenio, 1877-1927 [Author of introduction, etc.]",
+      "sha256": null
+    },
+    {
+      "id": "70322",
+      "title": "Amor y llanto",
+      "authors": "Sinués de Marco, María del Pilar, 1835-1893",
+      "sha256": null
+    },
+    {
+      "id": "70542",
+      "title": "Comedias, tomo 3 de 3",
+      "authors": "Aristophanes, 447? BCE-386? BCE; Baráibar y Zumárraga, Federico, 1851-1918 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "70868",
+      "title": "Memorias de un cortesano de 1815",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "70984",
+      "title": "En las orillas del Sar",
+      "authors": "Castro, Rosalía de, 1837-1885",
+      "sha256": null
+    },
+    {
+      "id": "71055",
+      "title": "La segunda casaca",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "71131",
+      "title": "El Gíbaro",
+      "authors": "Alonso, Manuel A. (Manuel Antonio), 1822-1889",
+      "sha256": null
+    },
+    {
+      "id": "71250",
+      "title": "El Grande Oriente",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "71275",
+      "title": "La América, Tomo I",
+      "authors": "Lastarria, José Victorino, 1817-1888",
+      "sha256": null
+    },
+    {
+      "id": "71339",
+      "title": "España y los Estados Unidos de Norte América",
+      "authors": "Aragón, Agustín, 1870-1954",
+      "sha256": null
+    },
+    {
+      "id": "71369",
+      "title": "Tipos y paisajes",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": null
+    },
+    {
+      "id": "71413",
+      "title": "7 de julio",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "71469",
+      "title": "El cisne de Vilamorta",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": null
+    },
+    {
+      "id": "71533",
+      "title": "España y América",
+      "authors": "Sánchez Moguel, Antonio, 1838-1913",
+      "sha256": null
+    },
+    {
+      "id": "71614",
+      "title": "Los cien mil hijos de San Luis",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "71733",
+      "title": "Orígenes de la novela, Tomo II",
+      "authors": "Menéndez y Pelayo, Marcelino, 1856-1912",
+      "sha256": null
+    },
+    {
+      "id": "71861",
+      "title": "El terror de 1824",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "71966",
+      "title": "Esbozos y rasguños",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": null
+    },
+    {
+      "id": "72090",
+      "title": "Un voluntario realista",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "72373",
+      "title": "Los apostólicos",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "72768",
+      "title": "Bocetos al temple. Tipos trashumantes",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": null
+    },
+    {
+      "id": "73044",
+      "title": "Por las dos Américas",
+      "authors": "Molina, Enrique, 1871-1964",
+      "sha256": null
+    },
+    {
+      "id": "73064",
+      "title": "Moral social",
+      "authors": "Hostos, Eugenio María de, 1839-1903; Blanco-Fombona, Rufino, 1874-1944 [Contributor]",
+      "sha256": null
+    },
+    {
+      "id": "73089",
+      "title": "Prehistoria de Puerto-Rico",
+      "authors": "Coll y Toste, Cayetano, 1850-1930",
+      "sha256": null
+    },
+    {
+      "id": "73105",
+      "title": "Ganarás el pan...",
+      "authors": "Mata, Pedro, 1875-1946",
+      "sha256": null
+    },
+    {
+      "id": "73179",
+      "title": "Colon en Puerto-Rico",
+      "authors": "Coll y Toste, Cayetano, 1850-1930",
+      "sha256": null
+    },
+    {
+      "id": "73255",
+      "title": "Historia de la lengua y literatura castellana, Tomo 1",
+      "authors": "Cejador y Frauca, Julio, 1864-1927",
+      "sha256": null
+    },
+    {
+      "id": "73257",
+      "title": "Historia de la lengua y literatura castellana, Tomo 2",
+      "authors": "Cejador y Frauca, Julio, 1864-1927",
+      "sha256": null
+    },
+    {
+      "id": "73322",
+      "title": "Nazarín",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "73486",
+      "title": "Corazón",
+      "authors": "De Amicis, Edmondo, 1846-1908",
+      "sha256": null
+    },
+    {
+      "id": "73500",
+      "title": "Obras dramáticas de Eurípides (1 de 3)",
+      "authors": "Euripides, 481? BCE-407 BCE; Mier, Eduardo de, 1829-1914 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "73965",
+      "title": "Cenizas",
+      "authors": "Deledda, Grazia, 1871-1936; Domenge Mir, Miguel, 1870-1936 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "74029",
+      "title": "La dama de las camelias; Una familia corsa",
+      "authors": "Dumas, Alexandre, 1824-1895; Dumas, Alexandre, 1802-1870",
+      "sha256": null
+    },
+    {
+      "id": "74041",
+      "title": "El libro de las mil noches y una noche; t. 6",
+      "authors": "Anonymous; Blasco Ibáñez, Vicente, 1867-1928 [Translator]; Mardrus, J. C. (Joseph Charles), 1868-1949 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "74065",
+      "title": "El libro de las mil noches y una noche; t. 7",
+      "authors": "Anonymous; Blasco Ibáñez, Vicente, 1867-1928 [Translator]; Mardrus, J. C. (Joseph Charles), 1868-1949 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "74087",
+      "title": "Obras selectas de la celebre monja de Mejico, sor Juana Ines de la Cruz",
+      "authors": "Juana Inés de la Cruz, Sister, 1651-1695; Mera, Juan León, 1832-1894 [Contributor]",
+      "sha256": null
+    },
+    {
+      "id": "74566",
+      "title": "La nave de los locos",
+      "authors": "Baroja, Pío, 1872-1956",
+      "sha256": null
+    },
+    {
+      "id": "74704",
+      "title": "Obras dramáticas de Eurípides (2 de 3)",
+      "authors": "Euripides, 481? BCE-407 BCE; Mier, Eduardo de, 1829-1914 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "74881",
+      "title": "Zumalacárregui",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "74908",
+      "title": "Cuentos escogidos",
+      "authors": "Maupassant, Guy de, 1850-1893; Prévost, Marcel, 1862-1941 [Author of introduction, etc.]; Batlle, Carlos de, 1869-1935 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "74981",
+      "title": "Pedro Sánchez",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": null
+    },
+    {
+      "id": "75004",
+      "title": "La opinión ajena",
+      "authors": "Zamacois, Eduardo, 1873-1971",
+      "sha256": null
+    },
+    {
+      "id": "75126",
+      "title": "Sab (novela original)",
+      "authors": "Gómez de Avellaneda, Gertrudis, 1814-1873",
+      "sha256": null
+    },
+    {
+      "id": "75133",
+      "title": "El conde de Candespina (1 de 2)",
+      "authors": "Escosura, Patricio de la, 1807-1878",
+      "sha256": null
+    },
+    {
+      "id": "75134",
+      "title": "El conde de Candespina (2 de 2)",
+      "authors": "Escosura, Patricio de la, 1807-1878",
+      "sha256": null
+    },
+    {
+      "id": "75382",
+      "title": "Pachín González",
+      "authors": "Pereda, José María de, 1833-1906",
+      "sha256": null
+    },
+    {
+      "id": "75472",
+      "title": "Vida de Don Quijote y Sancho",
+      "authors": "Unamuno, Miguel de, 1864-1936",
+      "sha256": null
+    },
+    {
+      "id": "75613",
+      "title": "Cuentos de Fray Mocho",
+      "authors": "Alvarez, José S. (José Sixto), 1858-1903; Cané, Miguel, 1851-1905 [Author of introduction, etc.]",
+      "sha256": null
+    },
+    {
+      "id": "75614",
+      "title": "Mendizábal",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "75739",
+      "title": "Los miserables - Tomo 1 (de 2)",
+      "authors": "Hugo, Victor, 1802-1885; J. A. R. [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "75775",
+      "title": "Obras dramáticas de Eurípides (3 de 3)",
+      "authors": "Euripides, 481? BCE-407 BCE; Mier, Eduardo de, 1829-1914 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "75814",
+      "title": "En tranvía",
+      "authors": "Pardo Bazán, Emilia, condesa de, 1852-1921",
+      "sha256": null
+    },
+    {
+      "id": "75973",
+      "title": "Ni rey ni roque (1-2 de 4)",
+      "authors": "Escosura, Patricio de la, 1807-1878",
+      "sha256": null
+    },
+    {
+      "id": "75974",
+      "title": "Ni rey ni roque (3-4 de 4)",
+      "authors": "Escosura, Patricio de la, 1807-1878",
+      "sha256": null
+    },
+    {
+      "id": "76073",
+      "title": "Traidor, inconfeso y martir",
+      "authors": "Zorrilla, José, 1817-1893",
+      "sha256": null
+    },
+    {
+      "id": "76264",
+      "title": "De Oñate a La Granja",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "76410",
+      "title": "La Malquerida",
+      "authors": "Benavente, Jacinto, 1866-1954",
+      "sha256": null
+    },
+    {
+      "id": "76459",
+      "title": "Orígenes de la novela, Tomo III",
+      "authors": "Menéndez y Pelayo, Marcelino, 1856-1912",
+      "sha256": null
+    },
+    {
+      "id": "76572",
+      "title": "Luchana",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "76631",
+      "title": "O locura o santidad",
+      "authors": "Echegaray, José, 1832-1916",
+      "sha256": null
+    },
+    {
+      "id": "76793",
+      "title": "Marcela, o ¿a cuál de los tres?",
+      "authors": "Bretón de los Herreros, Manuel, 1796-1873",
+      "sha256": null
+    },
+    {
+      "id": "76860",
+      "title": "Vidas cruzadas",
+      "authors": "Benavente, Jacinto, 1866-1954",
+      "sha256": null
+    },
+    {
+      "id": "77072",
+      "title": "Las aventuras de Telémaco seguidas de las de Aristonoo",
+      "authors": "Fénelon, François de Salignac de La Mothe-, 1651-1715; Blasco Soler, Teodoro, -1854 [Illustrator]; Collado, Mariano Antonio, 1796-1853 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "77235",
+      "title": "Muérete ¡y verás...!",
+      "authors": "Bretón de los Herreros, Manuel, 1796-1873",
+      "sha256": null
+    },
+    {
+      "id": "77298",
+      "title": "Las mejores tradiciones peruanas",
+      "authors": "Palma, Ricardo, 1833-1919",
+      "sha256": null
+    },
+    {
+      "id": "77353",
+      "title": "Historia de la instrucción pública en Puerto Rico hasta el año de 1898",
+      "authors": "Coll y Toste, Cayetano, 1850-1930",
+      "sha256": null
+    },
+    {
+      "id": "77561",
+      "title": "A los pies de Venus (los Borgia)",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": null
+    },
+    {
+      "id": "77614",
+      "title": "La arlesiana",
+      "authors": "Daudet, Alphonse, 1840-1897; Silva y Martínez, R. A. [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "77759",
+      "title": "El espejo de la muerte",
+      "authors": "Unamuno, Miguel de, 1864-1936",
+      "sha256": null
+    },
+    {
+      "id": "78052",
+      "title": "Andanzas y visiones españolas",
+      "authors": "Unamuno, Miguel de, 1864-1936",
+      "sha256": null
+    },
+    {
+      "id": "78068",
+      "title": "Los miserables - Tomo 2 (de 2)",
+      "authors": "Hugo, Victor, 1802-1885; J. A. R. [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "78437",
+      "title": "El libro de las mil noches y una noche; t. 8",
+      "authors": "Anonymous; Blasco Ibáñez, Vicente, 1867-1928 [Translator]; Mardrus, J. C. (Joseph Charles), 1868-1949 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "78521",
+      "title": "Doble error",
+      "authors": "Mérimée, Prosper, 1803-1870; Sánchez Rivero, Ángel, 1888-1930 [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "78775",
+      "title": "La campaña del Maestrazgo",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "78963",
+      "title": "La estafeta romántica",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "79262",
+      "title": "Parábolas",
+      "authors": "Rodó, José Enrique, 1871-1917",
+      "sha256": null
+    },
+    {
+      "id": "79315",
+      "title": "El Caballero de la Virgen",
+      "authors": "Blasco Ibáñez, Vicente, 1867-1928",
+      "sha256": null
+    },
+    {
+      "id": "79346",
+      "title": "Vergara",
+      "authors": "Pérez Galdós, Benito, 1843-1920",
+      "sha256": null
+    },
+    {
+      "id": "79356",
+      "title": "Nuestra Señora de París - Tomo 1 (de 2)",
+      "authors": "Hugo, Victor, 1802-1885; Aguado y Menéndez, José [Translator]",
+      "sha256": null
+    },
+    {
+      "id": "79589",
+      "title": "Tierra virgen",
+      "authors": "Larraín, Inés E. de (Inés Echeverría), 1868-1949",
+      "sha256": null
+    }
+  ],
+  "extra_texts": {
+    "folder": "None",
+    "files": 0,
+    "weight": 1
+  },
+  "book_texts": {
+    "folder": "data_e22/catmus_spa/train_text",
+    "pages": 1,
+    "weight": 8,
+    "sha256": "1113c66d108e40492eda63ad9ce9d381020330a1adcb2c85907c08d07ac68636"
+  }
+}

@@ -230,3 +230,15 @@ What this shows:
 - Run order changed: GERMANA (smoke, then full) runs before the full CATMuS stage es. GERMANA is the unseen-hand
   condition, so it answers the question; CATMuS is the seen-hand condition and costs about 3.4 h of the free VM.
   Nothing else in the plan changes.
+
+## Spanish dictionaries built (stage es smoke, 2026-11-29; code b611a0b)
+
+Record: `smoke_20261129_es/` (fill and build logs, manifests with per-book sha256, smoke report). Dictionary part
+118 s, peak RSS 1.9 GB.
+- `es` lexicon `es_hist_gutenberg_w1.txt` sha256 17ead0e4…8d12: 214,937 words, 34,494,762 tokens, 499 books
+  (`hf_fill_es.json`: 631 selected, 499 written, 132 missing from the dump). LM `es_hist_gutenberg_w1.ngrams.npz`
+  sha256 b3767a1a…2246 (2,063,610 bigrams, 3,237,275 trigrams).
+- `est` LM `es_hist_gutenberg_catmus8.ngrams.npz` sha256 c66bc512…3812: the same books plus the CATMuS train text at
+  weight 8 (34,641,090 tokens; 2,069,808 bigrams, 3,250,874 trigrams). Full hashes in `smoke_20261129_es/dict.sha256`.
+- Lexicon coverage of the visible reference tokens: `es` 93.31% on test (94.16 dev, 94.19 train), `pt` 81.64%.
+The smoke numbers (one pseudo-page per split) are a pipeline check only and are not reported as results.

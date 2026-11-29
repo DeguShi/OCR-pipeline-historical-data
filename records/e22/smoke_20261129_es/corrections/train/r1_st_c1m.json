@@ -1,0 +1,34 @@
+{
+ "raw": "outputs/e22_smoke/score/train/r1_st_c1m/p0",
+ "pages": [
+  1
+ ],
+ "runs": {
+  "p6_pt": {
+   "path": "outputs/e22_smoke/score/train/r1_st_c1m/p6_pt",
+   "fixed": 12,
+   "broken": 14,
+   "kept_wrong": 65,
+   "kept_right": 38,
+   "words": 129,
+   "ins_raw": 1,
+   "ins_run": 1,
+   "fix_rate": 15.58,
+   "break_rate": 26.92,
+   "fixed_per_broken": 0.86
+  },
+  "p6_es": {
+   "path": "outputs/e22_smoke/score/train/r1_st_c1m/p6_es",
+   "fixed": 24,
+   "broken": 1,
+   "kept_wrong": 53,
+   "kept_right": 51,
+   "words": 129,
+   "ins_raw": 1,
+   "ins_run": 1,
+   "fix_rate": 31.17,
+   "break_rate": 1.92,
+   "fixed_per_broken": 24.0
+  }
+ }
+}
