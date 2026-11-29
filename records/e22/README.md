@@ -359,3 +359,22 @@ Record: `smoke_20261129_fr/`.
   second CPU session and a T4 were both refused. Insurance pulls happen after `export` and then about every 90 min
   during `decode`. `decode` skips any decode whose `lines.json` exists, so a lost VM resumes from the last pull.
   Estimate: ~1.5 h export on CPU, plus a 4–5 h decode.
+
+## Note, 2026-11-29 (French scoring; written before any French test score was printed)
+
+- The full French job (code 0329344) finished every decode: dev and test, three recognizers × P0 / P6-pt / P6-fr /
+  P6-frt, 19,260 s of decode. Then the `score` part failed on its first test file with a division by zero. Dev was
+  fully scored before the failure; no test number was produced.
+- Cause: four test pseudo-pages (27, 50, 51, 52; 25 lines each, 100 of the 1,394 test lines) hold only lines
+  transcribed as "..". The normalized reference (punctuation → space) of those pages has no word. WER divides by
+  zero there, and the block bootstrap cannot use them (the same failure GERMANA's blank pages showed).
+- Rule, fixed now for every system alike: a page whose normalized reference has no word, in either reference set,
+  is not scored and not resampled. It is listed in `excluded_pages_<split>.json` of the run. The French test is
+  then scored on 53 pseudo-pages and 1,294 lines; the report's split header still counts all 1,394 lines.
+  `tools/score_lines.py` gains `--pages`; `tools/run_e22.sh` computes the scored pages
+  (`scored_pages`) for `score` and `pairs`.
+- Earlier runs are unchanged by construction. The rule removes exactly the pages on which the old scorer raised,
+  and the Spanish CATMuS, GERMANA smoke and French dev scorings all completed. The French dev scores re-made with
+  the new code are compared to the ones written before the failure.
+- `..` lines inside other pages stay in, as on dev. Their hypothesis text counts as insertions against an empty
+  normalized reference.
