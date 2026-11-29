@@ -1,14 +1,46 @@
-"""E22 report: the grid (split x recognizer x decoder, normalized WER/CER) and the planned paired contrasts, from the
-folders written by tools/run_e22.sh. Writes <run>/report/{grid.json,paired.json,report.md}.
+"""E22 report: the grid (split x recognizer x decoder, normalized WER/CER), the planned paired contrasts, and, as a
+description, the share of reference word tokens found in each dictionary's lexicon, from the folders written by
+tools/run_e22.sh. Writes <run>/report/{grid.json,paired.json,coverage.json,report.md}.
 
   python tools/e22_report.py --run outputs/e22 --data data_e22/catmus_spa
 """
 import argparse
 import json
 import logging
+import re
+import unicodedata
 from pathlib import Path
 
 logger = logging.getLogger(__name__)
+_WORD = re.compile(r'[^\W\d_]+')
+
+
+def tokens(text: str) -> list[str]:
+    return _WORD.findall(unicodedata.normalize('NFC', text).lower())
+
+
+def lexicon_path(dict_name: str) -> Path | None:
+    config = Path(f'configs/e22/r1_st_c1m_{dict_name}.json')
+    if not config.is_file():
+        return None
+    path = Path(json.loads(config.read_text(encoding='utf-8'))['post']['period_lexicon'])
+    return path if path.is_file() else None
+
+
+def lexicon_words(path: Path) -> set[str]:
+    return {unicodedata.normalize('NFC', line.split()[0]).lower() for line in path.read_text(encoding='utf-8').splitlines()
+            if line.strip()}
+
+
+def coverage(data: Path, dicts: list[str]) -> dict[str, dict[str, float]]:
+    """Share of reference word tokens (visible references) present in each dictionary's lexicon, per split."""
+    lexica = {d: lexicon_words(p) for d in dicts if (p := lexicon_path(d))}
+    out = {}
+    for refs in sorted(data.glob('*/references_visible')):
+        words = [w for p in refs.glob('*.txt') for w in tokens(p.read_text(encoding='utf-8'))]
+        out[refs.parent.name] = {'tokens': len(words), **{d: round(100 * sum(w in lex for w in words) / max(1, len(words)), 2)
+                                                         for d, lex in lexica.items()}}
+    return out
 
 
 def grid(run: Path, folder: str = 'score') -> dict[str, dict[str, dict[str, dict[str, float]]]]:
@@ -81,7 +113,15 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     (out / 'grid.json').write_text(json.dumps({'given': rows, 'visible': visible}, indent=1))
     (out / 'paired.json').write_text(json.dumps(pairs, indent=1, ensure_ascii=False))
-    (out / 'report.md').write_text(markdown(rows, visible, pairs, sizes), encoding='utf-8')
+    dicts = sorted({d.removeprefix('p6_') for recs in rows.values() for cells in recs.values() for d in cells} - {'p0'})
+    cover = coverage(args.data, dicts)
+    (out / 'coverage.json').write_text(json.dumps(cover, indent=1))
+    lines = ['', '## Lexicon coverage of the visible reference tokens (%, description only)', '',
+             '| split | tokens | ' + ' | '.join(dicts) + ' |', '|---|---|' + '---|' * len(dicts)]
+    lines += [f'| {s} | {c["tokens"]} | ' + ' | '.join(f'{c.get(d, float("nan")):.2f}' for d in dicts) + ' |'
+              for s, c in cover.items()]
+    (out / 'report.md').write_text(markdown(rows, visible, pairs, sizes) + '\n'.join(lines) + '\n', encoding='utf-8')
+    logger.info('COVERAGE %s', json.dumps(cover))
     for split, recs in rows.items():
         for rec, cells in recs.items():
             logger.info('GRID %s %s %s', split, rec, json.dumps(cells))

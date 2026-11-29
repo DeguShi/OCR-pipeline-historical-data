@@ -68,12 +68,12 @@ choose)
           --references "$D/dev/references" --out "$W/score"
     done
   done
-  $PY - "$OUT" $RECS <<'EOF'
+  $PY - "$OUT" "${E22_FORMATS:-baseline}" $RECS <<'EOF'
 import json, sys
 from pathlib import Path
-out, recs = Path(sys.argv[1]), sys.argv[2:]
+out, formats, recs = Path(sys.argv[1]), sys.argv[2].split(), sys.argv[3:]
 cer = {r: {lt: json.loads((out / 'choose' / r / lt / 'score/result.json').read_text())['corpus']['cer_norm']
-           for lt in sorted(p.name for p in (out / 'choose' / r).iterdir())} for r in recs}
+           for lt in formats} for r in recs}
 choice = {r: min(c, key=c.get) for r, c in cer.items()}
 (out / 'line_type.json').write_text(json.dumps(choice, indent=1))
 (out / 'line_type_cer.json').write_text(json.dumps(cer, indent=1))

@@ -114,3 +114,5 @@ the reading rests on R0 and R1.
   a list of per-character tuples, not the CTC matrix P6 needs; `baseline` lines give the full matrix (same greedy text
   on that line). The bbox option is dropped and every recognizer reads `baseline` lines (0.75 of the height); the
   `choose` part remains as a P0 check on dev.
+- Descriptive (no reading rests on it): the report also gives the share of visible-reference word tokens found in each
+  dictionary's lexicon, per split.
