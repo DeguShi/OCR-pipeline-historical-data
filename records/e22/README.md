@@ -210,9 +210,10 @@ What this shows:
 - R1 (R0 fine-tuned on the Portuguese book) reads this document 22–24 WER points worse than R0 at P0, on test
   and on train (point estimates; no paired test was planned for this contrast). Adapting to one Portuguese hand costs
   on a hand that R0 has probably seen.
-- R3 is far worse than R0 (CER 25.4 vs 6.8 on test), although it is built on CATMuS. Not explained yet. Candidate
-  causes, untested: the straight-baseline input on pre-cropped lines, or a normalization mismatch with CATMuS
-  references. It is checked on the smoke page only if a stage-es number depends on R3.
+- R3 is far worse than R0 (CER 25.4 vs 6.8 on test), although it is built on CATMuS. Its errors are misread
+  letters (e.g. "Mauricis Barbores" for R0's "Mauricio Barbora-"), not markup or format. R3 also trails R0 by far on
+  the Portuguese book (E20 tuning pages, P0 WER 91.70 vs 58.18), so the gap is not specific to this document. No
+  input check is planned.
 - The Portuguese lexicon covers 81.6% of the visible reference tokens (test). Hypothesis for the R0 loss: R0's P6
   configuration replaces aggressively (it was chosen where R0 makes many errors), so correct Spanish words outside
   the lexicon are pulled to Portuguese neighbours. Stage es and the fixed/broken description test this directly.
