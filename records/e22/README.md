@@ -207,7 +207,7 @@ What this shows:
 - The Portuguese dictionary makes R0 much worse on Spanish, on every page of every split. For R1 and R3 on test,
   P6-pt and P0 are not distinguishable. On the larger train set, R1 is worse with P6-pt by about one WER point.
   CER rises with P6-pt for all three recognizers, R1 and R3 included.
-- R1 (R0 fine-tuned on the Portuguese book) reads this document about 22 WER points worse than R0 at P0, on test
+- R1 (R0 fine-tuned on the Portuguese book) reads this document 22–24 WER points worse than R0 at P0, on test
   and on train (point estimates; no paired test was planned for this contrast). Adapting to one Portuguese hand costs
   on a hand that R0 has probably seen.
 - R3 is far worse than R0 (CER 25.4 vs 6.8 on test), although it is built on CATMuS. Not explained yet. Candidate
