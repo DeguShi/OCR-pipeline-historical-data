@@ -46,6 +46,16 @@ DOWNLOADS = {  # path (as engine.MODELS / configs expect) -> (url, algorithm, di
     Path('models/lexicon/pt_br_50k.txt'):
         ('https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/pt_br/pt_br_50k.txt',
          'sha256', 'a61d6f2ede97c5daad5fb3907b72a228f0aff12668be6d24da590d20804fa611'),
+    # E22 Spanish dictionaries (tools/run_e22.sh dict; records/e22/README.md), the same bytes as a rebuild
+    Path('models/lexicon/es_hist_gutenberg_w1.txt'):
+        (f'{HUB}/e22/es_hist_gutenberg_w1.txt', 'sha256',
+         '17ead0e41f756ae7ced22936fd1bd357ef8bdefa4b8e5fbc60d46f9ac4368d12'),
+    Path('models/lexicon/es_hist_gutenberg_w1.ngrams.npz'):
+        (f'{HUB}/e22/es_hist_gutenberg_w1.ngrams.npz', 'sha256',
+         'b3767a1a432336e464d6b8a8971c7f6b7439b4edbd5e0e7ce9fe8842870c2246'),
+    Path('models/lexicon/es_hist_gutenberg_catmus8.ngrams.npz'):
+        (f'{HUB}/e22/es_hist_gutenberg_catmus8.ngrams.npz', 'sha256',
+         'c66bc51285b17a05fd2fce6a95e46d4c781232d6bb39a7540e5637f007193812'),
 }
 
 

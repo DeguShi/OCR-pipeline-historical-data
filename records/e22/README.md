@@ -320,3 +320,7 @@ Together with the Portuguese book, the pattern is that P6 with a dictionary in t
 the recognizer errs most. R1 and R3 start at 50–70% WER here; R0, already at 27%, gains nothing. A dictionary in the
 wrong language costs most where the recognizer is good. This is an association across three recognizers and one
 document, not a tested dependence. GERMANA, the unseen-hand condition, is the test of transfer.
+- Spanish dictionary files on the HF model repo, `e22/` (commit 0e85d84): `es_hist_gutenberg_w1.txt`,
+  `es_hist_gutenberg_w1.ngrams.npz`, `es_hist_gutenberg_catmus8.ngrams.npz` and both build manifests. Their sha256
+  values are registered in `setup_pipeline.py`. A rebuild from the catalog and dump revision gives the same bytes:
+  two builds on two VMs matched.
