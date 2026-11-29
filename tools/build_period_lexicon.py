@@ -18,6 +18,7 @@ import csv
 import hashlib
 import json
 import logging
+import random
 import re
 import time
 import unicodedata
@@ -27,8 +28,8 @@ from pathlib import Path
 import numpy as np
 import requests
 
-CATALOG_URL = 'https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv'
-TEXT_URL = 'https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt'
+CATALOG_PATH = '/cache/epub/feeds/pg_catalog.csv'
+TEXT_PATH = '/cache/epub/{id}/pg{id}.txt'
 _YEARS = re.compile(r'(\d{4})\??-(\d{4})')
 _WORD = re.compile(r'[^\W\d_]+')
 _START = re.compile(r'\*\*\* ?START OF (THE|THIS) PROJECT GUTENBERG[^\n]*\n')
@@ -118,6 +119,10 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument('--extra-weight', type=int, default=1, help='count every extra text this many times')
     parser.add_argument('--book-texts', type=Path, help='folder of page transcriptions of the book (not evaluated pages)')
     parser.add_argument('--book-weight', type=int, default=1, help='count the book text this many times')
+    parser.add_argument('--mirror', default='https://www.gutenberg.org',
+                        help='site serving /cache/epub/... (e.g. https://gutenberg.pglaf.org while the main site is down)')
+    parser.add_argument('--max-books', type=int, help='if more books match, draw this many uniformly (--sample-seed)')
+    parser.add_argument('--sample-seed', type=int, default=0)
     return parser
 
 
@@ -125,13 +130,16 @@ def main() -> None:
     args = build_parser().parse_args()
     logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(message)s')
     catalog = args.sources / 'pg_catalog.csv'
-    fetch(CATALOG_URL, catalog, 0)
+    fetch(args.mirror + CATALOG_PATH, catalog, 0)
     books = select_books(catalog, args.language, (args.born_min, args.born_max), args.alive_after)
-    logger.info('%d books match the catalog rule', len(books))
+    matched = len(books)
+    if args.max_books and matched > args.max_books:
+        books = sorted(random.Random(args.sample_seed).sample(books, args.max_books), key=lambda b: int(b['id']))
+    logger.info('%d books match the catalog rule, %d used', matched, len(books))
     counts: Counter[str] = Counter()
     for i, book in enumerate(books, 1):
         try:
-            raw = fetch(TEXT_URL.format(id=book['id']), args.sources / f'pg{book["id"]}.txt', args.delay)
+            raw = fetch(args.mirror + TEXT_PATH.format(id=book['id']), args.sources / f'pg{book["id"]}.txt', args.delay)
         except requests.HTTPError as error:  # a few catalog entries have no plain-text file
             logger.warning('skip %s: %s', book['id'], error)
             book['sha256'] = None
@@ -156,7 +164,9 @@ def main() -> None:
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(''.join(f'{w} {n}\n' for w, n in words), encoding='utf-8')
     manifest = {'rule': {k: v for k, v in vars(args).items() if k not in ('out', 'sources', 'extra_texts', 'book_texts')},
-                'catalog_url': CATALOG_URL, 'tokens': sum(counts.values()), 'words_kept': len(words),
+                'catalog_url': args.mirror + CATALOG_PATH, 'books_matched': matched,
+                'catalog_sha256': hashlib.sha256(catalog.read_bytes()).hexdigest(),
+                'tokens': sum(counts.values()), 'words_kept': len(words),
                 'output_sha256': hashlib.sha256(args.out.read_bytes()).hexdigest(), 'books': books}
     texts = [args.sources / f'pg{b["id"]}.txt' for b in books if b['sha256']] + extra * args.extra_weight + book * args.book_weight
     manifest['extra_texts'] = {'folder': str(args.extra_texts), 'files': len(extra), 'weight': args.extra_weight}

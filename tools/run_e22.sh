@@ -33,7 +33,9 @@ data)
   ;;
 dict)
   # built once per VM (a smoke run builds them; the full run reuses them, the sha256 below shows they are the same)
-  common=(--language es --born-min 1790 --born-max 1875 --alive-after 1850 --sources models/lexicon/sources/gutenberg_es)
+  # www.gutenberg.org was down for maintenance on 2026-11-29; gutenberg.pglaf.org serves the same /cache/epub files
+  common=(--language es --born-min 1790 --born-max 1875 --alive-after 1850 --sources models/lexicon/sources/gutenberg_es
+          --mirror "${E22_MIRROR:-https://gutenberg.pglaf.org}")
   [ -f models/lexicon/es_hist_gutenberg_w1.ngrams.npz ] || \
     $PY tools/build_period_lexicon.py "${common[@]}" --out models/lexicon/es_hist_gutenberg_w1.txt 2>&1 \
       | tee "$OUT/dict_es.log" | tail -3

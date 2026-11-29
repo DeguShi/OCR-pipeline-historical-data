@@ -83,3 +83,22 @@ archive numbers. Changes:
   system; pairs are run on the primary only. The `est` LM is built from the visible train text, because the
   recognizers output letters, not markup.
 - Cost estimate revised: decoding the train set (~115 pseudo-pages × 4 P6 runs) adds ~1–1.5 h on 2 cores.
+
+## Amendment 2, 2026-11-29: a second language, French (E22-fr), written before any French line is read
+
+**Why.** The Spanish set is one document split by lines: one hand, R3 possibly trained on it, and an `est` LM that
+contains neighbouring lines. CATMuS Modern also holds 19th-century French handwriting split **by document**. The Hub's
+`dev` and `test` folders hold documents absent from `train` (shards `L<fra>.C<18>.T<handwritten>`, i.e. not_before in
+the 1800s): dev = Montréal BAnQ P1_S3_SS1_P19, BnF GE_EE_7706 (1), BnF NAF 12303 (1); test = BnF NAF 18192, BnF NAF
+24228, Smithsonian MSS 001705 B. This tests the dictionary swap on unseen documents and several hands. If McCATMuS was
+trained on the Hub train split, R3 has not seen these documents either; the card does not say, so R3 is reported but
+the reading rests on R0 and R1.
+
+**Same protocol as Spanish**, with these differences:
+- Splits: Hub `dev` (tuning: the input-format choice only) and Hub `test` (evaluation); no line-level split.
+- Dictionaries: `pt` (control), `fr` (Gutenberg `fr`, authors born 1790–1875 and alive after 1850, min count 2), and
+  `frt` (same lexicon; LM + the visible text of the Hub-train French 1800s handwritten documents at weight 8). If more
+  than 400 books match the rule, 400 are drawn uniformly with seed 0 (Gutenberg's French list is several times
+  Spanish's, and trigram counting must fit a free VM); the number matched and drawn is recorded.
+- Contrasts and reading as for Spanish (P6-fr − P0, P6-fr − P6-pt, P6-frt − P6-fr per recognizer; R1 vs R0 at P6-frt).
+- Run after the Spanish full run, on the same free VM type; cost ~1–2 h.
