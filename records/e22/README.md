@@ -116,3 +116,19 @@ the reading rests on R0 and R1.
   `choose` part remains as a P0 check on dev.
 - Descriptive (no reading rests on it): the report also gives the share of visible-reference word tokens found in each
   dictionary's lexicon, per split.
+
+## Amendment 3, 2026-11-29: the recognizers have probably seen the Spanish document (found before the full run)
+The smoke run's R0 output reproduces CATMuS markup (`Bat^n 7^o`), which a recognizer only writes if trained on such
+transcriptions. R0's Zenodo record (21788410, PP-OCRv6 medium, Kiessling, Aug 2026) lists **"HTR - Araucania manuscript
+XIX"** (github.com/Proyecto-Ocupacion-Araucania-UChile/HTR_Araucania_XIX, the source of CATMuS's Spanish document)
+among its Spanish training data; its own test split is a random 5% of lines "without separating documents". R1 is
+fine-tuned from R0. McCATMuS is trained on the McCATMuS dataset, built on CATMuS, split not stated. So **all three
+recognizers have probably been trained on this hand and on most of these lines.** Consequences, fixed now:
+- The Spanish arm is reported as a **seen-hand condition**: given a recognizer that probably knows the hand, does
+  swapping the dictionary help? The within-recognizer contrasts (P6-es − P0, P6-es − P6-pt, P6-est − P6-es) keep
+  their reading; absolute levels and the "usable first pass" threshold are not read as transfer to unseen Spanish.
+- R0's training table also lists FONDUE-FR-MSS-19 and other French 19th-c. sets, and "ohg" (Oficio de Hipotecas de
+  Girona, the planned second Spanish set). Before the French arm runs, each of its six documents is traced to its
+  source dataset and checked against R0's list; a document found there is reported as seen.
+- A clean Spanish test needs 19th-c. Spanish handwriting absent from R0's (and McCATMuS's) training data: searched
+  next; candidates must be traced the same way.

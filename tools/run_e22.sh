@@ -126,7 +126,8 @@ score)
   ;;
 pairs)
   for s in $SPLITS; do
-    pages=$($PY -c "import json,sys; print(','.join(sorted(json.load(open(sys.argv[1])), key=int)))" "$D/$s/pages.json")
+    pages=$PAGES  # a smoke run decodes a page subset
+    [ "$pages" = all ] && pages=$($PY -c "import json,sys; print(','.join(sorted(json.load(open(sys.argv[1])), key=int)))" "$D/$s/pages.json")
     {
       for r in $RECS; do
         echo "$r/p6_$L $r/p0"; echo "$r/p6_$L $r/p6_pt"; echo "$r/p6_${L}t $r/p6_$L"; echo "$r/p6_${L}t $r/p0"
