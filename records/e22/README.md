@@ -265,3 +265,58 @@ The smoke numbers (one pseudo-page per split) are a pipeline check only and are 
   line SP, CA, LA, FR or IT; 1,635 of 1,941 lines are SP) for P0 and each P6 dictionary, per recognizer
   (`tools/e22_by_language.py`, part `lang`). It shows whether the Spanish dictionary costs on the non-Spanish
   notes. Errors are counted line by line, so the totals can differ slightly from the page-level scores. No test.
+
+## Results, stage es (Spanish CATMuS, P6-es and P6-est), 2026-11-29
+
+Run: code 48b2b0e on the CPU session `e22cpu` (free Colab, 2 vCPU), stage "es pt es est", seeded with stage pt's
+posteriors and decoded lines. Record: `run_20261129_spa_es/`. Cost about 3.0 h of the CPU VM: setup 98 s, data
+255 s, dictionaries 159 s, decode 10,365 s, score and pairs 30 s. Checks before reading:
+- data manifest byte-identical to stage pt's;
+- dictionary sha256 identical to the smoke build (`dict.sha256`);
+- the 32 P0 / P6-pt score files re-scored here are identical to stage pt's.
+
+Seen-hand condition (amendment 3). Normalized WER / CER (%), references as given; `report/report.md` has dev and
+the visible references.
+
+| split | recognizer | P0 | P6-pt | P6-es | P6-est |
+|---|---|---|---|---|---|
+| test | R0 medium | 27.56 / 6.78 | 46.18 / 14.08 | 26.64 / 7.58 | 25.71 / 7.34 |
+| test | R1 st_c1m | 50.05 / 15.29 | 49.40 / 16.00 | 32.07 / 10.68 | 31.98 / 10.56 |
+| test | R3 McCATMuS | 69.68 / 25.41 | 68.76 / 28.30 | 50.23 / 20.80 | 49.49 / 20.43 |
+| train | R0 medium | 26.27 / 6.59 | 46.63 / 14.38 | 25.69 / 7.60 | — |
+| train | R1 st_c1m | 49.77 / 15.42 | 50.91 / 17.16 | 32.34 / 11.02 | — |
+
+Planned contrasts (ΔWER, word-block bootstrap CI95):
+
+| split | recognizer | P6-es − P0 | P6-es − P6-pt | P6-est − P6-es |
+|---|---|---|---|---|
+| test | R0 | −0.92 [−3.61, 1.82] | −19.54 [−22.71, −16.20] | −0.92 [−1.76, −0.19] |
+| test | R1 | −17.97 [−20.62, −15.28] | −17.33 [−19.67, −14.96] | −0.09 [−0.47, 0.28] |
+| test | R3 | −19.45 [−22.68, −16.18] | −18.53 [−21.79, −15.34] | −0.74 [−1.46, −0.09] |
+| train | R0 | −0.58 [−1.25, 0.10] | −20.94 [−21.70, −20.21] | — |
+| train | R1 | −17.44 [−18.09, −16.78] | −18.57 [−19.19, −17.96] | — |
+
+Between recognizers, R1 − R0 at P6-es: test +5.44 [2.85, 8.09], train +6.65 [5.97, 7.35]. At P6-est, on test:
++6.27 [3.74, 8.88].
+
+Reading, as written before the run:
+- The swap **helps R1 and R3**: both planned contrasts have CI95 below zero, on test and, for R1, on train.
+- It **does not help R0** by the criterion. P6-es and P0 are not distinguishable on test or on train. P6-es removes
+  the loss that P6-pt causes, about 20 WER points. R0's CER is higher with P6-es than with P0 (7.58 vs 6.78 on
+  test, 7.60 vs 6.59 on train; point estimates, CER was not tested).
+- "Usable first pass" (best recognizer with a Spanish dictionary at test CER ≤ 10%): R0·P6-est reaches 7.34%. R0·P0
+  is already at 6.78%, on a hand R0 has probably seen, so this set does not show that the swap transfers.
+- Adding the CATMuS train text to the LM (est) changes little: −0.92 and −0.74 WER for R0 and R3, with CIs just
+  below zero, and R1 not distinguishable from zero.
+
+Description (fixed / broken reference words against the recognizer's own P0, test):
+- R0·P6-es fixes 113 words and breaks 105. On train it fixes 2,123 and breaks 2,013, so its fixes and breaks nearly
+  cancel.
+- R1·P6-es fixes 226 and breaks 32 (train: 3,955 vs 534).
+- R3·P6-es fixes 263 and breaks 50.
+- With P6-pt, R0 fixes 55 and breaks 259.
+
+Together with the Portuguese book, the pattern is that P6 with a dictionary in the right language gains most where
+the recognizer errs most. R1 and R3 start at 50–70% WER here; R0, already at 27%, gains nothing. A dictionary in the
+wrong language costs most where the recognizer is good. This is an association across three recognizers and one
+document, not a tested dependence. GERMANA, the unseen-hand condition, is the test of transfer.

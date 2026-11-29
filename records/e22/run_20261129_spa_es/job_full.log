@@ -1,0 +1,50 @@
+PART setup 98s
+2026-11-29 09:35:35,017 train: 3165 rows kept from 2 shard(s)
+2026-11-29 09:39:35,052 SPLIT dev {'lines': 149, 'documents': 1, 'pages': 6, 'words': 1067, 'lines_with_markup': 22}
+2026-11-29 09:39:35,052 SPLIT test {'lines': 152, 'documents': 1, 'pages': 7, 'words': 1059, 'lines_with_markup': 17}
+2026-11-29 09:39:35,052 SPLIT train {'lines': 2864, 'documents': 1, 'pages': 115, 'words': 19161, 'lines_with_markup': 329, 'text_lines': 2864, 'text_words': 19161}
+PART data_es 255s (dictionaries: pt es est)
+  data 	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:15.29
+  data 	Maximum resident set size (kbytes): 2272584
+2026-11-29 09:39:43,782 729 books in 1 shard(s) of manu/project_gutenberg (0 conflicting duplicates)
+2026-11-29 09:39:45,317 CHECK 10506 catalog title 'Romance de lobos, comedia barbara' | dump text 'The Project Gutenberg EBook of Romance de lobos, comedia barbara by Ramon del Valle-Inclan This eBook is for the use of anyone anywhere at no cost and with almo'
+2026-11-29 09:39:45,317 CHECK 10822 catalog title 'El paraiso de las mujeres\nNovela' | dump text "Project Gutenberg's El paraiso de las mujeres, by Vicente Blasco Ibanez This eBook is for the use of anyone anywhere at no cost and with almost no restrictions "
+2026-11-29 09:39:45,317 CHECK 10825 catalog title 'La Navidad en las Montañas' | dump text "Project Gutenberg's La Navidad en las Montanas, by Ignacio Manuel Altamirano This eBook is for the use of anyone anywhere at no cost and with almost no restrict"
+2026-11-29 09:39:45,322 FILL selected 631 (matched 631): written 499, already cached 0, missing 132
+2026-11-29 09:40:18,444 INFO 0 extra texts (weight 1)
+2026-11-29 09:41:00,249 INFO 2063610 bigrams, 3237275 trigrams kept
+2026-11-29 09:41:00,255 INFO 34494762 tokens, 214937 words kept -> models/lexicon/es_hist_gutenberg_w1.txt
+2026-11-29 09:41:31,901 INFO 0 extra texts (weight 1)
+2026-11-29 09:42:14,262 INFO 2069808 bigrams, 3250874 trigrams kept
+2026-11-29 09:42:14,268 INFO 34641090 tokens, 216020 words kept -> models/lexicon/es_hist_gutenberg_catmus8.txt
+17ead0e41f756ae7ced22936fd1bd357ef8bdefa4b8e5fbc60d46f9ac4368d12  models/lexicon/es_hist_gutenberg_w1.txt
+b3767a1a432336e464d6b8a8971c7f6b7439b4edbd5e0e7ce9fe8842870c2246  models/lexicon/es_hist_gutenberg_w1.ngrams.npz
+c66bc51285b17a05fd2fce6a95e46d4c781232d6bb39a7540e5637f007193812  models/lexicon/es_hist_gutenberg_catmus8.ngrams.npz
+PART dict_es 159s (dictionaries: pt es est)
+  dict 	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:39.15
+  dict 	Maximum resident set size (kbytes): 1872864
+DECODED dev r0_medium p6_es 535s
+DECODED dev r0_medium p6_est 535s
+DECODED dev r1_st_c1m p6_es 309s
+DECODED dev r1_st_c1m p6_est 312s
+DECODED dev r3_mccatmus p6_es 342s
+DECODED dev r3_mccatmus p6_est 345s
+DECODED test r0_medium p6_es 543s
+DECODED test r0_medium p6_est 542s
+DECODED test r1_st_c1m p6_es 292s
+DECODED test r1_st_c1m p6_est 290s
+DECODED test r3_mccatmus p6_est 322s
+DECODED test r3_mccatmus p6_es 326s
+DECODED train r1_st_c1m p6_es 5513s
+DECODED train r0_medium p6_es 8016s
+PART decode_es 10365s (dictionaries: pt es est)
+  decode 	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:52:45
+  decode 	Maximum resident set size (kbytes): 745632
+PART score_es 10s (dictionaries: pt es est)
+  score 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.19
+  score 	Maximum resident set size (kbytes): 26608
+PART pairs_es 20s (dictionaries: pt es est)
+  pairs 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.40
+  pairs 	Maximum resident set size (kbytes): 509520
+JOB_OK
+

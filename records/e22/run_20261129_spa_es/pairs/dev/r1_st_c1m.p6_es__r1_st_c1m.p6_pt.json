@@ -1,0 +1,19 @@
+{
+  "wer_a": 31.221303948576676,
+  "wer_b": 50.413223140495866,
+  "dwer": -19.19191919191919,
+  "ci95": [
+    -21.78,
+    -16.59
+  ],
+  "p_signflip": 9.999000099990002e-05,
+  "blocks": 111,
+  "pages_won_tied_lost": [
+    6,
+    0,
+    0
+  ],
+  "a": "outputs/e22/score/dev/r1_st_c1m/p6_es",
+  "b": "outputs/e22/score/dev/r1_st_c1m/p6_pt",
+  "block": 10
+}

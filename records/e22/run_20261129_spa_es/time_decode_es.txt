@@ -1,0 +1,31 @@
+2026-11-29 09:42:14,715 6 pages, 149 lines
+2026-11-29 09:42:14,916 6 pages, 149 lines
+2026-11-29 09:42:15,140 6 pages, 149 lines
+2026-11-29 09:42:15,335 7 pages, 152 lines
+2026-11-29 09:42:15,527 7 pages, 152 lines
+2026-11-29 09:42:15,728 7 pages, 152 lines
+2026-11-29 09:42:16,713 115 pages, 2864 lines
+2026-11-29 09:42:17,640 115 pages, 2864 lines
+	Command being timed: "bash tools/run_e22.sh decode outputs/e22 cpu"
+	User time (seconds): 15625.13
+	System time (seconds): 36.94
+	Percent of CPU this job got: 151%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:52:45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 745632
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 7622
+	Minor (reclaiming a frame) page faults: 1758357
+	Voluntary context switches: 10822
+	Involuntary context switches: 3987071
+	Swaps: 0
+	File system inputs: 1094952
+	File system outputs: 68472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

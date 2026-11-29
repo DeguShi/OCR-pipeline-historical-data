@@ -1,0 +1,5 @@
+2026-11-29 09:39:43,782 729 books in 1 shard(s) of manu/project_gutenberg (0 conflicting duplicates)
+2026-11-29 09:39:45,317 CHECK 10506 catalog title 'Romance de lobos, comedia barbara' | dump text 'The Project Gutenberg EBook of Romance de lobos, comedia barbara by Ramon del Valle-Inclan This eBook is for the use of anyone anywhere at no cost and with almo'
+2026-11-29 09:39:45,317 CHECK 10822 catalog title 'El paraiso de las mujeres\nNovela' | dump text "Project Gutenberg's El paraiso de las mujeres, by Vicente Blasco Ibanez This eBook is for the use of anyone anywhere at no cost and with almost no restrictions "
+2026-11-29 09:39:45,317 CHECK 10825 catalog title 'La Navidad en las Montañas' | dump text "Project Gutenberg's La Navidad en las Montanas, by Ignacio Manuel Altamirano This eBook is for the use of anyone anywhere at no cost and with almost no restrict"
+2026-11-29 09:39:45,322 FILL selected 631 (matched 631): written 499, already cached 0, missing 132
