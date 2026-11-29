@@ -45,8 +45,17 @@ dict)
   # www.gutenberg.org was down for maintenance on 2026-11-29; gutenberg.pglaf.org serves the same /cache/epub files
   # a pre-filled download cache (catalog + pg<id>.txt fetched elsewhere, E22_SOURCES) is used as is
   M=models/lexicon/${L}_hist_gutenberg
+  SRC=${E22_SOURCES:-models/lexicon/sources/gutenberg_$L}
   common=(--language $L --born-min 1790 --born-max 1875 --alive-after 1850 "${CAP[@]}"
-          --sources "${E22_SOURCES:-models/lexicon/sources/gutenberg_$L}" --mirror "${E22_MIRROR:-https://gutenberg.pglaf.org}")
+          --sources "$SRC" --mirror "${E22_MIRROR:-https://gutenberg.pglaf.org}")
+  # E22_DUMP_REVISION: fill the cache from the HF Gutenberg dump (same rule and cap), then build from the cache only
+  if [ -n "${E22_DUMP_REVISION:-}" ]; then
+    mkdir -p "$SRC"
+    $PY tools/fill_gutenberg_cache.py "${common[@]}" --dump-revision "$E22_DUMP_REVISION" 2>&1 \
+      | tee "$OUT/fill_$L.log" | grep -E 'FILL|CHECK|books in'
+    cp "$SRC/hf_fill.json" "$OUT/hf_fill_$L.json"
+    common+=(--offline)
+  fi
   [ -f ${M}_w1.ngrams.npz ] || \
     $PY tools/build_period_lexicon.py "${common[@]}" --out ${M}_w1.txt 2>&1 | tee "$OUT/dict_$L.log" | tail -3
   [ -f ${M}_catmus8.ngrams.npz ] || \

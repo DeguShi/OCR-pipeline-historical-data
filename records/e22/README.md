@@ -135,3 +135,8 @@ recognizers have probably been trained on this hand and on most of these lines.*
 - Full stage `pt` launched 2026-11-29 (code c211ac6, free T4, 2 vCPU). Estimate from the smoke: P6 ~28–39 s per
   25-line page, about 270 P6 page-runs over 2 processes, so ~1.5–2 h with export and scoring; peak RSS seen 2.3 GB
   (data) and 0.7 GB (decode).
+- Book texts (2026-11-29, before any dictionary was built): the PGLAF mirror is too slow for the books, so the books
+  the catalog rule selects are read from the Hugging Face dump `manu/project_gutenberg` (revision recorded; one parquet
+  per language) by `tools/fill_gutenberg_cache.py` (the builder's own selection code), and the builder then runs
+  `--offline` on that cache. The catalog itself comes from the mirror (sha256 in the manifests). Books absent from the
+  dump are skipped and listed (`hf_fill_<lang>.json`); the rule, the cap and the counting are unchanged.

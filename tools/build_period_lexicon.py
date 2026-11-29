@@ -123,21 +123,33 @@ def build_parser() -> argparse.ArgumentParser:
                         help='site serving /cache/epub/... (e.g. https://gutenberg.pglaf.org while the main site is down)')
     parser.add_argument('--max-books', type=int, help='if more books match, draw this many uniformly (--sample-seed)')
     parser.add_argument('--sample-seed', type=int, default=0)
+    parser.add_argument('--offline', action='store_true',
+                        help='use only cached book texts (e.g. filled by tools/fill_gutenberg_cache.py); skip the rest')
     return parser
 
 
-def main() -> None:
-    args = build_parser().parse_args()
-    logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(message)s')
+def chosen_books(args: argparse.Namespace) -> tuple[Path, list[dict[str, str]], int]:
+    """The catalog (fetched if absent), the books the rule selects (capped by --max-books), and the number matched."""
     catalog = args.sources / 'pg_catalog.csv'
     fetch(args.mirror + CATALOG_PATH, catalog, 0)
     books = select_books(catalog, args.language, (args.born_min, args.born_max), args.alive_after)
     matched = len(books)
     if args.max_books and matched > args.max_books:
         books = sorted(random.Random(args.sample_seed).sample(books, args.max_books), key=lambda b: int(b['id']))
+    return catalog, books, matched
+
+
+def main() -> None:
+    args = build_parser().parse_args()
+    logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(message)s')
+    catalog, books, matched = chosen_books(args)
     logger.info('%d books match the catalog rule, %d used', matched, len(books))
     counts: Counter[str] = Counter()
     for i, book in enumerate(books, 1):
+        if args.offline and not (args.sources / f'pg{book["id"]}.txt').is_file():
+            logger.warning('skip %s: not in the cache (--offline)', book['id'])
+            book['sha256'] = None
+            continue
         try:
             raw = fetch(args.mirror + TEXT_PATH.format(id=book['id']), args.sources / f'pg{book["id"]}.txt', args.delay)
         except requests.HTTPError as error:  # a few catalog entries have no plain-text file
