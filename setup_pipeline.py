@@ -56,6 +56,16 @@ DOWNLOADS = {  # path (as engine.MODELS / configs expect) -> (url, algorithm, di
     Path('models/lexicon/es_hist_gutenberg_catmus8.ngrams.npz'):
         (f'{HUB}/e22/es_hist_gutenberg_catmus8.ngrams.npz', 'sha256',
          'c66bc51285b17a05fd2fce6a95e46d4c781232d6bb39a7540e5637f007193812'),
+    # E22 French dictionaries (same builder, at most 400 books, seed 0; records/e22/README.md)
+    Path('models/lexicon/fr_hist_gutenberg_w1.txt'):
+        (f'{HUB}/e22/fr_hist_gutenberg_w1.txt', 'sha256',
+         '75647a1d4aa79af1c34718e9f15ed7ddbcae127c2c3c4397aa1965da8385839a'),
+    Path('models/lexicon/fr_hist_gutenberg_w1.ngrams.npz'):
+        (f'{HUB}/e22/fr_hist_gutenberg_w1.ngrams.npz', 'sha256',
+         'aebef9d905b660962daf65147306a927bf468d288ea5e9558763f338a5964516'),
+    Path('models/lexicon/fr_hist_gutenberg_catmus8.ngrams.npz'):
+        (f'{HUB}/e22/fr_hist_gutenberg_catmus8.ngrams.npz', 'sha256',
+         'd023f54304d1004a6b058fcc9e57a1afd21df95d7abacdba62b5884c5dab80df'),
 }
 
 
