@@ -86,6 +86,20 @@ def corrections_md(rows: list[dict]) -> list[str]:
     return out
 
 
+def languages_md(run: Path) -> list[str]:
+    """WER / CER per line language (tools/e22_by_language.py, part lang), if that part ran."""
+    files = sorted((run / 'by_language').glob('*/*.json'))
+    if not files:
+        return []
+    out = ['', '## WER / CER per line language (%, line-level counts; description only)', '',
+           '| set | recognizer | decoder | language | lines | words | WER | CER |', '|---|---|---|---|---|---|---|---|']
+    for path in files:
+        for label, langs in json.loads(path.read_text(encoding='utf-8')).items():
+            out += [f'| {path.parent.name} | {path.stem} | {label} | {lang} | {c["lines"]} | {c["words"]} | '
+                    f'{c["wer"]:.2f} | {c["cer"]:.2f} |' for lang, c in langs.items()]
+    return out
+
+
 def split_sizes(data: Path) -> dict[str, dict[str, int]]:
     sizes = {}
     for pages in sorted(data.glob('*/pages.json')):
@@ -143,7 +157,7 @@ def main() -> None:
               for s, c in cover.items()]
     changes = corrections(args.run)
     (out / 'corrections.json').write_text(json.dumps(changes, indent=1))
-    lines += corrections_md(changes)
+    lines += corrections_md(changes) + languages_md(args.run)
     (out / 'report.md').write_text(markdown(rows, visible, pairs, sizes) + '\n'.join(lines) + '\n', encoding='utf-8')
     logger.info('COVERAGE %s', json.dumps(cover))
     for split, recs in rows.items():

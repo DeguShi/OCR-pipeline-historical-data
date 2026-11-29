@@ -187,6 +187,7 @@ lang)
     $PY tools/e22_by_language.py --data "$D/$s" --runs "${runs[@]}" --labels "${labels[@]}" \
         --out "$OUT/by_language/$s/$r.json"
   done; done
+  $PY tools/e22_report.py --run "$OUT" --data "$D"  # the report gains the per-language table
   ;;
 *) echo "unknown part $PART"; exit 1 ;;
 esac
