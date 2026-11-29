@@ -160,6 +160,18 @@ pairs)
       $PY tools/block_bootstrap.py --a "$OUT/score/$s/$a" --b "$OUT/score/$s/$b" --pages "$pages" \
           --images "$D/$s/images" --references "$D/$s/references" --out "$OUT/pairs/$s/$name.json"
     done
+    # description: reference words each dictionary's P6 fixes / breaks against the recognizer's own P0
+    for r in $RECS; do
+      runs=(); labels=()
+      for d in pt $L ${L}t; do
+        [ -f "$OUT/score/$s/$r/p6_$d/result.json" ] && { runs+=("$OUT/score/$s/$r/p6_$d"); labels+=("p6_$d"); }
+      done
+      [ ${#runs[@]} -gt 0 ] && [ -f "$OUT/score/$s/$r/p0/result.json" ] || continue
+      mkdir -p "$OUT/corrections/$s"
+      $PY tools/correction_analysis.py --raw "$OUT/score/$s/$r/p0" --runs "${runs[@]}" --labels "${labels[@]}" \
+          --pages "$pages" --images "$D/$s/images" --references "$D/$s/references" --out "$OUT/corrections/$s/$r.json" \
+          > /dev/null
+    done
   done
   $PY tools/e22_report.py --run "$OUT" --data "$D"
   ;;

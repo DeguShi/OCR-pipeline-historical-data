@@ -181,3 +181,6 @@ Consequences for the reading:
   0.8 / 0.27 baseline pitches above / below each baseline (baseline at 0.75 of the height), straightened per column.
   Checked by eye on page 15 (outside the sample; 23 lines, identical to the plain-text transcription); no
   parameter is tuned on scores.
+- Added before any Spanish-dictionary decode (2026-11-29), description only: per recognizer and dictionary, the reference
+  words P6 fixes and breaks against that recognizer's P0 (`tools/correction_analysis.py`, in the `pairs` part;
+  `report/corrections.json`). It says which way a dictionary moves words, not whether a contrast is significant.

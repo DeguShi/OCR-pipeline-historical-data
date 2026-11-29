@@ -65,6 +65,27 @@ def paired(run: Path) -> list[dict]:
     return out
 
 
+def corrections(run: Path) -> list[dict]:
+    """Per split, recognizer and dictionary: reference words P6 fixed / broke against P0 (tools/correction_analysis.py)."""
+    out = []
+    for path in sorted((run / 'corrections').glob('*/*.json')):
+        for label, c in json.loads(path.read_text(encoding='utf-8'))['runs'].items():
+            out.append({'set': path.parent.name, 'recognizer': path.stem, 'decoder': label,
+                        **{k: c[k] for k in ('words', 'fixed', 'broken', 'kept_wrong', 'fix_rate', 'break_rate',
+                                             'ins_raw', 'ins_run')}})
+    return out
+
+
+def corrections_md(rows: list[dict]) -> list[str]:
+    out = ['', '## What P6 changes against P0 (reference words; description only)', '',
+           '| set | recognizer | decoder | words | fixed | broken | kept wrong | fix rate % | break rate % | '
+           'insertions P0 → P6 |', '|---|---|---|---|---|---|---|---|---|---|']
+    out += [f'| {r["set"]} | {r["recognizer"]} | {r["decoder"]} | {r["words"]} | {r["fixed"]} | {r["broken"]} | '
+            f'{r["kept_wrong"]} | {r["fix_rate"]:.2f} | {r["break_rate"]:.2f} | {r["ins_raw"]} → {r["ins_run"]} |'
+            for r in rows]
+    return out
+
+
 def split_sizes(data: Path) -> dict[str, dict[str, int]]:
     sizes = {}
     for pages in sorted(data.glob('*/pages.json')):
@@ -120,6 +141,9 @@ def main() -> None:
              '| split | tokens | ' + ' | '.join(dicts) + ' |', '|---|---|' + '---|' * len(dicts)]
     lines += [f'| {s} | {c["tokens"]} | ' + ' | '.join(f'{c.get(d, float("nan")):.2f}' for d in dicts) + ' |'
               for s, c in cover.items()]
+    changes = corrections(args.run)
+    (out / 'corrections.json').write_text(json.dumps(changes, indent=1))
+    lines += corrections_md(changes)
     (out / 'report.md').write_text(markdown(rows, visible, pairs, sizes) + '\n'.join(lines) + '\n', encoding='utf-8')
     logger.info('COVERAGE %s', json.dumps(cover))
     for split, recs in rows.items():
