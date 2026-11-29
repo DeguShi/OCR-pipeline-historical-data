@@ -18,26 +18,37 @@ set -euo pipefail
 PART=$1; OUT=$2; DEV=${3:-cpu}
 PY=${PY:-python}
 L=${E22_LANG:-es}
-case $L in
+SET=${E22_SET:-$L}  # germana: GERMANA (stage A2, amendment 4), read with the Spanish dictionaries
+DEF_RECS="r0_medium r1_st_c1m r3_mccatmus"
+case $SET in
   es) DEF_D=data_e22/catmus_spa; DEF_SPLITS="dev test train"; PREP=(); CAP=() ;;
   fr) DEF_D=data_e22/catmus_fra; DEF_SPLITS="dev test"; CAP=(--max-books 400 --sample-seed 0)
       PREP=(--language fra --century 18 --writing handwritten --split-col '' --splits dev test --text-split train) ;;
-  *) echo "unknown E22_LANG $L"; exit 1 ;;
+  germana) L=es; DEF_D=data_e22/germana; DEF_SPLITS=test; CAP=(); DEF_RECS="r0_medium r1_st_c1m" ;;
+  *) echo "unknown E22_SET $SET"; exit 1 ;;
 esac
 D=${E22_DATA:-$DEF_D}
-RECS=${E22_RECS:-r0_medium r1_st_c1m r3_mccatmus}
+TEXT_D=${E22_TEXT_DATA:-data_e22/catmus_$([ $L = es ] && echo spa || echo fra)}  # train_text for the ${L}t LM
+RECS=${E22_RECS:-$DEF_RECS}
 DICTS=${E22_DICTS:-pt $L ${L}t}
 SPLITS=${E22_SPLITS:-$DEF_SPLITS}
 JOBS=${E22_JOBS:-2}
 PAGES=${E22_PAGES:-all}
 mkdir -p "$OUT"
-line_type() { $PY -c "import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])" "$OUT/line_type.json" "$1"; }
+# GERMANA has no dev split to choose on; baseline is the only format with a CTC matrix anyway (README note 2026-11-29)
+line_type() { if [ "$SET" = germana ]; then echo baseline; return; fi
+              $PY -c "import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])" "$OUT/line_type.json" "$1"; }
 # the Spanish train split is evaluated without R3 (possibly trained on it) and without est (its LM holds that text)
 runs_on() { [ "$1" != train ] || { [ "$2" != r3_mccatmus ] && [ "$2" != "${L}t" ]; }; }
 
 case $PART in
 data)
-  $PY tools/e22_prepare_catmus.py --out "$D" "${PREP[@]}" ${E22_PREP_ARGS:-} 2>&1 | tee "$OUT/prepare.log" | tail -8
+  if [ "$SET" = germana ]; then
+    $PY tools/e22_prepare_germana.py --archive "${E22_GERMANA:?set E22_GERMANA to germana.tar.gz}" --out "$D" \
+        2>&1 | tee "$OUT/prepare.log" | tail -3
+  else
+    $PY tools/e22_prepare_catmus.py --out "$D" "${PREP[@]}" ${E22_PREP_ARGS:-} 2>&1 | tee "$OUT/prepare.log" | tail -8
+  fi
   cp "$D/manifest.json" "$OUT/data_manifest.json"
   ;;
 dict)
@@ -59,7 +70,7 @@ dict)
   [ -f ${M}_w1.ngrams.npz ] || \
     $PY tools/build_period_lexicon.py "${common[@]}" --out ${M}_w1.txt 2>&1 | tee "$OUT/dict_$L.log" | tail -3
   [ -f ${M}_catmus8.ngrams.npz ] || \
-    $PY tools/build_period_lexicon.py "${common[@]}" --book-texts "$D/train_text" --book-weight 8 \
+    $PY tools/build_period_lexicon.py "${common[@]}" --book-texts "$TEXT_D/train_text" --book-weight 8 \
       --out ${M}_catmus8.txt 2>&1 | tee "$OUT/dict_${L}t.log" | tail -3
   cp ${M}_w1.manifest.json ${M}_catmus8.manifest.json "$OUT/"
   sha256sum ${M}_w1.txt ${M}_w1.ngrams.npz ${M}_catmus8.ngrams.npz | tee "$OUT/dict.sha256"

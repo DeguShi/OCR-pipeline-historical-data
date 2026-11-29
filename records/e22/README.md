@@ -174,3 +174,10 @@ Consequences for the reading:
   reading aid. Cost: ~2–3 h of the free T4 VM's 2 CPUs, after the Spanish and before the French full run.
 - Not pursued: CODEA+ (no bulk download, page-level, CC BY-NC-ND forbids derived line GT); the Tenerife AGI dossier
   (images not distributed, before 1830).
+- GERMANA terms read 2026-11-29: COPYING is Creative Commons Attribution-NonCommercial 3.0; evaluation only, nothing
+  redistributed (line crops stay on the VM and in the git-ignored output dirs). Archive sha256 da23b332…bf49
+  (1,140,676,462 bytes). Format: 1000×1700 gray GIMP xcf pages; path "Lines N" holds one straight baseline per line,
+  with parasites "Transcription Line k" and "Language Line k". `tools/e22_prepare_germana.py` crops the band
+  0.8 / 0.27 baseline pitches above / below each baseline (baseline at 0.75 of the height), straightened per column.
+  Checked by eye on page 15 (outside the sample; 23 lines, identical to the plain-text transcription); no
+  parameter is tuned on scores.

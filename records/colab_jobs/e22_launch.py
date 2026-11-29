@@ -3,7 +3,8 @@
 smoke | full; PARTs of tools/run_e22.sh, run in the given order). A part whose OUT/done_PART exists is skipped, so a
 relaunch resumes at the next part. Idempotent: never relaunches a running job. MODE smoke / full (Spanish) or
 smoke_fr / full_fr (French). Smoke = every recognizer and dictionary on pseudo-page 1 of dev (and of train for
-Spanish); the dictionaries it builds are reused by the full run. An optional /content/e22_stage.txt ("NAME DICTS...")
+Spanish); the dictionaries it builds are reused by the full run. smoke_gm / full_gm: GERMANA (stage A2) with the Spanish
+dictionaries; needs /content/germana_dl/germana.tar.gz. An optional /content/e22_stage.txt ("NAME DICTS...")
 restricts the dictionaries, e.g. "pt pt" while the Spanish one cannot be built yet; markers become done_PART_NAME."""
 import subprocess
 import tarfile
@@ -38,6 +39,8 @@ case MODE_HERE in
   full) O=outputs/e22 ;;
   smoke_fr) O=outputs/e22fr_smoke; export E22_LANG=fr E22_SPLITS=dev E22_PAGES=1 ;;
   full_fr) O=outputs/e22fr; export E22_LANG=fr ;;
+  smoke_gm) O=outputs/e22gm_smoke; export E22_SET=germana E22_GERMANA=/content/germana_dl/germana.tar.gz E22_PAGES=1 ;;
+  full_gm) O=outputs/e22gm; export E22_SET=germana E22_GERMANA=/content/germana_dl/germana.tar.gz ;;
 esac
 # optional stage: /content/e22_stage.txt = "NAME DICTS..." restricts the dictionaries; done markers carry NAME
 STAGE=; if [ -s /content/e22_stage.txt ]; then read -r STAGE DICTS_STAGE < /content/e22_stage.txt; export E22_DICTS="$DICTS_STAGE"; fi
@@ -47,6 +50,7 @@ if [ -f /content/e22_env.sh ]; then . /content/e22_env.sh; mkdir -p $O; cp /cont
 mkdir -p $O; echo SHA_HERE > $O/git_sha.txt
 sha256sum tools/run_e22.sh tools/e22_prepare_catmus.py tools/export_line_posteriors.py tools/e22_report.py \
   tools/build_period_lexicon.py tools/postcorr_from_posteriors.py tools/score_lines.py tools/block_bootstrap.py \
+  tools/fill_gutenberg_cache.py tools/e22_prepare_germana.py records/colab_jobs/e22_launch.py \
   configs/e22/*.json > $O/sha_tools.txt
 (echo "device $DEV jobs $E22_JOBS"; uv pip freeze -p /content/venv/bin/python; nvidia-smi; nproc; free -g; hostname) > $O/machine.txt 2>&1 || true
 for part in PARTS_HERE; do
