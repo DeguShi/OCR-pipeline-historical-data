@@ -126,8 +126,16 @@ def line_paths(vectors: bytes) -> list[tuple[list[np.ndarray], dict[str, str]]]:
     return out
 
 
+def reading_order(strokes: list[np.ndarray]) -> list[int]:
+    """Indices of the non-empty strokes, top to bottom by mean baseline height. 'Transcription Line k' is the k-th line
+    in reading order (the order of the page's .txt file), but the strokes are stored in editing order, which on many
+    pages is reversed or shuffled (found 2026-11-30 after the first full run; records/e22/README.md)."""
+    return sorted((i for i, s in enumerate(strokes) if len(s)), key=lambda i: float(strokes[i][:, 1].mean()))
+
+
 def parse_xcf(data: bytes) -> tuple[np.ndarray, list[tuple[np.ndarray, str, str]]]:
-    """Page image and its lines [(baseline anchors, transcription, language)] in path and stroke order."""
+    """Page image and its lines [(baseline anchors, transcription, language)], in path order and, within a path, in
+    reading order (reading_order)."""
     if not data.startswith(b'gimp xcf file\0'):
         raise ValueError(f'not an XCF v0 file: {data[:14]!r}')
     w, h, _ = struct.unpack_from('>III', data, 14)
@@ -136,9 +144,21 @@ def parse_xcf(data: bytes) -> tuple[np.ndarray, list[tuple[np.ndarray, str, str]
     image = layer_image(data, layer, props.get(PROP_COMPRESSION, b'\x01')[0], (w, h))
     lines = []
     for strokes, pars in line_paths(props.get(PROP_VECTORS, b'\0' * 12)):
-        for k, base in enumerate(strokes, 1):
-            lines.append((base, pars.get(f'Transcription Line {k}', ''), pars.get(f'Language Line {k}', '')))
+        for k, i in enumerate(reading_order(strokes), 1):
+            lines.append((strokes[i], pars.get(f'Transcription Line {k}', ''), pars.get(f'Language Line {k}', '')))
     return image, lines
+
+
+def width_length_r(rows: list[dict], crops: list[np.ndarray]) -> float | None:
+    """Pearson r between each line's baseline width (its crop width) and its reference length: a check of the
+    stroke-to-transcription pairing that uses no recognizer output (a right pairing gives a clearly positive r)."""
+    if len(rows) < 3:
+        return None
+    widths = np.array([c.shape[1] for c in crops], float)
+    lengths = np.array([len(r['reference']) for r in rows], float)
+    if widths.std() == 0 or lengths.std() == 0:
+        return None
+    return round(float(np.corrcoef(widths, lengths)[0, 1]), 3)
 
 
 def crop_line(page: np.ndarray, base: np.ndarray, pitch: float, above: float, below: float) -> np.ndarray:
@@ -204,7 +224,7 @@ def page_lines(args: argparse.Namespace, source: int, xcf: bytes, txt: bytes | N
         crops.append(crop_line(image, base, pitch, args.above, args.below))
     txt_lines = [reference(t) for t in txt.decode('utf-8', 'replace').splitlines() if t.strip()] if txt else []
     check = {'pitch': round(pitch, 1), 'lines': len(rows), 'strokes': len(lines),
-             'same_as_txt': [r['reference'] for r in rows] == txt_lines}
+             'same_as_txt': [r['reference'] for r in rows] == txt_lines, 'width_length_r': width_length_r(rows, crops)}
     return rows, crops, check
 
 

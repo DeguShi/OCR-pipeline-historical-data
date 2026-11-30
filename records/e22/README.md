@@ -440,3 +440,39 @@ Across the Portuguese book, Spanish CATMuS and French, P6 with a dictionary in t
 most and costs where P0 is already very good. R3 on French dev, at 5.95% WER, is the clearest loss, and R0 on French
 test, at 37.68%, gains. This is an association across conditions that differ in more than P0's error rate (hand,
 language, whether the recognizer has seen the document), not a tested dependence.
+
+## Note, 2026-11-30 (GERMANA run 2 is invalid: lines paired with the wrong transcriptions; written before the rerun)
+
+- Run 2 (code 1b8783d, free CPU session `e22gm`, job "full_gm data export decode score pairs lang") ended JOB_OK at
+  06:40 UTC. Its report was read before the defect below was found. Its numbers are **not results**. The record is kept
+  as `run_20261130_germana_invalid/` for traceability.
+- How it was found: in the per-language table (part `lang`), the line-level totals were far above the page-level
+  scores. For R0·P0, the line-level WER over all lines is about 68%, against 48.18% at page level. Per page (R0·P0
+  only, computed on the VM):
+  - 23 pages have line-level WER equal to page-level WER, at 10–21%;
+  - 20 pages have line-level WER far above page-level WER;
+  - 24 pages have page-level WER of 81–96%.
+- Cause, read from the xcf files:
+  - Each page's path "Lines N" stores its baselines (strokes) in editing order. "Transcription Line k" is the k-th line
+    in reading order, the order of the page's .txt file. Examples: page 2 (Im0020) stores its strokes bottom to top;
+    page 23 (Im0230) has three strokes appended at the end; pages 49 and 50 (Im0490, Im0500) are fully shuffled.
+  - `e22_prepare_germana.py` paired stroke k (file order) with transcription k, so on those pages crops and references
+    do not match.
+  - It also estimated the baseline pitch from consecutive strokes in file order. On shuffled pages this pitch is wrong
+    (Im0490 fell back to the 63 px default, while its lines are about 47 px apart), so the crop band is too tall there.
+- Why the checks missed it:
+  - the smoke page (Im0100) and the page checked by eye (Im0015, outside the sample) store their strokes in order;
+  - `same_as_txt` compares the transcriptions with the .txt file, which they match on every page but one. It does not
+    test which stroke each transcription is paired with.
+- Fix, fixed from the file structure before any rerun and applied to every page alike:
+  - within each path, strokes are sorted top to bottom by mean baseline height (`reading_order`);
+  - transcription k goes to the k-th sorted stroke;
+  - the pitch is estimated in that order.
+  The rule assumes one column per page: lines side by side would be ordered wrongly.
+- A check that uses no recognizer output: per page, the Pearson r between each line's baseline width and its reference
+  length (`width_length_r`, written to the manifest's page checks). A right pairing gives a clearly positive r. It is
+  compared before and after the fix on the VM, before the rerun, and pages with a low r after the fix are listed here.
+  Unit tests: `tests/test_e22_germana_order.py`.
+- Rerun: the whole GERMANA job from `data` on a fresh free CPU session, with the plan, criterion, systems and
+  dictionaries unchanged and code at the commit that adds this note. Expected cost: about 10 h of the VM (run 2: export
+  8,052 s, decode 26,541 s).
