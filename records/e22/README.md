@@ -476,3 +476,20 @@ language, whether the recognizer has seen the document), not a tested dependence
 - Rerun: the whole GERMANA job from `data` on a fresh free CPU session, with the plan, criterion, systems and
   dictionaries unchanged and code at the commit that adds this note. Expected cost: about 10 h of the VM (run 2: export
   8,052 s, decode 26,541 s).
+- Fix checked on `e22gm` before the rerun (2026-11-30, 06:51–07:00 UTC; `run_20261130_germana_invalid/diagnosis/`).
+  The two changed files were laid over the VM's verified 1b8783d tree, and their git blob hashes were checked. They
+  are the only changes outside `records/`. A full bundle upload was refused (HTTP 400).
+  - The fixed preparer gives the same 67 pages, 1,941 lines and page map, and the same references per page.
+  - 23 pages are byte-identical (crops and references); these are the 23 pages whose line and page WER agreed. The
+    other 44 pages change, and their `width_length_r` goes from −0.38–0.66 to 0.05–0.99 (median about 0.94).
+  - Seven pages have r < 0.5 after the fix: 11, 22, 32, 36, 41, 47 and 62. On all seven, every line starts at the
+    left margin (largest baseline start x ≤ 94 px), so line widths barely vary and r says little. Five of them are
+    unchanged pages, whose pairing is confirmed by equal line and page WER. Pages 41 and 62 were checked by eye on two
+    lines each: crop and reference agree.
+  - Geometry: every page has one "Lines" path, and no two baselines are closer than 0.78 pitch, so the top-to-bottom
+    order is unambiguous. The pitch now lies between 46.0 and 63.0 px; before the fix, shuffled pages had up to 93.9.
+  - The unit tests did not run: pytest is not installed in the VM's venv. They run in the rerun's setup.
+- Run 2 record (`run_20261130_germana_invalid/`, 628 KB): manifests, logs, times, scores, pairs, the report and the
+  diagnosis. It leaves out the posteriors (34 MB) and every file holding GERMANA text (decoded lines; the page `text`
+  fields of the score files, removed with `jq 'del(.pages[].text)'`), since the license allows evaluation only. The
+  full outputs stay in the git-ignored `outputs/e22gm_colab/`.

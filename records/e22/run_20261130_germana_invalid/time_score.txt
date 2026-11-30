@@ -1,0 +1,39 @@
+WER norm 48.18% | CER norm 30.55% -> outputs/e22gm/score/test/r0_medium/p0
+WER norm 59.90% | CER norm 33.54% -> outputs/e22gm/score/test/r0_medium/p6_pt
+WER norm 47.90% | CER norm 30.50% -> outputs/e22gm/score/test/r0_medium/p6_es
+WER norm 47.91% | CER norm 30.50% -> outputs/e22gm/score/test/r0_medium/p6_est
+WER norm 48.30% | CER norm 30.55% -> outputs/e22gm/score_visible/test/r0_medium/p0
+WER norm 59.95% | CER norm 33.54% -> outputs/e22gm/score_visible/test/r0_medium/p6_pt
+WER norm 47.99% | CER norm 30.49% -> outputs/e22gm/score_visible/test/r0_medium/p6_es
+WER norm 48.00% | CER norm 30.49% -> outputs/e22gm/score_visible/test/r0_medium/p6_est
+WER norm 72.18% | CER norm 39.94% -> outputs/e22gm/score/test/r1_st_c1m/p0
+WER norm 72.30% | CER norm 40.61% -> outputs/e22gm/score/test/r1_st_c1m/p6_pt
+WER norm 59.92% | CER norm 37.12% -> outputs/e22gm/score/test/r1_st_c1m/p6_es
+WER norm 59.94% | CER norm 37.12% -> outputs/e22gm/score/test/r1_st_c1m/p6_est
+WER norm 72.24% | CER norm 39.93% -> outputs/e22gm/score_visible/test/r1_st_c1m/p0
+WER norm 72.34% | CER norm 40.61% -> outputs/e22gm/score_visible/test/r1_st_c1m/p6_pt
+WER norm 59.94% | CER norm 37.11% -> outputs/e22gm/score_visible/test/r1_st_c1m/p6_es
+WER norm 59.97% | CER norm 37.11% -> outputs/e22gm/score_visible/test/r1_st_c1m/p6_est
+	Command being timed: "bash tools/run_e22.sh score outputs/e22gm cpu"
+	User time (seconds): 2.88
+	System time (seconds): 0.40
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 26336
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 56810
+	Voluntary context switches: 183
+	Involuntary context switches: 110
+	Swaps: 0
+	File system inputs: 1608
+	File system outputs: 4256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
