@@ -449,7 +449,7 @@ language, whether the recognizer has seen the document), not a tested dependence
 - How it was found: in the per-language table (part `lang`), the line-level totals were far above the page-level
   scores. For R0·P0, the line-level WER over all lines is about 68%, against 48.18% at page level. Per page (R0·P0
   only, computed on the VM):
-  - 23 pages have line-level WER equal to page-level WER, at 10–21%;
+  - 23 pages have line-level WER equal to page-level WER, at 10.2–26.6%;
   - 20 pages have line-level WER far above page-level WER;
   - 24 pages have page-level WER of 81–96%.
 - Cause, read from the xcf files:
@@ -482,9 +482,10 @@ language, whether the recognizer has seen the document), not a tested dependence
   - The fixed preparer gives the same 67 pages, 1,941 lines and page map, and the same references per page.
   - 23 pages are byte-identical (crops and references); these are the 23 pages whose line and page WER agreed. The
     other 44 pages change, and their `width_length_r` goes from −0.38–0.66 to 0.05–0.99 (median about 0.94).
-  - Seven pages have r < 0.5 after the fix: 11, 22, 32, 36, 41, 47 and 62. On all seven, every line starts at the
-    left margin (largest baseline start x ≤ 94 px), so line widths barely vary and r says little. Five of them are
-    unchanged pages, whose pairing is confirmed by equal line and page WER. Pages 41 and 62 were checked by eye on two
+  - Seven pages have r < 0.5 after the fix: 11, 22, 32, 36, 41, 47 and 62. The largest baseline start is x ≤ 94 px on
+    five of them, 134 px on page 22 and 196 px on page 36. Similar line widths would explain the low r, but the spread
+    of the widths was not measured. Five of the seven (11, 22, 32, 36, 47) are unchanged pages, whose pairing is
+    supported by equal line and page WER (R0·P0). Pages 41 and 62 were checked by eye on two
     lines each: crop and reference agree.
   - Geometry: every page has one "Lines" path, and no two baselines are closer than 0.78 pitch, so the top-to-bottom
     order is unambiguous. The pitch now lies between 46.0 and 63.0 px; before the fix, shuffled pages had up to 93.9.
@@ -496,7 +497,7 @@ language, whether the recognizer has seen the document), not a tested dependence
 
 ## How to reproduce E22 (2026-11-30)
 
-Everything comes from committed files, pinned dependencies and files fetched with a sha256 check. Nothing is copied
+Everything comes from committed files, pinned dependencies and files fetched with a checksum (sha256, or md5 for the Zenodo models). Nothing is copied
 by hand.
 - **Code:** `git archive HEAD` of this branch, uploaded as `/content/code.tgz`, plus `/content/e22_sha.txt` (the
   commit) and `/content/e22_job.txt` ("MODE PART..."). Since 2026-11-30 a single 214 MB upload is refused. Split it
@@ -504,8 +505,8 @@ by hand.
 - **Environment:** `records/colab_jobs/e22_launch.py` builds a uv venv with Python 3.12.12 from `requirements.txt`
   (kraken pinned to a commit) and `tools/requirements-e22.txt`. Each run writes `machine.txt`, which holds the pip
   freeze.
-- **Recognizers:** fetched by `setup_pipeline.py` and sha256-checked (Zenodo 21788410 medium, HF st_c1m, Zenodo
-  13788177 McCATMuS).
+- **Recognizers:** fetched and checked by `setup_pipeline.py`: HF st_c1m by sha256, Zenodo 21788410 medium and Zenodo
+  13788177 McCATMuS by the md5 that Zenodo publishes.
 - **Dictionaries:**
   - pt: in git (`models/lexicon/pt_hist_legal_*`).
   - es and fr: HF `e22/`, sha256 in `setup_pipeline.py`.
@@ -526,3 +527,18 @@ by hand.
 The Spanish records came from two stages, `pt` and then `es`, run with a stage file at 5659151 and 48b2b0e. The single
 job above runs the same parts for all three dictionaries, but it has not been rerun as one job. Run times are in each
 results section. A free 2-vCPU VM took about 5 h for Spanish (both stages), 7.75 h for French and 10 h for GERMANA.
+
+## Note, 2026-11-30 (corrections to the two sections above; run 3's session name lost and restored)
+
+- Corrected in place after rechecking against `run_20261130_germana_invalid/diagnosis/`. First wordings (commits d85a4f6,
+  220bc67, 453d816): the 23 agreeing pages "at 10–21%" (they span 10.2–26.6%); "every line starts at the left margin,
+  x ≤ 94 px" on all seven low-r pages (false for pages 22 and 36); all recognizers "sha256-checked" (two are md5).
+- What was seen before run 3: run 2's report, its contrasts included, and R0·P0's per-page WER on the 23 pages that run
+  3 reproduces byte for byte. The fix follows from the file structure and does not depend on them.
+- Four corrected line crops (pages 41 and 62) were downloaded to the local session scratchpad for the eye check. That
+  departs from "line crops stay on the VM and in the git-ignored output dirs"; they were not shared.
+- Run 3 (`e22gm3`, code 220bc67, job started 06:58 UTC): at 08:04:54 UTC the Colab CLI dropped the session's local name.
+  The CLI log shows `colab usage` and `colab sessions` calls not made by this run, under a login swapped for about 13 s
+  (inferred from request times and file times; the process was not identified). The VM kept running. The name was back
+  by 08:07 UTC, not restored by this run, and the job was still exporting. Nothing had been pulled by then (the first
+  insurance pull was due at about 08:15).
