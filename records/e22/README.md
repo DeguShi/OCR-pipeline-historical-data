@@ -541,4 +541,6 @@ results section. A free 2-vCPU VM took about 5 h for Spanish (both stages), 7.75
   The CLI log shows `colab usage` and `colab sessions` calls not made by this run, under a login swapped for about 13 s
   (inferred from request times and file times; the process was not identified). The VM kept running. The name was back
   by 08:07 UTC, not restored by this run, and the job was still exporting. Nothing had been pulled by then (the first
-  insurance pull was due at about 08:15).
+  insurance pull was due at about 08:20).
+- Eye check, corrected: before run 3 only one line of page 41 and one of page 62 had been read against its reference.
+  The other two crops were read at about 08:15 UTC, after the launch. All four agree.
