@@ -493,3 +493,36 @@ language, whether the recognizer has seen the document), not a tested dependence
   diagnosis. It leaves out the posteriors (34 MB) and every file holding GERMANA text (decoded lines; the page `text`
   fields of the score files, removed with `jq 'del(.pages[].text)'`), since the license allows evaluation only. The
   full outputs stay in the git-ignored `outputs/e22gm_colab/`.
+
+## How to reproduce E22 (2026-11-30)
+
+Everything comes from committed files, pinned dependencies and files fetched with a sha256 check. Nothing is copied
+by hand.
+- **Code:** `git archive HEAD` of this branch, uploaded as `/content/code.tgz`, plus `/content/e22_sha.txt` (the
+  commit) and `/content/e22_job.txt` ("MODE PART..."). Since 2026-11-30 a single 214 MB upload is refused. Split it
+  with `split -b 20m`, upload the parts, join them with `cat` on the VM and compare the md5.
+- **Environment:** `records/colab_jobs/e22_launch.py` builds a uv venv with Python 3.12.12 from `requirements.txt`
+  (kraken pinned to a commit) and `tools/requirements-e22.txt`. Each run writes `machine.txt`, which holds the pip
+  freeze.
+- **Recognizers:** fetched by `setup_pipeline.py` and sha256-checked (Zenodo 21788410 medium, HF st_c1m, Zenodo
+  13788177 McCATMuS).
+- **Dictionaries:**
+  - pt: in git (`models/lexicon/pt_hist_legal_*`).
+  - es and fr: HF `e22/`, sha256 in `setup_pipeline.py`.
+  - They can instead be rebuilt by the `dict` part from the Gutenberg dump. Put
+    `export E22_DUMP_REVISION=164853d214065df26a630ee1ab91a0c39e461caf` in `/content/e22_env.sh`; the catalog
+    sha256 is recorded in the manifests.
+- **Data:**
+  - CATMuS Modern, pinned revision a23ea513…, read by `tools/e22_prepare_catmus.py`.
+  - GERMANA, fetched and sha256-checked by `records/colab_jobs/e22_germana_prep.py`. That script also fetches the
+    Spanish dictionaries; run it before the launcher.
+
+| condition | job (`/content/e22_job.txt`) | records |
+|---|---|---|
+| Spanish CATMuS | `full data dict choose export decode score pairs` (with `e22_env.sh`) | `run_20261129_spa_pt/`, `run_20261129_spa_es/` |
+| French CATMuS | `full_fr data dict choose export decode score pairs` (with `e22_env.sh`) | `run_20261129_fra/` |
+| GERMANA | `full_gm data export decode score pairs lang` (after `e22_germana_prep.py`) | run 3 (pending) |
+
+The Spanish records came from two stages, `pt` and then `es`, run with a stage file at 5659151 and 48b2b0e. The single
+job above runs the same parts for all three dictionaries, but it has not been rerun as one job. Run times are in each
+results section. A free 2-vCPU VM took about 5 h for Spanish (both stages), 7.75 h for French and 10 h for GERMANA.
