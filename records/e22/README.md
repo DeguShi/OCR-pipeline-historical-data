@@ -539,8 +539,12 @@ results section. A free 2-vCPU VM took about 5 h for Spanish (both stages), 7.75
   departs from "line crops stay on the VM and in the git-ignored output dirs"; they were not shared.
 - Run 3 (`e22gm3`, code 220bc67, job started 06:58 UTC): at 08:04:54 UTC the Colab CLI dropped the session's local name.
   The CLI log shows `colab usage` and `colab sessions` calls not made by this run, under a login swapped for about 13 s
-  (inferred from request times and file times; the process was not identified). The VM kept running. The name was back
-  by 08:07 UTC, not restored by this run, and the job was still exporting. Nothing had been pulled by then (the first
+  (inferred from request times and file times). Another local Claude session (`paper_writing`) later confirmed that it
+  made the swap and that it re-added the name at about 08:07 UTC from the live assignment. The VM kept running and the
+  job was still exporting at 08:08. Nothing had been pulled by then (the first
   insurance pull was due at about 08:20).
 - Eye check, corrected: before run 3 only one line of page 41 and one of page 62 had been read against its reference.
-  The other two crops were read at about 08:15 UTC, after the launch. All four agree.
+  The other two crops were read at about 08:10 UTC, after the launch. All four agree.
+- From 08:08:47 UTC two watchers pulled run 3 into the same local folder: this run's `watch_pull3.sh`, and the first
+  `watch_pull.sh`, which `paper_writing` had restarted at 08:07:53. It was asked to stop its own. The manual pull at
+  08:11 reported `time_export.txt` as BAD (a log still being written) and wrote no release manifest.
