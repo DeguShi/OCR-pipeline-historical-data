@@ -1,0 +1,46 @@
+LANG p0 {"CA": [155, 15.82, 4.29], "FR": [40, 17.37, 4.83], "IT": [14, 36.03, 25.84], "LA": [97, 27.08, 6.34], "SP": [1635, 20.23, 5.97]}
+LANG p6_pt {"CA": [155, 47.46, 13.92], "FR": [40, 37.56, 11.23], "IT": [14, 55.88, 32.87], "LA": [97, 48.38, 13.09], "SP": [1635, 35.64, 10.95]}
+LANG p6_es {"CA": [155, 36.95, 10.6], "FR": [40, 37.32, 11.28], "IT": [14, 51.47, 31.65], "LA": [97, 51.02, 14.42], "SP": [1635, 15.7, 5.05]}
+LANG p6_est {"CA": [155, 37.07, 10.61], "FR": [40, 37.32, 11.28], "IT": [14, 51.47, 31.65], "LA": [97, 51.02, 14.42], "SP": [1635, 15.72, 5.05]}
+LANG p0 {"CA": [155, 52.31, 18.42], "FR": [40, 47.18, 16.19], "IT": [14, 69.85, 40.98], "LA": [97, 74.25, 28.76], "SP": [1635, 53.65, 19.67]}
+LANG p6_pt {"CA": [155, 60.95, 23.49], "FR": [40, 48.83, 19.4], "IT": [14, 72.06, 44.5], "LA": [97, 75.93, 33.87], "SP": [1635, 53.2, 21.71]}
+LANG p6_es {"CA": [155, 51.2, 20.78], "FR": [40, 47.89, 18.79], "IT": [14, 69.85, 42.81], "LA": [97, 75.45, 33.87], "SP": [1635, 31.88, 15.01]}
+LANG p6_est {"CA": [155, 51.2, 20.78], "FR": [40, 47.89, 18.75], "IT": [14, 69.85, 42.66], "LA": [97, 75.57, 33.91], "SP": [1635, 31.88, 15.01]}
+COVERAGE {"test": {"tokens": 19099, "es": 92.07, "est": 92.07, "pt": 81.2}}
+GRID test r0_medium {"p0": {"wer": 20.17, "cer": 5.85}, "p6_es": {"wer": 19.78, "cer": 6.18}, "p6_est": {"wer": 19.82, "cer": 6.18}, "p6_pt": {"wer": 37.39, "cer": 11.24}}
+GRID test r1_st_c1m {"p0": {"wer": 54.29, "cer": 19.76}, "p6_es": {"wer": 35.99, "cer": 16.45}, "p6_est": {"wer": 35.99, "cer": 16.45}, "p6_pt": {"wer": 54.8, "cer": 22.2}}
+PAIR test r0_medium·p6_es - r0_medium·p0 dWER -0.38 CI95 [-1.19, 0.42]
+PAIR test r0_medium·p6_es - r0_medium·p6_pt dWER -17.61 CI95 [-18.35, -16.86]
+PAIR test r0_medium·p6_est - r0_medium·p0 dWER -0.35 CI95 [-1.16, 0.45]
+PAIR test r0_medium·p6_est - r0_medium·p6_es dWER +0.03 CI95 [-0.01, 0.07]
+PAIR test r0_medium·p6_pt - r0_medium·p0 dWER +17.22 CI95 [16.46, 17.98]
+PAIR test r1_st_c1m·p6_es - r0_medium·p6_es dWER +16.20 CI95 [15.29, 17.11]
+PAIR test r1_st_c1m·p6_es - r1_st_c1m·p0 dWER -18.31 CI95 [-19.1, -17.53]
+PAIR test r1_st_c1m·p6_es - r1_st_c1m·p6_pt dWER -18.81 CI95 [-19.51, -18.13]
+PAIR test r1_st_c1m·p6_est - r0_medium·p6_est dWER +16.18 CI95 [15.26, 17.08]
+PAIR test r1_st_c1m·p6_est - r1_st_c1m·p0 dWER -18.30 CI95 [-19.09, -17.52]
+PAIR test r1_st_c1m·p6_est - r1_st_c1m·p6_es dWER +0.01 CI95 [-0.04, 0.05]
+PAIR test r1_st_c1m·p6_pt - r1_st_c1m·p0 dWER +0.51 CI95 [-0.12, 1.15]
+	Command being timed: "bash tools/run_e22.sh lang outputs/e22gm cpu"
+	User time (seconds): 0.91
+	System time (seconds): 0.16
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 101028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 43317
+	Voluntary context switches: 15
+	Involuntary context switches: 25
+	Swaps: 0
+	File system inputs: 1288
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

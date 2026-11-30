@@ -522,11 +522,11 @@ by hand.
 |---|---|---|
 | Spanish CATMuS | `full data dict choose export decode score pairs` (with `e22_env.sh`) | `run_20261129_spa_pt/`, `run_20261129_spa_es/` |
 | French CATMuS | `full_fr data dict choose export decode score pairs` (with `e22_env.sh`) | `run_20261129_fra/` |
-| GERMANA | `full_gm data export decode score pairs lang` (after `e22_germana_prep.py`) | run 3 (pending) |
+| GERMANA | `full_gm data export decode score pairs lang` (after `e22_germana_prep.py`) | `run_20261130_germana/` (run 3; run 2 is invalid) |
 
 The Spanish records came from two stages, `pt` and then `es`, run with a stage file at 5659151 and 48b2b0e. The single
 job above runs the same parts for all three dictionaries, but it has not been rerun as one job. Run times are in each
-results section. A free 2-vCPU VM took about 5 h for Spanish (both stages), 7.75 h for French and 10 h for GERMANA.
+results section. A free 2-vCPU VM took about 5 h for Spanish (both stages), 7.75 h for French and 8.8 h for GERMANA (run 3).
 
 ## Note, 2026-11-30 (corrections to the two sections above; run 3's session name lost and restored)
 
@@ -548,3 +548,57 @@ results section. A free 2-vCPU VM took about 5 h for Spanish (both stages), 7.75
 - From 08:08:47 UTC two watchers pulled run 3 into the same local folder: this run's `watch_pull3.sh`, and the first
   `watch_pull.sh`, which `paper_writing` had restarted at 08:07:53. It was asked to stop its own. The manual pull at
   08:11 reported `time_export.txt` as BAD (a log still being written) and wrote no release manifest.
+
+## Results, GERMANA (stage A2, run 3; P0, P6-pt, P6-es, P6-est), 2026-11-30
+
+Free CPU session `e22gm3` (2 vCPU), code 220bc67, job "full_gm data export decode score pairs lang", JOB_OK at about
+15:46 UTC. Record: `run_20261130_germana/` (620 KB; no posteriors, no file holding GERMANA text).
+- Cost 31,614 s (8.8 h): setup 86, data 48, export 8,375, decode 23,087, score 3, pairs 14, lang 1. Peak RSS 1.4 GB.
+- 67 pages, 1,941 lines, 19,279 words; no page excluded.
+- Pairing check before the report was read (`diagnosis/`): line and page WER of R0·P0 agree on 66 of 67 pages (page 53:
+  23.3 and 22.6); per-page WER 10.2–34.2%. On the 23 pages the fix leaves unchanged, all eight arms' decoded lines
+  are identical in runs 2 and 3.
+- What had been seen before this run: run 2's invalid report, and R0·P0's per-page WER on those 23 pages.
+- GERMANA is **not listed** in R0's or McCATMuS's training data. That is not proof it is unseen (amendment 4: R0 also
+  trains on private data).
+
+Normalized WER / CER (%), references as given (the visible references are in `report/report.md`):
+
+| recognizer | P0 | P6-pt | P6-es | P6-est |
+|---|---|---|---|---|
+| R0 medium | 20.17 / 5.85 | 37.39 / 11.24 | 19.78 / 6.18 | 19.82 / 6.18 |
+| R1 st_c1m | 54.29 / 19.76 | 54.80 / 22.20 | 35.99 / 16.45 | 35.99 / 16.45 |
+
+Planned contrasts (ΔWER, word-block bootstrap CI95):
+
+| recognizer | P6-es − P0 | P6-es − P6-pt | P6-est − P6-es | P6-pt − P0 |
+|---|---|---|---|---|
+| R0 | −0.38 [−1.19, 0.42] | −17.61 [−18.35, −16.86] | +0.03 [−0.01, 0.07] | +17.22 [16.46, 17.98] |
+| R1 | −18.31 [−19.10, −17.53] | −18.81 [−19.51, −18.13] | +0.01 [−0.04, 0.05] | +0.51 [−0.12, 1.15] |
+
+Between recognizers, R1 − R0 at P6-est (the planned one): +16.18 [15.26, 17.08]; at P6-es: +16.20 [15.29, 17.11].
+
+Reading, as written before the run:
+- The swap **helps R1** (both contrasts below zero). It **does not help R0** by the criterion: P6-es and P0 are not
+  distinguishable.
+- "Usable first pass" (CER ≤ 10% with the target dictionary) is **reached**, by R0·P6-es at 6.18%. R0·P0 is at 5.85%
+  without any dictionary (point estimates; CER was not tested), so the threshold is not evidence for the swap.
+- R1, adapted to the Portuguese book, stays 16.20 WER points behind R0 even with the Spanish dictionary.
+- The Portuguese dictionary costs R0 17.22 points, on all 67 pages. For R1 it is not distinguishable from P0.
+- Adding the CATMuS text to the LM (est) is not distinguishable from es for either recognizer.
+- By the plan, stage B (fine-tuning the recognizer) is not triggered: it was conditional on no usable first pass.
+
+Description, no test (per line language, line-level counts; P0 → P6-es WER, %):
+
+| language | words | R0 | R1 |
+|---|---|---|---|
+| SP | 16,379 | 20.23 → 15.70 | 53.65 → 31.88 |
+| CA | 1,713 | 15.82 → 36.95 | 52.31 → 51.20 |
+| LA | 831 | 27.08 → 51.02 | 74.25 → 75.45 |
+| FR | 426 | 17.37 → 37.32 | 47.18 → 47.89 |
+| IT | 136 | 36.03 → 51.47 | 69.85 → 69.85 |
+
+- For R0, WER is lower with the Spanish dictionary on the Spanish lines and higher on every other language, and the
+  two nearly cancel overall. A test on the Spanish lines alone was not planned; run now, it would be exploratory.
+- Reference words fixed / broken against the recognizer's own P0: R0·P6-es 2,196 / 2,122 (P6-pt 988 / 4,345);
+  R1·P6-es 4,222 / 655 (P6-pt 1,845 / 1,949). Lexicon coverage of the visible tokens: es 92.07%, pt 81.20%.

@@ -1,0 +1,167 @@
+INFO downloading models/10.5281_zenodo.21788410/medium.safetensors
+INFO ok models/10.5281_zenodo.21788410/medium.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-30 07:03:42,454 page 1: 24 lines
+2026-11-30 07:04:25,961 page 2: 23 lines
+2026-11-30 07:05:08,074 page 3: 24 lines
+2026-11-30 07:05:50,648 page 4: 24 lines
+2026-11-30 07:06:31,540 page 5: 23 lines
+2026-11-30 07:07:12,934 page 6: 24 lines
+2026-11-30 07:07:55,494 page 7: 24 lines
+2026-11-30 07:08:38,473 page 8: 22 lines
+2026-11-30 07:09:20,437 page 9: 24 lines
+2026-11-30 07:10:00,086 page 10: 23 lines
+2026-11-30 07:10:44,240 page 11: 24 lines
+2026-11-30 07:11:25,948 page 12: 24 lines
+2026-11-30 07:12:08,108 page 13: 24 lines
+2026-11-30 07:12:52,142 page 14: 24 lines
+2026-11-30 07:13:05,004 page 15: 7 lines
+2026-11-30 07:13:44,910 page 17: 23 lines
+2026-11-30 07:14:47,181 page 19: 31 lines
+2026-11-30 07:16:00,154 page 20: 32 lines
+2026-11-30 07:17:12,319 page 21: 32 lines
+2026-11-30 07:18:29,048 page 22: 32 lines
+2026-11-30 07:19:38,307 page 23: 32 lines
+2026-11-30 07:20:46,770 page 24: 32 lines
+2026-11-30 07:21:57,376 page 25: 32 lines
+2026-11-30 07:22:42,053 page 26: 32 lines
+2026-11-30 07:23:43,840 page 27: 32 lines
+2026-11-30 07:24:48,734 page 28: 32 lines
+2026-11-30 07:26:00,420 page 29: 32 lines
+2026-11-30 07:27:12,805 page 30: 32 lines
+2026-11-30 07:28:33,181 page 32: 32 lines
+2026-11-30 07:29:36,309 page 33: 28 lines
+2026-11-30 07:30:42,172 page 34: 29 lines
+2026-11-30 07:31:57,414 page 35: 32 lines
+2026-11-30 07:33:04,665 page 36: 28 lines
+2026-11-30 07:33:55,955 page 37: 28 lines
+2026-11-30 07:35:07,511 page 38: 32 lines
+2026-11-30 07:36:09,338 page 39: 28 lines
+2026-11-30 07:37:10,047 page 40: 28 lines
+2026-11-30 07:38:34,856 page 41: 32 lines
+2026-11-30 07:39:35,557 page 42: 29 lines
+2026-11-30 07:40:41,351 page 43: 32 lines
+2026-11-30 07:41:57,065 page 44: 32 lines
+2026-11-30 07:42:54,415 page 45: 29 lines
+2026-11-30 07:44:07,051 page 46: 30 lines
+2026-11-30 07:45:23,763 page 47: 32 lines
+2026-11-30 07:46:27,570 page 48: 32 lines
+2026-11-30 07:47:37,545 page 49: 32 lines
+2026-11-30 07:48:44,916 page 50: 32 lines
+2026-11-30 07:49:54,387 page 51: 32 lines
+2026-11-30 07:50:53,825 page 52: 29 lines
+2026-11-30 07:52:06,727 page 53: 32 lines
+2026-11-30 07:53:20,094 page 55: 32 lines
+2026-11-30 07:54:21,429 page 56: 30 lines
+2026-11-30 07:55:38,400 page 58: 32 lines
+2026-11-30 07:56:55,518 page 59: 32 lines
+2026-11-30 07:58:06,479 page 60: 32 lines
+2026-11-30 07:59:03,925 page 61: 26 lines
+2026-11-30 08:00:21,108 page 62: 32 lines
+2026-11-30 08:01:36,695 page 63: 32 lines
+2026-11-30 08:02:53,375 page 64: 32 lines
+2026-11-30 08:04:09,704 page 65: 32 lines
+2026-11-30 08:05:23,844 page 66: 32 lines
+2026-11-30 08:06:19,518 page 67: 28 lines
+2026-11-30 08:07:28,513 page 68: 29 lines
+2026-11-30 08:08:42,650 page 69: 32 lines
+2026-11-30 08:10:04,335 page 70: 32 lines
+2026-11-30 08:11:09,442 page 71: 30 lines
+2026-11-30 08:11:51,584 page 72: 32 lines
+2026-11-30 08:11:51,584 67 pages, 1941 lines (0 empty) in 4134s
+INFO downloading models/finetuned/st_c1m.safetensors
+INFO ok models/finetuned/st_c1m.safetensors
+INFO ok models/lexicon/pt_hist_legal_w1.txt
+INFO ok models/lexicon/pt_hist_legal_w4_livro78.ngrams.npz
+2026-11-30 08:13:01,047 page 1: 24 lines
+2026-11-30 08:13:42,058 page 2: 23 lines
+2026-11-30 08:14:25,918 page 3: 24 lines
+2026-11-30 08:15:09,077 page 4: 24 lines
+2026-11-30 08:15:50,654 page 5: 23 lines
+2026-11-30 08:16:33,209 page 6: 24 lines
+2026-11-30 08:17:16,611 page 7: 24 lines
+2026-11-30 08:17:57,513 page 8: 22 lines
+2026-11-30 08:18:41,903 page 9: 24 lines
+2026-11-30 08:19:22,770 page 10: 23 lines
+2026-11-30 08:20:06,963 page 11: 24 lines
+2026-11-30 08:20:50,193 page 12: 24 lines
+2026-11-30 08:21:33,144 page 13: 24 lines
+2026-11-30 08:22:17,714 page 14: 24 lines
+2026-11-30 08:22:30,276 page 15: 7 lines
+2026-11-30 08:23:10,719 page 17: 23 lines
+2026-11-30 08:24:12,984 page 19: 31 lines
+2026-11-30 08:25:25,387 page 20: 32 lines
+2026-11-30 08:26:36,514 page 21: 32 lines
+2026-11-30 08:27:50,331 page 22: 32 lines
+2026-11-30 08:28:59,327 page 23: 32 lines
+2026-11-30 08:30:08,625 page 24: 32 lines
+2026-11-30 08:31:18,187 page 25: 32 lines
+2026-11-30 08:32:01,243 page 26: 32 lines
+2026-11-30 08:33:01,022 page 27: 32 lines
+2026-11-30 08:34:08,933 page 28: 32 lines
+2026-11-30 08:35:21,072 page 29: 32 lines
+2026-11-30 08:36:32,689 page 30: 32 lines
+2026-11-30 08:37:49,495 page 32: 32 lines
+2026-11-30 08:38:52,196 page 33: 28 lines
+2026-11-30 08:39:58,282 page 34: 29 lines
+2026-11-30 08:41:15,868 page 35: 32 lines
+2026-11-30 08:42:22,527 page 36: 28 lines
+2026-11-30 08:43:14,401 page 37: 28 lines
+2026-11-30 08:44:25,752 page 38: 32 lines
+2026-11-30 08:45:27,649 page 39: 28 lines
+2026-11-30 08:46:25,922 page 40: 28 lines
+2026-11-30 08:47:42,354 page 41: 32 lines
+2026-11-30 08:48:44,195 page 42: 29 lines
+2026-11-30 08:49:49,888 page 43: 32 lines
+2026-11-30 08:51:04,311 page 44: 32 lines
+2026-11-30 08:52:01,819 page 45: 29 lines
+2026-11-30 08:53:06,685 page 46: 30 lines
+2026-11-30 08:54:24,150 page 47: 32 lines
+2026-11-30 08:55:29,753 page 48: 32 lines
+2026-11-30 08:56:40,177 page 49: 32 lines
+2026-11-30 08:57:47,047 page 50: 32 lines
+2026-11-30 08:58:55,603 page 51: 32 lines
+2026-11-30 08:59:50,858 page 52: 29 lines
+2026-11-30 09:01:03,751 page 53: 32 lines
+2026-11-30 09:02:14,935 page 55: 32 lines
+2026-11-30 09:03:17,688 page 56: 30 lines
+2026-11-30 09:04:34,109 page 58: 32 lines
+2026-11-30 09:05:50,819 page 59: 32 lines
+2026-11-30 09:07:01,331 page 60: 32 lines
+2026-11-30 09:07:59,777 page 61: 26 lines
+2026-11-30 09:09:16,383 page 62: 32 lines
+2026-11-30 09:10:33,272 page 63: 32 lines
+2026-11-30 09:11:52,691 page 64: 32 lines
+2026-11-30 09:13:07,200 page 65: 32 lines
+2026-11-30 09:14:18,341 page 66: 32 lines
+2026-11-30 09:15:12,763 page 67: 28 lines
+2026-11-30 09:16:19,051 page 68: 29 lines
+2026-11-30 09:17:28,762 page 69: 32 lines
+2026-11-30 09:18:45,063 page 70: 32 lines
+2026-11-30 09:19:49,197 page 71: 30 lines
+2026-11-30 09:20:31,218 page 72: 32 lines
+2026-11-30 09:20:31,219 67 pages, 1941 lines (0 empty) in 4096s
+	Command being timed: "bash tools/run_e22.sh export outputs/e22gm cpu"
+	User time (seconds): 8107.51
+	System time (seconds): 87.47
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:19:35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1425496
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8314
+	Minor (reclaiming a frame) page faults: 30026416
+	Voluntary context switches: 21776
+	Involuntary context switches: 681508
+	Swaps: 0
+	File system inputs: 2096952
+	File system outputs: 499472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

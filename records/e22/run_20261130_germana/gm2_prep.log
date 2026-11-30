@@ -1,0 +1,11 @@
+germana.tar.gz: OK
+DICT_OK models/lexicon/es_hist_gutenberg_w1.txt
+DICT_OK models/lexicon/es_hist_gutenberg_w1.ngrams.npz
+DICT_OK models/lexicon/es_hist_gutenberg_catmus8.ngrams.npz
+0d03b5831f5271575befa6b3b3dc8d50c0b566433a8d09e6590f882ed1e0a0ef  records/colab_jobs/e22_launch.py
+b65dbeeb0c83fa044a7d04b7b4583af7cf86b7badaf58bf79f3eb8ea7d2fc2f9  tools/e22_prepare_germana.py
+5470740c5d0ecec74a317da0cde4e35f9a79c9d49d3473c67a88310bf071f07f  tools/run_e22.sh
+b9131a8f601466a6522e50438d11e8cd2b5aa128ac2a85030a05176f7093d223  tools/e22_by_language.py
+220bc672051d5e1d57e33dc4a51e97d1e90998dc
+full_gm data export decode score pairs lang
+PREP_OK

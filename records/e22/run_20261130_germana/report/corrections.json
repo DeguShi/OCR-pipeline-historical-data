@@ -1,0 +1,80 @@
+[
+ {
+  "set": "test",
+  "recognizer": "r0_medium",
+  "decoder": "p6_pt",
+  "words": 19485,
+  "fixed": 988,
+  "broken": 4345,
+  "kept_wrong": 2921,
+  "fix_rate": 25.28,
+  "break_rate": 27.9,
+  "ins_raw": 21,
+  "ins_run": 20
+ },
+ {
+  "set": "test",
+  "recognizer": "r0_medium",
+  "decoder": "p6_es",
+  "words": 19485,
+  "fixed": 2196,
+  "broken": 2122,
+  "kept_wrong": 1713,
+  "fix_rate": 56.18,
+  "break_rate": 13.62,
+  "ins_raw": 21,
+  "ins_run": 20
+ },
+ {
+  "set": "test",
+  "recognizer": "r0_medium",
+  "decoder": "p6_est",
+  "words": 19485,
+  "fixed": 2191,
+  "broken": 2123,
+  "kept_wrong": 1718,
+  "fix_rate": 56.05,
+  "break_rate": 13.63,
+  "ins_raw": 21,
+  "ins_run": 20
+ },
+ {
+  "set": "test",
+  "recognizer": "r1_st_c1m",
+  "decoder": "p6_pt",
+  "words": 19485,
+  "fixed": 1845,
+  "broken": 1949,
+  "kept_wrong": 8657,
+  "fix_rate": 17.57,
+  "break_rate": 21.7,
+  "ins_raw": 77,
+  "ins_run": 72
+ },
+ {
+  "set": "test",
+  "recognizer": "r1_st_c1m",
+  "decoder": "p6_es",
+  "words": 19485,
+  "fixed": 4222,
+  "broken": 655,
+  "kept_wrong": 6280,
+  "fix_rate": 40.2,
+  "break_rate": 7.29,
+  "ins_raw": 77,
+  "ins_run": 77
+ },
+ {
+  "set": "test",
+  "recognizer": "r1_st_c1m",
+  "decoder": "p6_est",
+  "words": 19485,
+  "fixed": 4219,
+  "broken": 653,
+  "kept_wrong": 6283,
+  "fix_rate": 40.17,
+  "break_rate": 7.27,
+  "ins_raw": 77,
+  "ins_run": 77
+ }
+]

@@ -1,0 +1,27 @@
+PART setup 86s
+2026-11-30 07:01:00,535 GERMANA 67 pages, 1941 lines, 19279 words, languages {'SP': 1635, 'FR': 40, 'CA': 155, 'LA': 97, 'IT': 14}, 1 pages differ from the txt files
+PART data 48s (dictionaries: all)
+  data 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.45
+  data 	Maximum resident set size (kbytes): 1158232
+PART export 8375s (dictionaries: all)
+  export 	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:19:35
+  export 	Maximum resident set size (kbytes): 1425496
+DECODED test r0_medium p6_es 9035s
+DECODED test r0_medium p6_pt 9086s
+DECODED test r1_st_c1m p6_pt 6102s
+DECODED test r0_medium p6_est 9229s
+DECODED test r1_st_c1m p6_es 6186s
+DECODED test r1_st_c1m p6_est 4822s
+PART decode 23087s (dictionaries: all)
+  decode 	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:24:46
+  decode 	Maximum resident set size (kbytes): 746024
+PART score 3s (dictionaries: all)
+  score 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.14
+  score 	Maximum resident set size (kbytes): 26172
+PART pairs 14s (dictionaries: all)
+  pairs 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.51
+  pairs 	Maximum resident set size (kbytes): 504392
+PART lang 1s (dictionaries: all)
+  lang 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.07
+  lang 	Maximum resident set size (kbytes): 101028
+JOB_OK

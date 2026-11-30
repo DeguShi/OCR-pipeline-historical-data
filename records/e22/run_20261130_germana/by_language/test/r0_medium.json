@@ -1,0 +1,150 @@
+{
+ "p0": {
+  "CA": {
+   "lines": 155,
+   "words": 1713,
+   "chars": 8408,
+   "wer": 15.82,
+   "cer": 4.29
+  },
+  "FR": {
+   "lines": 40,
+   "words": 426,
+   "chars": 2155,
+   "wer": 17.37,
+   "cer": 4.83
+  },
+  "IT": {
+   "lines": 14,
+   "words": 136,
+   "chars": 654,
+   "wer": 36.03,
+   "cer": 25.84
+  },
+  "LA": {
+   "lines": 97,
+   "words": 831,
+   "chars": 5692,
+   "wer": 27.08,
+   "cer": 6.34
+  },
+  "SP": {
+   "lines": 1635,
+   "words": 16379,
+   "chars": 87796,
+   "wer": 20.23,
+   "cer": 5.97
+  }
+ },
+ "p6_pt": {
+  "CA": {
+   "lines": 155,
+   "words": 1713,
+   "chars": 8408,
+   "wer": 47.46,
+   "cer": 13.92
+  },
+  "FR": {
+   "lines": 40,
+   "words": 426,
+   "chars": 2155,
+   "wer": 37.56,
+   "cer": 11.23
+  },
+  "IT": {
+   "lines": 14,
+   "words": 136,
+   "chars": 654,
+   "wer": 55.88,
+   "cer": 32.87
+  },
+  "LA": {
+   "lines": 97,
+   "words": 831,
+   "chars": 5692,
+   "wer": 48.38,
+   "cer": 13.09
+  },
+  "SP": {
+   "lines": 1635,
+   "words": 16379,
+   "chars": 87796,
+   "wer": 35.64,
+   "cer": 10.95
+  }
+ },
+ "p6_es": {
+  "CA": {
+   "lines": 155,
+   "words": 1713,
+   "chars": 8408,
+   "wer": 36.95,
+   "cer": 10.6
+  },
+  "FR": {
+   "lines": 40,
+   "words": 426,
+   "chars": 2155,
+   "wer": 37.32,
+   "cer": 11.28
+  },
+  "IT": {
+   "lines": 14,
+   "words": 136,
+   "chars": 654,
+   "wer": 51.47,
+   "cer": 31.65
+  },
+  "LA": {
+   "lines": 97,
+   "words": 831,
+   "chars": 5692,
+   "wer": 51.02,
+   "cer": 14.42
+  },
+  "SP": {
+   "lines": 1635,
+   "words": 16379,
+   "chars": 87796,
+   "wer": 15.7,
+   "cer": 5.05
+  }
+ },
+ "p6_est": {
+  "CA": {
+   "lines": 155,
+   "words": 1713,
+   "chars": 8408,
+   "wer": 37.07,
+   "cer": 10.61
+  },
+  "FR": {
+   "lines": 40,
+   "words": 426,
+   "chars": 2155,
+   "wer": 37.32,
+   "cer": 11.28
+  },
+  "IT": {
+   "lines": 14,
+   "words": 136,
+   "chars": 654,
+   "wer": 51.47,
+   "cer": 31.65
+  },
+  "LA": {
+   "lines": 97,
+   "words": 831,
+   "chars": 5692,
+   "wer": 51.02,
+   "cer": 14.42
+  },
+  "SP": {
+   "lines": 1635,
+   "words": 16379,
+   "chars": 87796,
+   "wer": 15.72,
+   "cer": 5.05
+  }
+ }
+}
